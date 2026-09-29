@@ -91,7 +91,7 @@ The first Quick Export puts it into a new mod, enabled in your collection.
 
 ## Hair and hair skeletons
 
-If you weight hair to one of the game's hair skeletons with Magic Fit's **Hair Weights** (1.20.0 or newer),
+If you weight hair to one of the game's hair skeletons with [Magic Fit's](https://github.com/link-0402/MagicFit) **Hair Weights**,
 the hair remembers that skeleton. Quick Export then sets it as the hair's **EST entry** (Penumbra's "Extra
 Skeleton Parameters") in every option of the mod that uses the model, for the race the skeleton belongs to. The
 export options show "Sets hair EST entry" when this happens.
