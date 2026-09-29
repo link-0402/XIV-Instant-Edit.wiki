@@ -1,0 +1,1 @@
+XIV Instant Edit by Luci_xiv · [GitHub](https://github.com/link-0402/XIV-Instant-Edit) · [Report an issue](https://github.com/link-0402/XIV-Instant-Edit/issues) · [Ko-fi](https://ko-fi.com/luci_xiv) · Unofficial community tool, not affiliated with Square Enix.
