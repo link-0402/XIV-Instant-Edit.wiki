@@ -48,10 +48,3 @@ These pages explain the main features step by step. They describe **version 2.0.
 The plugin always knows which mod and which file a model or texture came from, so it can write your edit to
 exactly the right place. Texture, animation and neck seam edits keep a backup of the file they replace, and
 model exports can too (see [Backups and undo](Backups-and-Undo)).
-
-## Links
-
-- [Download and source code](https://github.com/link-0402/XIV-Instant-Edit)
-- [Report a bug or suggest a feature](https://github.com/link-0402/XIV-Instant-Edit/issues)
-- Made by Luci_xiv: [XIV Mod Archive](https://www.xivmodarchive.com/user/124593) ·
-  [Bluesky](https://bsky.app/profile/xiv-luci.bsky.social) · [Ko-fi](https://ko-fi.com/luci_xiv)
