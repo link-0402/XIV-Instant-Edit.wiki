@@ -1,13 +1,10 @@
-<img src="images/icon.png" alt="XIV Instant Edit" width="96" align="right">
-
 # XIV Instant Edit
 
 XIV Instant Edit is a Dalamud plugin for Final Fantasy XIV. It sends the models, textures and animations you
 see in game straight into your editing software, and puts your changes straight back into your Penumbra mods.
 No manual importing, exporting, TexTools round trips or file juggling: edit, save, and look at the result in game.
 
-These pages explain the main features step by step. They describe **version 2.0.0** of the plugin and the
-Blender add-on.
+These pages explain the main features step by step. They describe **version 2.0.0** of the plugin.
 
 <!-- SCREENSHOT: images/plugin/main-window.png | The plugin window in game, On Screen tab with a character's gear listed -->
 
