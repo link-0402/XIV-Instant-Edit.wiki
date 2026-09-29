@@ -33,18 +33,3 @@ These pages explain the main features step by step. They describe **version 2.0.
 | Undo a change or get an old version back | [Backups and undo](Backups-and-Undo) |
 | Change the cache folder, ports or notifications | [Settings](Settings) |
 | Fix something that isn't working | [Troubleshooting and FAQ](Troubleshooting-and-FAQ) |
-
-## The idea in one picture
-
-```
-   Game (what you see)                Your editor                    Penumbra mod
- ┌─────────────────────┐   send   ┌───────────────────┐  save / ┌────────────────────┐
- │ XIV Instant Edit    │ ───────► │ Blender, Photoshop│ export  │ your mod, updated  │
- │ plugin window (/ie) │          │ GIMP, Krita,      │ ──────► │ (with a backup),   │
- │                     │ ◄─────── │ Substance Painter │         │ character redrawn  │
- └─────────────────────┘  redraw  └───────────────────┘         └────────────────────┘
-```
-
-The plugin always knows which mod and which file a model or texture came from, so it can write your edit to
-exactly the right place. Texture, animation and neck seam edits keep a backup of the file they replace, and
-model exports can too (see [Backups and undo](Backups-and-Undo)).
