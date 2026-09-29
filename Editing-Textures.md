@@ -94,7 +94,7 @@ Each card shows the texture, where saves go, when it was last saved and its stat
 | Clock | Restore the previous saved texture (or the original from before your first edit), then pause. |
 | Trash | Discard the session's working files. The mod and its backups are kept. |
 
-**Clean up all sessions...** at the top discards every session and Substance Painter project at once, after
+**Clean up all sessions** at the top discards every session and Substance Painter project at once, after
 asking. Your mods and backups are kept.
 
 Sessions pause when the game or plugin restarts. Opening the texture again (or the pencil on its card) resumes it.
