@@ -1,5 +1,3 @@
-# Racial scaling
-
 Most gear in FFXIV is made once and worn by several races. For example, the female races (and more) wear the Hyur
 Midlander model of most gear, marked `c0201` in its path, and the game reshapes it for each race on the fly.
 

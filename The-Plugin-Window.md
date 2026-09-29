@@ -1,5 +1,3 @@
-# A tour of the plugin window
-
 Type `/ie` in the chat to open the plugin window. `/iesettings` opens [Settings](Settings), and `/ie refresh`
 reloads the On Screen list.
 

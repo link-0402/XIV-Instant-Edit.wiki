@@ -1,5 +1,3 @@
-# Backups and undo
-
 Instant Edit writes into your real Penumbra mods, so it's good to know how to get an older version back. Each kind
 of edit has its own safety net.
 

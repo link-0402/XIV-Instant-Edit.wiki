@@ -1,5 +1,3 @@
-# Animations in Blender
-
 Bring an animation from the game into Blender as an action on your armature. Great for checking clothing for
 clipping in motion, or for weight painting in a pose. LivePose isn't needed for any of this.
 

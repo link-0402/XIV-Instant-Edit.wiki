@@ -1,5 +1,3 @@
-# Editing a model in Blender
-
 This is the core workflow: send a model from the game to Blender, change it, and press one button to see it in
 game. You'll need Blender with the add-on installed (see [Installation and setup](Installation-and-Setup)).
 

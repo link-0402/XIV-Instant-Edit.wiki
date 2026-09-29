@@ -1,5 +1,3 @@
-# Painting in Substance Painter
-
 Paint directly on a 3D model in Adobe Substance 3D Painter, then send the textures back to the game with one
 button. Painter gets exactly the materials and textures your character renders right now, including skin and
 texture-only mods.

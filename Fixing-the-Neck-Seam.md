@@ -1,5 +1,3 @@
-# Fixing the neck seam
-
 In FFXIV, your face and your body are two separate models that meet in a ring around the neck. When a custom face
 and a custom body don't agree there (different skin settings, different textures, or a face saved without the
 data the game uses to join them), you see a line or a colour change at the neck.

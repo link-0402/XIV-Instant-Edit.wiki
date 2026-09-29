@@ -1,5 +1,3 @@
-# The Blender add-on
-
 Everything the add-on does lives in the **IE - Instant Edit** tab of the 3D Viewport's sidebar. Press **N** to
 open the sidebar. The add-on also works on its own, without the game, to import and export MDL, FBX and glTF files.
 

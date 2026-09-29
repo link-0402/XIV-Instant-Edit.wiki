@@ -1,5 +1,3 @@
-# Game Files: browse and export
-
 The **Game Files** tab lists the game's own models, whether or not anyone is wearing them: every hairstyle, face,
 tail, Viera ear and body of every race, and all equipment, accessories and weapons. You can edit them like any
 other model, or export their files in bulk.

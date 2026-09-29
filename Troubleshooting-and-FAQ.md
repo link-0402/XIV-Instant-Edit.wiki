@@ -1,5 +1,3 @@
-# Troubleshooting and FAQ
-
 The plugin's **status strip** (bottom of the window) and its **message history** (clock button) usually say what
 went wrong and what to do. Hover a message to read all of it. If that doesn't help, look for your problem below.
 

@@ -1,5 +1,3 @@
-# Editing textures
-
 Open any texture your character uses in your image editor, save it, and see the change in game a second later. No
 converting between TEX and TGA, no TexTools.
 

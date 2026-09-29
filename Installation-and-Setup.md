@@ -1,5 +1,3 @@
-# Installation and first-time setup
-
 This page gets you from nothing to a working setup. It takes about ten minutes, most of which is Blender
 installing the add-on.
 

@@ -1,5 +1,3 @@
-# Choosing where your export goes
-
 When you press **Quick Export** in Blender, the **export target** menu above it decides where the model is saved.
 Instant Edit sets up the mod folders, option groups and file paths in Penumbra for you.
 

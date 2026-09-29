@@ -1,5 +1,3 @@
-# Settings
-
 Open Settings with `/iesettings` or the **cog** in the plugin window's title bar. Changes are saved as you make
 them.
 

@@ -1,5 +1,3 @@
-# Editing animations
-
 The **Animations** tab changes character animations (emotes, idles, walks) without leaving the game. It can:
 
 - **Bake your LivePose adjustments** into an animation, so the pose you set becomes part of it.
