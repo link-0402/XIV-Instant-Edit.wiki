@@ -19,8 +19,7 @@ You need an image editor that saves 32-bit TGA files, chosen during [setup](Inst
 Every time you save, Instant Edit converts the TGA back to the game's format, keeps a backup of the mod's file,
 replaces it, reloads the mod and redraws your character. Save as often as you like.
 
-> **Note:** If other things use the same texture file, they change too. That's how the game works: one file, many
-> users.
+> **Note:** If other models use the same texture file, they will be affected too.
 
 ## Saving the right way
 
