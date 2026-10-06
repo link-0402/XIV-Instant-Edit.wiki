@@ -56,11 +56,11 @@ toolbar's **options** (sliders) button.
 
 ## Making colour variants
 
-You can add several versions of a texture, for example red, blue and black, as options in the mod:
+You can add several versions of a texture as options in the mod:
 
-1. With the texture open, make your change (say, a red version).
-2. Save a **copy under another name in the same folder**, for example `Red.tga`. The "variant" save scripts ask
-   for the name and do this for you.
+1. With the texture open, make your change.
+2. Save a **copy under another name in the same folder**, for example `Red.tga`. The "variant" save script then asks
+   for the name.
 3. Instant Edit adds it to the mod as an option called **Red**, in a group named `<texture> variants`, and
    selects it for your character.
 
