@@ -76,7 +76,7 @@ Penumbra can hide mesh parts with **attributes** (for example a toggle that remo
 The export panel lists everything that blocks the export, with the meshes to fix. The usual ones:
 
 - A mesh isn't triangulated (add a Triangulate modifier).
-- Some vertices have no bone weights.
-- A mesh group has no material.
+- Some vertices have no bone weights or no armature assigned.
+- A mesh group has no material configured.
 - The model was imported with racial scaling. Scaled imports are preview-only: re-import with racial scaling off
   to edit and export (see [Racial scaling](Racial-Scaling)).
