@@ -22,9 +22,6 @@ Along the top of the window:
     (smaller files). Off, they're saved uncompressed (bigger, but pixel-perfect).
   - **Animation export**: the name of the Blender armature animations are sent to, and **Key bone scale**.
 
-In the window's title bar you'll also find a **cog** for Settings, a **book** for the changelog and a **heart**
-for the Ko-fi page.
-
 <!-- SCREENSHOT: images/plugin/options-popover.png | The options popover opened from the sliders button -->
 
 ## The status strip
@@ -38,7 +35,7 @@ You can turn this off in [Settings](Settings).
 
 ## On Screen
 
-**On Screen** lists everything your character and the characters around you are wearing right now: body, face,
+**On Screen** lists everything your character, as well as your minion, mount and summon are loading right now: body, face,
 hair, gear, weapons and more, with the mod each file comes from. This is the easiest place to start.
 
 <!-- SCREENSHOT: images/plugin/on-screen.png | The On Screen tab with a character expanded, showing Character features and Gear sections -->
@@ -79,24 +76,22 @@ Hover a row to see a preview before doing anything:
 **Mod Browser** shows the files inside any Penumbra mod, whether or not you're wearing it.
 
 1. Pick a mod in the list on the left. The search box above it filters your mods.
-2. The right side lists the mod's models, textures, materials and animation files. The chips at the top filter them.
+2. The right side lists the mod's models, textures, materials and animation files. The selectors at the top filter them.
 3. Use the same row buttons as in On Screen: pencil for models, brush for textures. Animation files (`.pap`) get a
    pencil that sends them to Blender (see [Animations in Blender](Animations-in-Blender)).
 
 <!-- SCREENSHOT: images/plugin/mod-browser.png | The Mod Browser with a mod selected and its models listed -->
 
-> **Tip:** A mod can use the same model file in several options. From the Mod Browser, Instant Edit can't always
-> tell which option you mean. For mashups and "save as new mod", start from **On Screen** instead: there it knows
-> exactly what your character is wearing.
+> **Tip:** A mod can use the same model file in several options or use texture variants. From the Mod Browser, Instant Edit can't always
+> tell which configuration you mean. For mashups and "save as new mod", start from **On Screen** instead.
 
 ## Sessions
 
 **Sessions** lists your texture edits and Substance Painter projects. The number in the tab name is how many you
-have. See [Editing textures](Editing-Textures#managing-sessions) for what you can do here.
+have active. See [Editing textures](Editing-Textures#managing-sessions) for what you can do here.
 
 ## Animations and Quick Actions
 
 - **Animations** lists the animations your character plays and holds the animation tools:
   [Editing animations](Editing-Animations) and [Animations in Blender](Animations-in-Blender).
-- **Quick Actions** holds one-click fixes for your own character. Right now that's
-  [Fix neck seam](Fixing-the-Neck-Seam).
+- **Quick Actions** holds one-click fixes for your own character.
