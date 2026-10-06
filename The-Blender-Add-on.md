@@ -92,5 +92,3 @@ Export options, the Pose panel or the add-on's preferences.
 - Blender listens for the plugin on local port **42424**. If another program (such as a second Blender) uses it,
   Blender retries every few seconds. You can change the port in the add-on preferences, and must then change it in
   the plugin's [Settings](Settings#advanced) too.
-- The normal Yet Another Addon works alongside this add-on. Don't enable a custom Yet Another Addon build that has
-  its own Instant Edit listener at the same time.
