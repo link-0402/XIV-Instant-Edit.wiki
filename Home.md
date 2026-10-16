@@ -1,35 +1,26 @@
 # XIV Instant Edit
 
-XIV Instant Edit is a Dalamud plugin for Final Fantasy XIV. It sends the models, textures and animations you
-see in game straight into your editing software, and puts your changes straight back into your Penumbra mods.
-No manual importing, exporting, TexTools round trips or file juggling: edit, save, and look at the result in game.
+A Dalamud plugin that sends the models, textures and animations you see in game to Blender, your image editor or
+Substance Painter, and saves your changes straight back into your Penumbra mods.
 
-These pages explain the main features step by step. They describe **version 2.0.0** of the plugin.
+<!-- SCREENSHOT: images/plugin/main-window.png | The plugin window, On Screen tab with a character's gear listed -->
 
-<!-- SCREENSHOT: images/plugin/main-window.png | The plugin window in game, On Screen tab with a character's gear listed -->
+**New here?** [Install it](Installation-and-Setup), then try [your first model edit](Editing-a-Model-in-Blender).
 
-## New here? Start with these
-
-1. [Installation and first-time setup](Installation-and-Setup): install the plugin and let it set up Blender and
-   your image editor for you.
-2. [A tour of the plugin window](The-Plugin-Window): what the tabs, buttons and status dots mean.
-3. [Your first model edit](Editing-a-Model-in-Blender): send a piece of gear to Blender, change it, and see it in
-   game a second later.
-
-## What can I do with it?
-
-| I want to... | Read this |
+| I want to | Page |
 |---|---|
-| Change the shape of gear, hair or a body in Blender | [Editing a model in Blender](Editing-a-Model-in-Blender) |
-| Save my edit as a new mod option, a new mod or a mashup of several mods | [Choosing where your export goes](Export-Targets-Options-Mods-and-Mashups) |
-| Learn the Blender side panel (mesh groups, attributes, tools) | [The Blender add-on](The-Blender-Add-on) |
-| Recolour or retouch a texture in Photoshop, GIMP, Krita or Paint.NET | [Editing textures](Editing-Textures) |
-| Paint directly on the model | [Painting in Substance Painter](Painting-in-Substance-Painter) |
-| Bake my LivePose adjustments into an animation, fix an animation's skeleton or give bones back to physics | [Editing animations](Editing-Animations) |
-| Check my outfit for clipping while walking, or bring any animation into Blender | [Animations in Blender](Animations-in-Blender) |
-| Edit or export the game's own models (every hairstyle, face, gear piece) | [Game Files: browse and export](Game-Files) |
-| Get rid of a visible seam between face and body | [Fixing the neck seam](Fixing-the-Neck-Seam) |
-| Preview gear shaped for my race in Blender | [Racial scaling](Racial-Scaling) |
-| Undo a change or get an old version back | [Backups and undo](Backups-and-Undo) |
-| Change the cache folder, ports or notifications | [Settings](Settings) |
-| Fix something that isn't working | [Troubleshooting and FAQ](Troubleshooting-and-FAQ) |
+| Change a model in Blender | [Editing a model in Blender](Editing-a-Model-in-Blender) |
+| Save an edit as a new option, mod or mashup | [Export targets](Export-Targets-Options-Mods-and-Mashups) |
+| Edit a texture | [Editing textures](Editing-Textures) |
+| Paint on the model | [Painting in Substance Painter](Painting-in-Substance-Painter) |
+| Look into or change any mod | [The Mod Browser](The-Mod-Browser) |
+| Make a mod from another game's gear, weapons or animations | [Building a new mod](Building-a-New-Mod) |
+| Edit or export the game's own models | [Game Files](Game-Files) |
+| Bake a pose, repair a skeleton, free bones for physics | [Editing animations](Editing-Animations) |
+| Change an animation's length, sounds, effects or motion | [Editing the timeline](Editing-the-Timeline) |
+| Look at an animation in Blender | [Animations in Blender](Animations-in-Blender) |
+| Fix a skin seam | [Fixing skin seams](Fixing-the-Neck-Seam) |
+| Shrink textures, fix heels, paint my skin, send my character | [Quick Actions](Quick-Actions) |
+| Build body physics | [Body physics](Body-Physics) |
+| Undo something | [Backups and undo](Backups-and-Undo) |
+| Fix a problem | [Troubleshooting](Troubleshooting-and-FAQ) |

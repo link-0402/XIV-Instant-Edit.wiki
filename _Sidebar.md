@@ -4,6 +4,10 @@
 - [Installation and setup](Installation-and-Setup)
 - [The plugin window](The-Plugin-Window)
 
+**Mods**
+- [The Mod Browser](The-Mod-Browser)
+- [Building a new mod](Building-a-New-Mod)
+
 **Models**
 - [Editing a model in Blender](Editing-a-Model-in-Blender)
 - [Export targets, mods and mashups](Export-Targets-Options-Mods-and-Mashups)
@@ -17,10 +21,13 @@
 
 **Animations**
 - [Editing animations](Editing-Animations)
+- [Editing the timeline](Editing-the-Timeline)
 - [Animations in Blender](Animations-in-Blender)
 
 **Quick Actions**
-- [Fixing the neck seam](Fixing-the-Neck-Seam)
+- [Quick Actions](Quick-Actions)
+- [Fixing skin seams](Fixing-the-Neck-Seam)
+- [Body physics](Body-Physics)
 
 **Help**
 - [Backups and undo](Backups-and-Undo)

@@ -1,0 +1,36 @@
+The **Mod Browser** shows every mod in your Penumbra library. Open one to see what it's made of, change its files
+and send them to your editors, whether you're wearing it or not.
+
+<!-- SCREENSHOT: images/plugin/mod-browser.png | The Mod Browser tab: the Build, Import and Open folder tiles, Recent, and the mod tiles -->
+
+## The library
+
+- Click a tile to open the mod in its own window. Hover it to see what the mod changes.
+- **Search in** picks what to search: name, author, tag, folder, or what the mod changes (item, emote, face, hair,
+  idle).
+- **Show** filters **Active**, **Disabled**, **Not enabled anywhere** or **Duplicates**.
+- **Import a mod package** installs a `.pmp` or `.ttmp`. **Build a new mod** opens the
+  [build window](Building-a-New-Mod).
+
+## A mod window
+
+<!-- SCREENSHOT: images/plugin/mod-window.png | A mod window: contents on the left, a model's tree in the middle, the inspector on the right -->
+
+- **Left**: the mod's files, **By option** or **By kind**.
+- **Middle**: **Overview**, **Resources** (a model with its materials and textures), and **Check**.
+- **Right**: details of what you picked.
+
+To change the mod:
+
+- Drop a file on a tile to replace it. Undo brings back the original.
+- Drop files on an option, or use **Add files**, to add them.
+- Make, rename and remove groups and options.
+- **Pencil** and **brush** send files to Blender or your image editor, like On Screen.
+
+Changes are written straight into the mod. Only what you change is touched.
+
+## Check
+
+**Check** finds problems (missing files, variants, races, leftovers) and offers fixes. Nothing changes until you
+press **Apply**. **Clean up** shrinks textures, moves files and removes duplicates. Every fix is backed up ([how long](Backups-and-Undo));
+**Restore** puts it back.

@@ -1,109 +1,42 @@
-This page gets you from nothing to a working setup. It takes about ten minutes, most of which is Blender
-installing the add-on.
+## You need
 
-## What you need
+- XIVLauncher with Dalamud, and Penumbra 1.7.1.0 or newer.
+- Optional: Blender 4.5 or newer (5.2 for Magic Fit features), an image editor that saves 32-bit TGA (Photoshop,
+  GIMP, Krita, Paint.NET), Substance 3D Painter 10.0.1 or newer, SimpleHeels, Glamourer.
 
-| Program | Needed for | Notes |
-|---|---|---|
-| [XIVLauncher](https://goatcorp.github.io/) with Dalamud | everything | |
-| [Penumbra](https://github.com/xivdev/Penumbra) 1.7.1.0 or newer | everything | Instant Edit reads your mods through Penumbra and writes your edits back into them. |
-| [Blender](https://www.blender.org/) 4.5+ | model editing, animations in Blender (optional) | 4.5 LTS and 5.2 LTS are tested. Note that functions with MagicFit integration require Blender 5.2+ |
-| An image editor that saves 32-bit TGA files | texture editing (optional) | Photoshop CC or newer, GIMP 2.10 / 3.x, Krita 5 / 6, Paint.NET, or anything else that saves TGA. |
-| Adobe Substance 3D Painter 10.0.1 or newer | painting on the model (optional) |  |
-| SimpleHeels (Dalamud plugin) | baking pose adjustments into animations and applying heels offset (optional) |  |
-| Glamourer (Dalamud plugin) | automatic refresh of the on screen tab on character changes (optional) |  |
+## Install
 
-## Step 1: Install the plugin
-
-1. In the game, type `/xlsettings` and open the **Experimental** tab.
-2. Under **Custom Plugin Repositories**, paste this address and press **+**:
+1. Type `/xlsettings`, open **Experimental**, and add this under **Custom Plugin Repositories**. Tick **Enabled**
+   and press **Save and Close**.
 
    ```
    https://raw.githubusercontent.com/link-0402/DalamudPlugins/main/repo.json
    ```
 
-3. Tick **Enabled** next to it, then press **Save and Close**.
-4. Type `/xlplugins`, go to **All Plugins**, search for **XIV Instant Edit** and press **Install**.
+2. Type `/xlplugins` and install **XIV Instant Edit**.
+3. Type `/ie`. The setup window picks a cache folder and installs the Blender add-on, the TGA save scripts and the
+   Painter plugin for you. Close Blender while the add-on installs. Anything you skip can be done later in
+   [Settings](Settings).
 
-<!-- SCREENSHOT: images/plugin/custom-repo.png | Dalamud settings, Experimental tab, with the Instant Edit repository added -->
+<!-- SCREENSHOT: images/plugin/setup-blender.png | Setup window, Blender step with a found Blender and Install add-on -->
 
-## Step 2: Run the first-time setup
+## Check it works
 
-The first time you open the plugin (type `/ie`), a setup window walks you through everything. Press **Next** to go
-forward and **Back** to go back. Every step except the cache folder can be skipped and done later from
-[Settings](Settings).
+1. Start Blender, press **N** and open the **IE - Instant Edit** tab.
+2. The plugin's toolbar should show **Penumbra: OK** and **Blender: Online**.
 
-<!-- SCREENSHOT: images/plugin/setup-welcome.png | First-time setup, Welcome page with the plugin checks (Penumbra, Glamourer, SimpleHeels) -->
+- **Mismatch** means the plugin and add-on versions differ. Press **Update add-on** in **Settings > Editors**.
+- Painter: enable the plugin once in Painter under **Python > xiv_instant_edit**.
+- Give the TGA save scripts a hotkey in your image editor.
 
-1. **Welcome.** A short overview, and a check of the plugins Instant Edit works with. Penumbra is required;
-   Glamourer and SimpleHeels are optional.
-2. **Cache.** Choose a folder where Instant Edit keeps its working files: models on their way to Blender, the TGA
-   files you're editing, a library of skeletons for animations as well as backups for various functions. Pick a drive with a few GB free.
-   **Use the default** puts it in your local app data folder on the Windows drive. Instant Edit makes its own
-   sub-folder inside the folder you choose.
-3. **Blender.** Setup lists every Blender version it finds on your PC. Press **Install add-on** next to the one you use.
-   - Blender must be **closed** while it installs.
-   - The add-on is installed from GitHub with **Check for Updates on Startup** turned on, so it updates itself
-     together with the plugin.
-   - A Blender installation that isn't listed (for example one unpacked from a ZIP) can be added with
-     **Add a Blender that isn't listed**.
-4. **Textures.** Pick the image editor you want textures to open in. For Photoshop, GIMP and Krita, press
-   **Install save scripts**: they add a one-click "save as flattened TGA" command
-   (see [Editing textures](Editing-Textures#saving-the-right-way)). Photoshop asks for administrator permission,
-   because its scripts folder is in Program Files. Paint.NET needs nothing. You'll need to map a hotkey for the save scripts yourself.
-5. **Painter** (optional). Tick **Paint textures in Substance Painter** and press **Install Painter plugin**.
-   Then start Painter once and enable the plugin under **Python > xiv_instant_edit**.
-6. Press **Finish**.
+## Installing the add-on by hand
 
-<!-- SCREENSHOT: images/plugin/setup-blender.png | First-time setup, Blender step with a found Blender and the Install add-on button -->
+In Blender: **Edit > Preferences > Get Extensions > Repositories > + > Add Remote Repository**, enter this, tick
+**Check for Updates on Startup**, then install **XIV Instant Edit**.
 
-## Step 3: Check that everything connects properly
+```
+https://raw.githubusercontent.com/link-0402/XIV-Instant-Edit/main/Blender-Addon/blender_repo/index.json
+```
 
-1. Start Blender. In the 3D Viewport, press **N** to open the sidebar and click the **IE - Instant Edit** tab.
-   The link icon in the **Instant Edit** header shows that Blender is listening.
-2. In game, type `/ie`. The toolbar of the plugin window shows status dots:
-   - **Penumbra: OK** means Penumbra is running.
-   - **Blender: Online** means Blender and the add-on are running and are the same version as the plugin.
-     **Mismatch** means one of them is older: update it (see below).
-   - **Painter** appears when Substance Painter painting is turned on.
-
-<!-- SCREENSHOT: images/plugin/status-dots.png | The toolbar with Penumbra OK and Blender Online status dots -->
-
-That's it. Continue with [a tour of the plugin window](The-Plugin-Window) or go straight to
-[your first model edit](Editing-a-Model-in-Blender).
-
-## Installing the Blender add-on by hand
-
-Setup does this for you. If you prefer to do it yourself:
-
-1. In Blender, open **Edit > Preferences > Get Extensions**.
-2. Click **Repositories**, then **+**, then **Add Remote Repository**.
-3. Enter this address:
-
-   ```
-   https://raw.githubusercontent.com/link-0402/XIV-Instant-Edit/main/Blender-Addon/blender_repo/index.json
-   ```
-
-4. Tick **Check for Updates on Startup** (strongly recommended).
-5. Find **XIV Instant Edit** in the list and click **Install**.
-
-## Keeping things up to date
-
-The plugin and the Blender add-on must always be the **same version**. Other combinations are not supported
-and can lead to unexpected results or errors.
-
-- The plugin updates through Dalamud like any other plugin.
-- The add-on updates when Blender starts, if **Check for Updates on Startup** is on. Blender's updater sometimes
-  misses an update: if the plugin shows **Mismatch**, open **Settings > Editors** in the plugin and press
-  **Update add-on**, or update it in Blender's **Get Extensions**.
-- When Settings offers **Update save scripts** or **Update Painter plugin**, press it and restart that program.
-
-## Programs setup can't find
-
-Setup looks in the usual Windows places: the installed-apps list, Program Files, Steam libraries and running
-programs. It does not find Microsoft Store versions, or native Linux programs next to a Wine install of the game.
-Set those up by hand: the add-on as above, and the save scripts from the
-[Tools folder](https://github.com/link-0402/XIV-Instant-Edit/tree/main/Tools).
-
-Setup still lists versions it can't use, with the reason (for example a Blender that is too new, GIMP before 2.10,
-Krita before 5, Painter before 10.0.1), but won't install into them.
+Setup can't find Microsoft Store programs or native Linux programs. Install those by hand; the save scripts are in
+the [Tools folder](https://github.com/link-0402/XIV-Instant-Edit/tree/main/Tools).
