@@ -13,6 +13,7 @@ Substance Painter, and saves your changes straight back into your Penumbra mods.
 | Save an edit as a new option, mod or mashup | [Export targets](Export-Targets-Options-Mods-and-Mashups) |
 | Edit a texture | [Editing textures](Editing-Textures) |
 | Paint on the model | [Painting in Substance Painter](Painting-in-Substance-Painter) |
+| Edit a material | [Editing materials](Editing-Materials) |
 | Look into or change any mod | [The Mod Browser](The-Mod-Browser) |
 | Make a mod from another game's gear, weapons or animations | [Building a new mod](Building-a-New-Mod) |
 | Edit or export the game's own models | [Game Files](Game-Files) |

@@ -1,0 +1,31 @@
+The **Material** window edits a material with every setting named, and shows your changes on your character before you
+save. Open it with the palette button or **Edit material** in a material's menu in On Screen or Game Files, or
+**Open in the Material editor** in a mod window.
+
+<!-- SCREENSHOT: images/plugin/material-window.png | The Material window on a gear material, with the Colour rows tab open -->
+
+1. Change the **Shader**, its switches, the **Textures** or the **Values**. Value and colour row changes show at once;
+   changing the shader or a texture redraws your character.
+2. On **Colour rows**, pick a pair to edit its two rows. Greyed pairs aren't used by the index texture.
+3. **Presets** sets up an effect in one click and says what else it needs.
+4. **Save** writes into the mod (backed up first) or, for a game file, into a new mod.
+
+| Preset | What it does |
+|---|---|
+| Metal | Rows reflect like metal; checks the mask |
+| Glow | Rows (or the glow colour) light up |
+| Scrolling pattern | A pattern scrolls across the rows, like RGB hair |
+| Glass | See-through glass that bends what's behind it |
+| See-through | The material's alpha shows through |
+| Matcap | A matcap image shades it |
+| Dyeable | Rows take dyes |
+| Detail pattern | A fine pattern over the rows or skin |
+| Velvet | Soft sheen at the edges |
+| Clean up | Removes settings the shader ignores |
+
+## Good to know
+
+- Hover a pair to see where it is on your character. **Show where** marks it on the index texture.
+- Pick preview dyes on **Colour rows**; **Bake** writes them into the rows.
+- **Undo last save** in the window's menu puts back the file from before your last save.
+- Closing the window puts your character's own look back. Your unsaved changes stay until you open another material.

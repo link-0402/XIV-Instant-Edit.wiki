@@ -18,6 +18,7 @@
 **Textures**
 - [Editing textures](Editing-Textures)
 - [Painting in Substance Painter](Painting-in-Substance-Painter)
+- [Editing materials](Editing-Materials)
 
 **Animations**
 - [Editing animations](Editing-Animations)
