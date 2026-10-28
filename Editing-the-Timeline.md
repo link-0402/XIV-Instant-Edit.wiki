@@ -44,6 +44,14 @@ keys them at the playhead.
 
 <!-- SCREENSHOT: images/plugin/bones-window.png | The Bones window with the body map, an arm selected and the rotation ball -->
 
+**Motion keys:** the small ticks along the bottom of the clip band are key poses of the motion. Click one to add a
+**Motion keys** layer at that frame. Its bone rows show the motion's own markers as hollow circles; click one to jump
+there. A change to a bone fades out over the next markers, so the edit stays local. **Reach** sets how many markers it
+spreads over, and **Detail** how closely they follow the motion. It's a normal Offset layer: mute it to see the
+original motion.
+
+<!-- SCREENSHOT: Motion keys layer with markers -->
+
 ## Preview
 
 In GPose, **Preview** plays the edited animation on your character without saving. **Live** shows bone layer changes
