@@ -14,7 +14,7 @@ it plays, and how it moves. Open it from the **Animations** tab with **Open time
 ## Cut and loop
 
 - Press **C** to cut the motion at the playhead. Select a part to **Remove part**; the parts blend into each other.
-- **Fix loop** in the side panel smooths a loop that stalls or jumps when it starts over.
+- The clip band's end shows whether a loop starts over cleanly. Add **Close loop** to smooth one that jumps.
 - Sounds that play across a cut can be cut with it, so music stays in step.
 
 ## Sounds
