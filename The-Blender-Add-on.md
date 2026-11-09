@@ -9,7 +9,7 @@ Everything is in the **IE - Instant Edit** tab of the 3D Viewport's sidebar (pre
 | **Pose** | Shows an armature in one of its actions or its rest pose. Exports always use the rest pose. |
 | **Simple Export / Import** | MDL, FBX and glTF files on disk, without the game |
 | **Backups** | Copies of models before an export replaces them. See [Backups and undo](Backups-and-Undo). |
-| **Tools** | Vertex Data, Remove Hidden Vertices, Apply Racial Scaling, Combine Armatures, naming helpers |
+| **Tools** | Remove Hidden Vertices, Apply Racial Scaling, Combine Armatures, naming helpers |
 
 ## Mesh Groups
 
@@ -20,10 +20,10 @@ Everything is in the **IE - Instant Edit** tab of the 3D Viewport's sidebar (pre
 - **Untangle Mesh Groups** fixes parts that share a number or a material.
 - Right-click a part for **Generate Duplicate with Backfaces** and **Remove Hidden Vertices**.
 - Meshes named like `Collar 2.1` (TexTools) can be renamed with **Tools > Move Mesh IDs to Front**.
+- Exports set UV2, vertex colours and hair flow the way the game's own models have them.
 
 ## Tools
 
-- **Vertex Data**: clear UV2, copy UV1 into UV2, clear vertex colours or hair flow.
 - **Remove Hidden Vertices**: deletes skin no camera can see, such as under a top.
 - **Apply Racial Scaling...**: reshapes meshes for another race ([Racial scaling](Racial-Scaling)).
 
