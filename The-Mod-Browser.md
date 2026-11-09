@@ -16,16 +16,18 @@ and send them to your editors, whether you're wearing it or not.
 
 <!-- SCREENSHOT: images/plugin/mod-window.png | A mod window: contents on the left, a model's tree in the middle, the inspector on the right -->
 
-- **Left**: the mod's files, **By option** or **By kind**.
-- **Middle**: **Overview**, **Resources** (a model with its materials and textures), and **Check**.
-- **Right**: details of what you picked.
+- **Left**: the mod's items and files, **By option** or **By item**. Files no item uses are under **Other files**.
+- **Middle**: **Overview**, **Set-up** (an item's models, materials and textures), **Add from game** and **Check**.
+- **Right**: details of what you picked. Pick the mod to edit its name, author, version, website, description and
+  tags.
 
 To change the mod:
 
 - Drop a file on a tile to replace it. Undo brings back the original.
 - Drop files on an option, or use **Add files**, to add them.
 - Make, rename and remove groups and options.
-- **Pencil** and **brush** send files to Blender or your image editor, like On Screen.
+- **Pencil** and **brush** send files to Blender or your image editor, like On Screen. An item's tiles in
+  **Set-up** have them too.
 
 Changes are written straight into the mod. Only what you change is touched.
 
