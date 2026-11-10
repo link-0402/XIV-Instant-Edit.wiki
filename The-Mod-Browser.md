@@ -26,6 +26,8 @@ To change the mod:
 - Drop a file on a tile to replace it. Undo brings back the original.
 - Drop files on an option, or use **Add files**, to add them.
 - Make, rename and remove groups and options.
+- Right-click a file, option or group to **Copy** it, then paste it into any open mod. A pasted group can
+  **Move to** that mod's item.
 - **Pencil** and **brush** send files to Blender or your image editor, like On Screen. An item's tiles in
   **Set-up** have them too.
 

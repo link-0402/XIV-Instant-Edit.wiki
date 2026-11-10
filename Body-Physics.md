@@ -1,19 +1,28 @@
-The **Body Physics** window (Beta) builds the physics for your chest and the areas your skeleton mod adds bones for,
-like IVCS and YAS butts, thighs and bellies. Open it with **Open the builder** on its [Quick Actions](Quick-Actions)
-card.
+The **Body Physics** window (Beta) builds physics for your chest and the areas your skeleton mod adds bones for. Open it with **Open the builder** on its [Quick Actions](Quick-Actions) card.
 
 <!-- SCREENSHOT: images/plugin/body-physics.png | The Body physics window with an area selected and its sliders -->
 
-1. **Start from** the game's file, what's **Loaded now**, your own physics mod or a `.phyb` file.
-2. Pick an area and set its **Intensity** (**Firm** to **Very soft**), or tune the sliders. **Add** offers areas your
-   skeleton has bones for. Rarely used settings are under **Advanced**.
-3. **Fit to my body** sizes the collision to your body and places the breast tips.
-4. **Preview** to see it on your character. Your mods don't change.
-5. **Save** and type a mod name. Each name is its own mod, so you can keep several and switch in Penumbra.
+1. Under **Start from**, pick **The game's file**, **Loaded now** (opens your saved mod, if it's on) or **A file** (a
+   `.phyb`).
+2. Pick an area and tune its sliders. **Add an area** offers areas your skeleton has bones for. Each setting sits in
+   the group of the part it changes: **Bones**, **Tip**, **Swing limit**, **Spring**, **Collision with** and
+   **Wind and gravity**.
+3. **Fit to my body** measures your body, with your gear off, and lists the collision sizes and breast tips it would
+   change. Untick any you don't want, then apply.
+4. **Preview** to see it on your character, or tick **Auto** to preview after every change. Your mods don't change.
+   **Stop preview** puts your saved physics back.
+5. **Save** and type a **Mod name**. Each name is its own mod, so you can keep several and switch in Penumbra. Saving
+   turns your other saved physics mods for your race off.
 
 ## Good to know
 
 - Red problems must be fixed before you preview or save.
+- **Fit to my body** puts each breast tip in the middle of the breast, and fits left and right the same where your body is shaped the same.
 - In GPose, the walk and run buttons make your character move in place so you can watch it.
 - The eye button shows the area on your character: its tip, swing cone and what it bumps into.
-- **Turn mine off** turns off the physics mods you saved here.
+- Click a part on your character to jump to its settings. The groups use the same colours. With **Other areas** ticked
+  under the eye, click another area to edit it.
+- Drag the spring's dot on your character to move where it pulls.
+- To use your other physics mods again, turn the ones you saved off in Penumbra.
+- **Add an area** also offers IVCS groin bones, earring bones and hair skeletons made with Instant Edit, starting from
+  values common physics presets use.

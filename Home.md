@@ -1,7 +1,8 @@
 # XIV Instant Edit
 
-A Dalamud plugin that sends the models, textures and animations you see in game to Blender, your image editor or
-Substance Painter, and saves your changes straight back into your Penumbra mods.
+A Dalamud plugin and Blender extension for editing your character's models, textures, materials, animations and
+physics in FFXIV. Browse and build mods, edit them in Blender or Substance Painter, and save straight back into
+Penumbra.
 
 <!-- SCREENSHOT: images/plugin/main-window.png | The plugin window, On Screen tab with a character's gear listed -->
 
@@ -21,7 +22,10 @@ Substance Painter, and saves your changes straight back into your Penumbra mods.
 | Change an animation's length, sounds, effects or motion | [Editing the timeline](Editing-the-Timeline) |
 | Look at an animation in Blender | [Animations in Blender](Animations-in-Blender) |
 | Fix a skin seam | [Fixing skin seams](Fixing-the-Neck-Seam) |
-| Shrink textures, fix heels, paint my skin, send my character | [Quick Actions](Quick-Actions) |
+| Shrink textures, fix heels, paint my skin, send my character, head tracking | [Quick Actions](Quick-Actions) |
 | Build body physics | [Body physics](Body-Physics) |
+| Add earring physics to a custom face | [Earring physics](Earring-Physics) |
+| Give hair its own skeleton and physics | [Hair physics](Hair-Physics) |
+| Export a model at every Magic Fit size | [Multi-size export](Multi-Size-Export) |
 | Undo something | [Backups and undo](Backups-and-Undo) |
 | Fix a problem | [Troubleshooting](Troubleshooting-and-FAQ) |

@@ -7,7 +7,7 @@ Everything is in the **IE - Instant Edit** tab of the 3D Viewport's sidebar (pre
 | **Instant Edit** | Models from the game, the export target and **Quick Export**. See [Editing a model](Editing-a-Model-in-Blender). |
 | **Mesh Groups** | The model's groups, parts, attributes and materials, as the game sees them |
 | **Pose** | Shows an armature in one of its actions or its rest pose. Exports always use the rest pose. |
-| **Simple Export / Import** | MDL, FBX and glTF files on disk, without the game |
+| **Simple Export / Import** | MDL, FBX and glTF files on disk, without the game. **Save to Stash** puts an MDL in the Import package stash. |
 | **Backups** | Copies of models before an export replaces them. See [Backups and undo](Backups-and-Undo). |
 | **Tools** | Remove Hidden Vertices, Apply Racial Scaling, Combine Armatures, naming helpers |
 
@@ -26,6 +26,7 @@ Everything is in the **IE - Instant Edit** tab of the 3D Viewport's sidebar (pre
 
 - **Remove Hidden Vertices**: deletes skin no camera can see, such as under a top.
 - **Apply Racial Scaling...**: reshapes meshes for another race ([Racial scaling](Racial-Scaling)).
+- **Split by Material**: in the Material Properties menu. Makes one mesh per material.
 
 Blender listens for the plugin on port **42424**. If you change it in the add-on's preferences, change it in the
 plugin's [Settings](Settings) too.

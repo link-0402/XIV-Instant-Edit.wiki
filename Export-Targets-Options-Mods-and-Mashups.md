@@ -26,7 +26,7 @@ If the menu shows **Load Mod Options**, click it to load the mod's groups.
 ## Attribute toggles
 
 Give parts attributes with **+** in Mesh Groups, then tick **Create Penumbra Attribute Group** in the Quick Export
-options (the gear). The mod gets a group that turns them on and off.
+options (the gear). The mod gets a group that turns them on and off (like `atr_tv_a` for part a of a top).
 
 ## Magic Fit sizes
 

@@ -26,4 +26,8 @@
 - Drop an image on a texture row and hold it there for a second to replace the texture. **Undo replace** is in the
   dots menu.
 - Hover a row for a preview. Hold **Shift** to see a texture's alpha.
+- Hover a material to light up the parts of your character it covers.
+- Your character's modded VRAM and triangle count show next to the filters.
+- A texture's dots menu has **Edit as a separate copy** (edits a copy only its material uses) and **Duplicate into source mod** (copies a shared texture, like a MatCap library's, into the material's mod).
+- A texture menu can also **Resize** to a preset size or replace it with a plain dummy for its slot, like a flat normal map. Undo is in the same menu.
 - **Include vanilla** also lists files no mod replaces. Editing one makes a new mod.

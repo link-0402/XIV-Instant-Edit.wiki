@@ -4,7 +4,7 @@
 
 <!-- SCREENSHOT: images/plugin/texture-row.png | On Screen filtered to Textures, with a hover preview and the brush button -->
 
-Every save makes a backup first. Other models that use the same texture change too.
+Every save makes a backup first. If other models use the same texture file, they will be affected too.
 
 ## Save scripts
 
@@ -21,8 +21,8 @@ A variant becomes an option in a `<texture> variants` group of the mod.
 
 ## Good to know
 
-- Sizes up to 8192, divisible by 4.
-- Edits keep the original compression. Turn off **Recompress saved textures** (sliders) to save uncompressed.
+- Sizes must be a power of two on each side (4, 8, 16 and so on), up to 8192.
+- A compressed texture you save stays compressed unless that would change how it looks.
 - Unmodded textures (**Include vanilla**) ask for a mod name on the first save.
 
 ## Sessions

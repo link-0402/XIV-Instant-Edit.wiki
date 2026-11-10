@@ -13,15 +13,15 @@ The status strip at the bottom of the plugin window usually says what went wrong
 ## Textures
 
 - **The game didn't update**: save over the same TGA, flattened, 32-bit with alpha. Check the session isn't paused.
-- **Blocky edit**: turn off **Recompress saved textures** (sliders).
+- **Blocky edit**: the texture was compressed and the compression changed how it looks. Try replacing the texture with an uncompressed copy.
 - **Painter dot off**: enable **Python > xiv_instant_edit** in Painter. After updates, press
   **Update Painter plugin** and restart Painter.
 
 ## Animations
 
 - **Not listed**: play it outside combat.
-- **Skeleton not found**: **Rebuild skeleton library** in **Settings > Cache**.
-- **An edit was interrupted**: undo it in the Timeline window's **Edits** tab.
+- **Skeleton not found**: turn on **Read my installed mods** in **Settings > Cache**, then **Rebuild skeleton library**.
+- **An edit was interrupted**: undo it in **Saved edits** on the Timeline's start page.
 
 ## Reporting a bug
 

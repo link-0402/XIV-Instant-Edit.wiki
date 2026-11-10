@@ -1,0 +1,24 @@
+Hair weighted with [Magic Fit's](https://github.com/link-0402/MagicFit) **Hair Weights** gets its own skeleton.
+Quick Export sets the hair's EST entry in Penumbra automatically, in every option that uses the model.
+
+<!-- SCREENSHOT: images/plugin/hair-physics.png | Quick Export showing "Sets hair EST entry" after exporting hair weighted with Hair Weights -->
+
+## How it works
+
+1. Weight the hair in Blender with Magic Fit's **Hair Weights**.
+2. The meshes get `xiv_est_hair` and `xiv_est_race` tags. The Instant Edit panel shows **Sets hair EST entry**
+   with the skeleton ID.
+3. Press **Quick Export**. The plugin sets the EST entry in Penumbra so the game loads the hair skeleton.
+
+Exporting the hair without Hair Weights tags takes back only the entry Quick Export set. Restoring a backup
+restores the entry too.
+
+## Physics
+
+Open the [Body Physics](Body-Physics) builder and **Add an area** for the hair skeleton's chains. The builder
+offers areas your skeleton has bones for, starting from values common physics presets use.
+
+## Good to know
+
+- The EST entry is per race. If the hair is tagged for one race and you export it on another, no entry is set.
+- Hair Weights removes the tags when it re-weights, so the skeleton always matches the latest weighting.

@@ -30,6 +30,11 @@
 - [Fixing skin seams](Fixing-the-Neck-Seam)
 - [Body physics](Body-Physics)
 
+**Magic Fit**
+- [Earring physics](Earring-Physics)
+- [Hair physics](Hair-Physics)
+- [Multi-size export](Multi-Size-Export)
+
 **Help**
 - [Backups and undo](Backups-and-Undo)
 - [Settings](Settings)

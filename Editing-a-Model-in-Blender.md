@@ -13,11 +13,11 @@ delete it before you export.
 
 ## Rules
 
-- Meshes must be triangulated. A Triangulate modifier is fine.
-- Every vertex needs a bone weight.
+- Meshes must be triangulated. An active Triangulate modifier also works and is applied on export.
+- Every vertex needs to be weighted to at least one bone of its armature.
 - Mesh names set the group and part, like `2.1 Collar`.
 
-The panel lists anything that breaks these, with the meshes to fix.
+The panel lists anything that breaks these, with the meshes to fix. Quick Export refuses when there are readiness errors and says what to fix.
 
 ## Good to know
 
@@ -27,5 +27,8 @@ The panel lists anything that breaks these, with the meshes to fix.
 - The gear next to Quick Export picks which **Parts** to export, sets a **Shortcut** and can
   **Create Penumbra Attribute Group**.
 - To save somewhere other than the original file, see [Export targets](Export-Targets-Options-Mods-and-Mashups).
-- Hair weighted with Magic Fit's **Hair Weights** sets the hair's skeleton (EST entry) when exported.
+- Hair weighted with [Magic Fit's](https://github.com/link-0402/MagicFit) **Hair Weights** sets the hair's skeleton
+  (EST entry) when exported.
 - Heels: give a part the attribute `heels_offset=0.15`, or turn on **Options > Export > Calculate Heels Offset**.
+  **Heels offset** in [Quick Actions](Quick-Actions) can also do it afterwards for any model you wear that sets your
+  height.
