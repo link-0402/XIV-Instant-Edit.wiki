@@ -1,4 +1,4 @@
-Open with `/iesettings` or the cog in the title bar. **Run setup again** reopens the setup window.
+Open with `/iesettings` or the cog in the main window's header. **Run setup again** reopens the setup window.
 
 <!-- SCREENSHOT: images/plugin/settings-editors.png | The Settings window on the Editors tab -->
 
