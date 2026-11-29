@@ -14,7 +14,9 @@ delete it before you export.
 ## Rules
 
 - Meshes must be triangulated. An active Triangulate modifier also works and is applied on export.
-- Every vertex needs to be weighted to at least one bone of its armature.
+- Every vertex needs to be weighted to at least one bone of its armature. A mesh without an armature gets the
+  model's on export.
+- Export applies each mesh's location, rotation and scale.
 - Mesh names set the group and part, like `2.1 Collar`.
 
 The panel lists anything that breaks these, with the meshes to fix. Quick Export refuses when there are readiness errors and says what to fix.
