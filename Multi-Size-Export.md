@@ -12,4 +12,6 @@ size becomes an option of one group, so the wearer picks their size in Penumbra.
 
 - Blender stays responsive while exporting. Press **Esc** to cancel.
 - The option names match the size names in Magic Fit's Resize panel.
+- YAB sizes are listed one body at a time (Rue, YAB, Lava, LaRue), biggest first, Buff sizes last, with a `----------`
+  option between bodies. Exporting into the group again sorts it the same way, so re-pick your size in Penumbra.
 - Also listed on [Export targets, mods and mashups](Export-Targets-Options-Mods-and-Mashups#magic-fit-sizes).
