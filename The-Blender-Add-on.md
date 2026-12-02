@@ -18,7 +18,7 @@ Everything is in the **IE - Instant Edit** tab of the 3D Viewport's sidebar (pre
 - Click a part to select it. **+** adds an attribute; click an attribute to remove it.
 - Click a grip, move, and click again to reorder parts and groups.
 - **Untangle Mesh Groups** fixes parts that share a number or a material.
-- Right-click a part for **Generate Duplicate with Backfaces** and **Remove Hidden Vertices**.
+- Right-click a part for **Duplicate with Backfaces** and **Remove Hidden Vertices**.
 - Meshes named like `Collar 2.1` (TexTools) can be renamed with **Tools > Move Mesh IDs to Front**.
 - Exports set UV2, vertex colours and hair flow the way the game's own models have them.
 
