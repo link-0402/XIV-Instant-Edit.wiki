@@ -98,7 +98,7 @@ as you make them; drag the gizmo on a bone to pose it directly.
 
 1. **Animation** > **Send motion to Blender**.
 2. Edit the action in Blender.
-3. **Motion from Blender** brings it back as the animation's motion. Save as usual.
+3. **Get motion from Blender** brings it back as the animation's motion. Save as usual.
 
 ## Actors and partners
 

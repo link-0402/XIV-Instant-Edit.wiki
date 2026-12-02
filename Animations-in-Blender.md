@@ -6,7 +6,7 @@ Send an animation to Blender as an action on your armature, for example to check
 | **Record live pose** | Exactly what the game shows, physics included | Timeline window, **Record** on the start page |
 | **Pencil** on a `.pap` | Any mod's animation, without playing it | A [mod window](The-Mod-Browser) |
 | **Send my character** | Your whole character, posed | [Quick Actions](Quick-Actions) |
-| **Send motion to Blender** | The motion to edit and bring back with **Motion from Blender** | [Timeline window](Editing-the-Timeline), Blender button |
+| **Send motion to Blender** | The motion to edit and bring back with **Get motion from Blender** | [Timeline window](Editing-the-Timeline), Blender button |
 
 <!-- SCREENSHOT: images/blender/animation-action.png | Blender with a walk recording playing on the armature and the Pose panel -->
 

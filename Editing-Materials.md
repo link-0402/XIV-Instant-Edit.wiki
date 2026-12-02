@@ -1,6 +1,6 @@
 The **Material** window edits a material with every setting named, and shows your changes on your character before you
 save. Open it with the palette button or **Edit material** in a material's menu in On Screen or Game Files, or
-**Open in the Material editor** in a mod window.
+**Open in Material editor** in a mod window.
 
 <!-- SCREENSHOT: images/plugin/material-window.png | The Material window on a gear material, with the Colour rows tab open -->
 
