@@ -21,7 +21,7 @@ A variant becomes an option in a `<texture> variants` group of the mod.
 
 ## Good to know
 
-- Sizes must be a power of two on each side (4, 8, 16 and so on), up to 8192.
+- Sizes must be even on each side, from 4 up to 8192.
 - A compressed texture you save stays compressed unless that would change how it looks.
 - Unmodded textures (**Include vanilla**) ask for a mod name on the first save.
 
