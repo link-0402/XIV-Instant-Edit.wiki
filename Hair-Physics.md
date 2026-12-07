@@ -10,8 +10,8 @@ Quick Export sets the hair's EST entry in Penumbra automatically, in every optio
    with the skeleton ID.
 3. Press **Quick Export**. The plugin sets the EST entry in Penumbra so the game loads the hair skeleton.
 
-Exporting the hair without Hair Weights tags takes back only the entry Quick Export set. Restoring a backup
-restores the entry too.
+Exporting the hair without Hair Weights tags removes only the entry Quick Export set. Restoring a backup restores the
+entry too.
 
 ## Physics
 

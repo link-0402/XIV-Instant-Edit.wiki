@@ -8,7 +8,7 @@ save. Open it with the palette button or **Edit material** in a material's menu 
    changing the shader or a texture redraws your character.
 2. On **Colour rows**, pick a pair to edit its two rows. Greyed pairs aren't used by the index texture.
 3. **Presets** sets up an effect in one click and says what else it needs.
-4. **Save** writes into the mod (backed up first) or, for a game file, into a new mod.
+4. Press **Save** to write into the mod after making a backup, or into a new mod for a game file.
 
 | Preset | What it does |
 |---|---|
@@ -29,6 +29,7 @@ save. Open it with the palette button or **Edit material** in a material's menu 
 - Pick preview dyes on **Colour rows**; **Bake** writes them into the rows.
 - The eyedropper in the toolbar copies the colour row of a spot you click on your character. Paste it like a copied row.
 - Drop an image on a texture to use it there. Save adds it to the mod.
-- **Make dyeable** on the Diffuse texture turns a material with a diffuse into a dyeable one. Each colour part of the diffuse gets its own pair.
+- Press **Make dyeable** on the Diffuse texture to make a material with a diffuse dyeable. Each colour part of the
+  diffuse gets its own pair.
 - **Undo last save** in the window's menu puts back the file from before your last save.
 - Closing the window puts your character's own look back. Your unsaved changes stay until you open another material.

@@ -5,38 +5,39 @@ it plays, and how it moves. Open it with the main window's **Animations** button
 
 ## Basics
 
-- Drag events to move them, drag their edges to resize. Double-click a lane to add to it. Right-click for more.
+- Drag events to move them, and drag their edges to resize them. Double-click a lane to add an event, or right-click
+  for more options.
 - Type a new **Length** in the side panel with nothing selected, or drag the end of the ruler.
 - **Add** adds an **Expression**, **Lip sync**, **Sound**, **Effect**, **Prop** or a bone layer. **Import file** adds
   your own .wav, .ogg, .scd or .avfx.
 - A duplicated or pasted sound or effect follows its original: change the original and the copies change too. **Choose**
   on any of them swaps the file for all. **Unlink** on a copy edits it on its own.
-- Events you copy also paste into another actor's timeline, such as a partner's.
+- You can also paste copied events into another actor's timeline, such as a partner's.
 - A prop that bends gets a row under its actor. Click it to animate the prop: it follows you, starts still or starts
   from its saved motion, with layers on top. Its changes show in **Preview**.
 - **From a mod** in the prop picker also lists rings, accessories and other gear. Items that bend follow the animation.
 - Faces from different expression sets can share a timeline. Saving copies them into your **Instant Edit Expressions**
   library, for your race and face. **From** in the face picker shows one mod's faces, or the game's.
-- A moving face has a **Speed** in the side panel, like 50 for half speed.
+- A moving face has a **Speed** setting in the side panel, such as 50 for half speed.
 - Open a face while your previewed body animation plays, and the body keeps playing with your edits under it.
 - **Add lip sync** on a sound makes lips that follow it: the mouth opens with the sound and rounds or widens with its
   tone. They move with the sound and are made again on every save or preview. Some faces, like Angry or a big laugh,
   hold the mouth still, as with the game's own lips.
 - Tick **Weight** under **Mouth open** to draw how wide the lips open over the sound, as with a layer's weight.
-- The side panel shows what you select. With nothing selected, or after a click on the Motion lane's name, it shows the
-  clip: **Source**, **Length** and **Bones kept** (**Edit** to untick bones).
+- The side panel shows what you select. With nothing selected, or when you click the Motion lane's name, it shows the
+  clip's **Source**, **Length** and **Bones kept** (press **Edit** to untick bones).
 - The menu bar has **Animation**, **Edit** (Undo, Redo and the selection's right-click items), **Add**, **View** and **Help**.
 - Notes show on one line under the controls. **+N notes** lists them all; a dismissed note comes back when it changes.
 
 ## Cut and loop
 
-- Picked keys: **S** scales their timing about the playhead, **Ctrl+D** copies them to the playhead, and right-click
-  has **Reverse timing**.
+- With keys selected, **S** scales their timing around the playhead, **Ctrl+D** copies them to the playhead, and
+  right-click offers **Reverse timing**.
 - Press **C** to cut the motion at the playhead. Select a part to **Remove part**; the parts blend into each other.
 - Drag a part to the right to leave a gap before it. A blend fills the gap. Drag it back to close the gap.
 - Shift+drag a part's right edge, or set **Plays over** in its panel, to play only that part slower or faster.
-- Pick **Play it again** under **Longer** in the Length popup: a longer clip plays its motion again instead of
-  stretching it. **Repeat part** in the clip menu plays a part again in place.
+- Pick **Play it again** under **Longer** in the Length popup so a longer clip repeats its motion instead of stretching
+  it. **Repeat part** in the clip menu plays a part again in place.
 - The clip band's end shows whether a loop starts over cleanly. Add **Close loop** to smooth one that jumps. Its **Smooth seam** rebuilds the frames at the seam.
 - Sounds that play across a cut can be cut with it, so music stays in step.
 - Actors whose clips have the same length and cuts stay in step: a cut, length, speed or blend on one happens on all of
@@ -48,7 +49,7 @@ Select a sound and open **Sound file** in its properties: change the **Volume** 
 replace sounds, and press the speaker to listen in game. If other animations use the same file, Save asks whether
 to change it **Everywhere** or **Only here**.
 
-To cut a sound short, drag its bar's right end, or just right of its start to cut the beginning. **Plays** and **Fade out** in **Sound file** do the same by number, and **End at playhead** cuts it where the playhead is. Lip sync follows the cut.
+To cut a sound short, drag its bar's right end, or drag right of its start to trim the beginning. **Plays** and **Fade out** in **Sound file** do the same by number, and **End at playhead** cuts it where the playhead is. Lip sync follows the cut.
 
 Import your own sounds (wav, ogg or scd) and effects (avfx). They are saved into the mod with the animation.
 A copy of the mod made outside Instant Edit can lose those files: the save row then warns that a sound has no file.
@@ -57,13 +58,13 @@ A random set plays at most 16 sounds; the game skips any past 16.
 To keep imports in a sound or effect library instead, add the mod under **Libraries** in [Settings](Settings), then pick it in the picker's **Save to**. The files go into that mod when you save, and the picker's **From** filter lists the library's files.
 To add, change or remove a library's sounds without an animation, click **Edit** on its row in **Libraries**. The Sound library window has the same sound controls and one **Save** for all of it, which you can undo from the **History** tab.
 
-Sounds can also come from a YouTube link, or from mp3, video and other audio files. The tools for it (yt-dlp and ffmpeg) download once, from Settings or when first needed.
+Sounds can also come from a YouTube link, or from mp3, video and other audio files. The required tools, yt-dlp and ffmpeg, download once from Settings or when first needed.
 
 A link layer can carry a sound. The sound starts at the link's **Start** frame, or at the link's position when **End** is empty.
 
 ## Effects
 
-Select an effect and use **Look**: tint, size, offset, colours, glow. **Reset look** undoes it.
+Select an effect and use **Look** to adjust tint, size, offset, colours and glow, or press **Reset look** to undo it.
 
 In GPose, a selected VFX effect that starts at the character, not on a bone, shows a gizmo: drag it to move the effect. While the preview plays, its moves show without pressing Preview again.
 
@@ -153,7 +154,7 @@ After a reload or a crash, the Timeline asks once to **Restore** your last state
 
 Press **Save**, pick **New mod**, **In place** or **New option** under **Save to** and press **Save** again. **Undo last save** puts it back. **New option** adds the animation as an option to the mod it comes from, or puts it into one of that mod's options; name the option before saving. Pick **New group** to put the new option in a new group of its own.
 
-**Expressions to** picks where copied expressions and lip sync go: **This mod** adds them to the mod with an **Expressions and lip sync** group (On, Off) in Penumbra, or pick your expression library. Untick it to keep them as last saved, which makes a save with lip sync much quicker; it stays on while you changed them since. **Sounds to** and **Effects to** do the same for new sounds and effects, and sounds and effects from your libraries are copied into the mod too.
+**Expressions to** picks where copied expressions and lip sync go: **This mod** adds them to the mod with an **Expressions and lip sync** group (On, Off) in Penumbra, or pick your expression library. Untick it to keep them as last saved, which makes a save with lip sync much quicker; it stays on if you changed them since. **Sounds to** and **Effects to** do the same for new sounds and effects, and sounds and effects from your libraries are copied into the mod too.
 
 With a partner's clip open too, **Save** saves every actor into one mod, each into an option of its own that's turned on in that actor's collection. Untick the ones to leave out.
 

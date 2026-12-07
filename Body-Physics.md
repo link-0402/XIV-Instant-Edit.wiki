@@ -4,17 +4,17 @@ The **Physics** window (Beta) builds physics for your chest and the areas your s
 
 1. Pick a file from the top strip: **Body**, **Face**, **Hair**, **Headgear** or **Top**. Hovering a tab names the mod it comes from. The body file opens first.
 2. Pick an **Area**, **Chain**, **Point** or **Collision shape** in the left outline. Use **+ Add** to add areas your skeleton has bones for, or **+ New** to create a collision shape. The pinned header at the top of the right pane shows what is selected, what edits affect, and the **Mirror L/R** toggle, followed by focused tabs (**Motion**, **Collisions**, **Points**, **Area settings**).
-3. **Fit to my body** measures your body, with your gear off, and lists the collision sizes and breast tips it would
-   change. Untick any you don't want, then apply.
-4. **Preview** to see it on your character, or tick **Auto** to preview after every change. Your mods don't change.
-   **Stop preview** puts your saved physics back.
-5. **Save** and type a **Mod name**. Each name is its own mod, so you can keep several and switch in Penumbra. Saving
-   turns your other saved physics mods for that file off. Or pick **Into** the mod the file came from; **Undo** puts
-   its old file back.
+3. Press **Fit to my body**. It measures your body, with your gear off, and lists the collision sizes and breast tips it
+   would change; untick any you don't want, then apply.
+4. Press **Preview** to see it on your character, or tick **Auto** to preview after every change. Your mods aren't
+   changed, and **Stop preview** puts your saved physics back.
+5. Press **Save** and type a **Mod name**. Each name is its own mod, so you can keep several and switch in Penumbra.
+   Saving turns off your other saved physics mods for that file. Or pick **Into** to save into the mod the file came
+   from; **Undo** puts its old file back.
 
 ## Good to know
 
-- Red problems must be fixed before you preview or save.
+- Fix any red problems before you preview or save.
 - **Fit to my body** puts each breast tip in the middle of the breast, and fits left and right the same where your body is shaped the same.
 - On a hair file, **Fit to my body** fits the chest and butt shapes your hair bumps into, without a list.
 - Saving into the mod changes every option that uses the file. Exporting the hair again resets its springs and shapes.

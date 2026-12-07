@@ -15,8 +15,8 @@
 
 2. Type `/xlplugins` and install **XIV Instant Edit**.
 3. Type `/ie`. The setup window picks a cache folder and installs the Blender add-on, Magic Fit (optional, needs
-   Blender 5.2 or newer), the TGA save scripts and the Painter plugin for you. Close Blender while an add-on installs. Anything you skip can be done later in
-   [Settings](Settings).
+   Blender 5.2 or newer), the TGA save scripts and the Painter plugin for you. Close Blender while an add-on installs.
+   You can set up anything you skip later in [Settings](Settings).
 
 <!-- SCREENSHOT: images/plugin/setup-blender.png | Setup window, Blender step with a found Blender and Install add-on -->
 
@@ -26,13 +26,13 @@
 2. The plugin's toolbar should show **Penumbra: OK** and **Blender: Online**.
 
 - **Mismatch** means the plugin and add-on versions differ. Press **Update add-on** in **Settings > Editors**.
-- Painter: enable the plugin once in Painter under **Python > xiv_instant_edit**.
+- In Painter, enable the plugin once under **Python > xiv_instant_edit**.
 - Give the TGA save scripts a hotkey in your image editor.
 
 ## Installing the add-on by hand
 
-In Blender: **Edit > Preferences > Get Extensions > Repositories > + > Add Remote Repository**, enter this, tick
-**Check for Updates on Startup**, then install **XIV Instant Edit**.
+In Blender, open **Edit > Preferences > Get Extensions > Repositories > + > Add Remote Repository**, enter this URL, tick
+**Check for Updates on Startup**, and install **XIV Instant Edit**.
 
 ```
 https://raw.githubusercontent.com/link-0402/XIV-Instant-Edit/main/Blender-Addon/blender_repo/index.json

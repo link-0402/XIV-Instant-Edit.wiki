@@ -6,7 +6,8 @@
 
 In **On Screen**, **Edit here** in a texture's menu opens the Texture Editor in game instead: adjust its channels, see your character update a second later, then **Save**.
 
-It also paints: brush, eraser, colour picker and fill, limited under **Only paint on** to the colorset rows or the model UVs you pick. **Ctrl+Z** undoes paint and adjustments.
+You can also paint inside it with a brush, eraser, colour picker and fill, using **Only paint on** to limit painting
+to the colorset rows or model UVs you pick. **Ctrl+Z** undoes paint and adjustments.
 
 Every save makes a backup first. If other models use the same texture file, they will be affected too.
 
@@ -27,7 +28,7 @@ A variant becomes an option in a `<texture> variants` group of the mod.
 
 - Sizes must be a multiple of 4 on each side, up to 8192.
 - A compressed texture you save stays compressed unless that would change how it looks.
-- Unmodded textures (**Include vanilla**) ask for a mod name on the first save.
+- Unmodded textures (shown with **Include vanilla**) ask for a mod name on the first save.
 
 ## Sessions
 

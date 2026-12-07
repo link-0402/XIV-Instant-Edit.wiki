@@ -26,9 +26,9 @@ All of these happen in the Timeline window and are written when you press **Save
 | Fix joints that bend, twist or stretch too far | **+ > Fix layer > Natural joints** |
 | Move hands out of the body and out of each other | **+ > Fix layer > Fix clipping** |
 
-The side panel's **Source** must show the skeleton the animation was made for. If it can't find one, press
-**Rebuild skeleton library** in [Settings](Settings) after installing or changing skeleton mods
-(with **Read my installed mods** on).
+The side panel's **Source** must show the skeleton the animation was made for. If it can't find one, turn on
+**Read my installed mods** in [Settings](Settings) and press **Rebuild skeleton library** after installing or
+changing skeleton mods.
 
 On expressions such as /smile, **Bones kept** lists the face bones: untick them there.
 

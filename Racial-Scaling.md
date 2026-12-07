@@ -8,7 +8,7 @@ Turn it on under the plugin's **sliders > Model import > Apply racial scaling fo
 ## Exporting reshaped gear
 
 Other races load the original file, so reshaped gear can't go back into it. Pick **Save as c0801 Model** (your
-race's number) as the export target instead: only your race loads it.
+race's number) as the export target instead, so only your race loads it.
 
 To change the gear for every race, import it with racial scaling off.
 

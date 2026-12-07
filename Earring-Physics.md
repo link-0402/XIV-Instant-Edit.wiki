@@ -7,8 +7,8 @@ from the earlobe down. Needs [Magic Fit](https://github.com/link-0402/MagicFit).
 
 1. Install the **Earring Bones** mod for your race and face from the mod's page. It replaces your face skeleton.
 2. Open the [Body Physics](Body-Physics) builder. Under **+ Add**, pick the earring bones.
-3. Tune the sliders, then **Preview** to see them swing.
-4. **Save** as a physics mod.
+3. Tune the sliders, then press **Preview** to see them swing.
+4. Press **Save** to save it as a physics mod.
 
 On Viera the earring physics is in the face phyb, so it works on its own. On Miqo'te and Au Ra the earring
 simulator ships as a separate file you import into your body physics with **+ Import from a file**.

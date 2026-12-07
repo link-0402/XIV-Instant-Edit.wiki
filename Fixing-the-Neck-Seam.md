@@ -6,7 +6,7 @@ Fixes visible lines where your skin's models meet: the neck, wrists, waist and a
 2. Each tab (**Neck**, **Wrists**, **Waist**, **Ankles**) lists what differs. Hover a row for details.
 3. Tick the seam and the fixes you want. The slider picks which side changes.
 4. Press **Create preview mod** and look at your character. **Measure again** checks the result.
-5. **Apply to my mods**, or **Discard preview**.
+5. Press **Apply to my mods** to keep the fix, or **Discard preview** to cancel.
 
 <!-- SCREENSHOT: images/plugin/neck-seam-report.png | The Skin seams window on the Neck tab with the findings and fixes -->
 
