@@ -8,9 +8,10 @@ it plays, and how it moves. Open it with the main window's **Animations** button
 1. Enter GPose and open the Timeline. In its **Animations** tab, pick an emote, such as a dance.
 2. Press **C** to cut the motion at the playhead, select a part and press **Remove part**. The parts blend into each
    other ([Cut and loop](#cut-and-loop)).
-3. **Add** > **Sound**, pick one and drag it to where it should play ([Sounds](#sounds)).
-4. **Add** > **Offset layer** > **Offset layer**, then press **Pose in Bones window** and turn a bone. Each change keys it at the playhead
-   ([Bone layers](#bone-layers)).
+3. Right-click the **Sounds** lane where the sound should play, pick **Add sound here** and choose a sound
+   ([Sounds](#sounds)).
+4. Click the **Add layer** row under the layers and pick **Offset layer** > **Offset layer**. Press **Pose in Bones window**
+   and turn a bone. Each change keys it at the playhead ([Bone layers](#bone-layers)).
 5. Press **Preview** to play it on your character. Nothing is saved yet.
 6. Press **Save**, pick **New mod** under **Save to**, and press **Save** again. **Undo last save** puts it back
    ([Save](#save)).
@@ -20,8 +21,9 @@ it plays, and how it moves. Open it with the main window's **Animations** button
 - Drag events to move them, and drag their edges to resize them. Double-click a lane to add an event, or right-click
   for more options.
 - Type a new **Length** in the side panel with nothing selected, or drag the end of the ruler.
-- **Add** adds an **Expression**, **Lip sync**, **Sound**, **Effect**, **Prop** or a bone layer. **Import file** adds
-  your own .wav, .ogg, .scd or .avfx.
+- Right-click an empty spot on a lane to add an expression, lip sync, sound, effect or 
+
+  the layers adds a bone layer. **Import file** adds your own .wav, .ogg, .scd or .avfx.
 - A duplicated or pasted sound or effect follows its original: change the original and the copies change too. **Choose**
   on any of them swaps the file for all. **Unlink** on a copy edits it on its own.
 - You can also paste copied events into another actor's timeline, such as a partner's.
@@ -38,7 +40,6 @@ it plays, and how it moves. Open it with the main window's **Animations** button
 - Tick **Weight** under **Mouth open** to draw how wide the lips open over the sound, as with a layer's weight.
 - The side panel shows what you select. With nothing selected, or when you click the Motion lane's name, it shows the
   clip's **Source**, **Length** and **Bones kept** (press **Edit** to untick bones).
-- The menu bar has **Animation**, **Edit** (Undo, Redo and the selection's right-click items), **Add**, **View** and **Help**.
 - Notes show on one line under the controls. **+N notes** lists them all; a dismissed note comes back when it changes.
 
 ## Cut and loop
@@ -100,7 +101,7 @@ Bone layers change the motion without Blender.
 | **Expression mix** | Faces only. Adds the game's expressions together, with a slider for each. **Face parts** and **Side** pick what it changes. It adds onto the face under it, so start with **Neutral face** for a clean face. |
 | **Mouth shapes** | Faces only. Double-click the bar to add a shape (A, E, Ee, O, Oo, closed lips or Rest); each blends into the next over **Blend** frames. **Amount** sets how far one shape goes. Tick **Moves** on a still face. |
 
-**View** > **Curves** shows the selected bone's values under the timeline. **Motion** compares before and after the
+**Curves** in the toolbar shows the selected bone's values under the timeline. **Motion** compares before and after the
 layers; **Layer** shows the selected layer's keys, and dragging a dot changes that key.
 
 Tick **Weight** in a layer's panel to draw its strength over time on its row: click to add a point, drag it, right-click
@@ -142,9 +143,9 @@ The info icon in the Timeline's title bar lists every key.
 
 ## Edit the motion in Blender
 
-1. **Animation** > **Send motion to Blender**.
+1. Press **Send motion to Blender** in the dock's **Blender** tab.
 2. Edit the action in Blender.
-3. **Get motion from Blender** brings it back as the animation's motion. Save as usual.
+3. **Get motion from Blender** in the same tab brings it back as the animation's motion. Save as usual.
 
 ## Actors and partners
 

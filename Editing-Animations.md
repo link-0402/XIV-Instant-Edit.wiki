@@ -19,12 +19,12 @@ All of these happen in the Timeline window and are written when you press **Save
 
 | To | Do this |
 |---|---|
-| Use a saved LivePose pose | **+ > Offset layer from a .livepose file** |
+| Use a saved LivePose pose | **Add layer** > **Offset layer** > **From a .livepose file** |
 | Let physics move hair, skirts or tails | Untick those bones under **Bones kept** > **Edit** in the side panel |
 | Make it play right for other players | Pick a standard skeleton in **Repair onto** next to Save |
 | Ease into a loop smoothly | **Make wind-up** in the loop's row menu at the top of the **Animations** tab |
-| Fix joints that bend, twist or stretch too far | **+ > Fix layer > Natural joints** |
-| Move hands out of the body and out of each other | **+ > Fix layer > Fix clipping** |
+| Fix joints that bend, twist or stretch too far | **Add layer** > **Fix layer** > **Natural joints** |
+| Move hands out of the body and out of each other | **Add layer** > **Fix layer** > **Fix clipping** |
 
 The side panel's **Source** must show the skeleton the animation was made for. If it can't find one, turn on
 **Read my installed mods** in [Settings](Settings) and press **Rebuild skeleton library** after installing or
