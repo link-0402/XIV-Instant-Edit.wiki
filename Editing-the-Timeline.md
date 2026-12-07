@@ -14,6 +14,7 @@ it plays, and how it moves. Open it with the main window's **Animations** button
 - Events you copy also paste into another actor's timeline, such as a partner's.
 - A prop that bends gets a row under its actor. Click it to animate the prop: it follows you, starts still or starts
   from its saved motion, with layers on top. Its changes show in **Preview**.
+- **From a mod** in the prop picker also lists rings, accessories and other gear. Items that bend follow the animation.
 - Faces from different expression sets can share a timeline. Saving copies them into your **Instant Edit Expressions**
   library, for your race and face. **From** in the face picker shows one mod's faces, or the game's.
 - A moving face has a **Speed** in the side panel, like 50 for half speed.
@@ -38,6 +39,8 @@ it plays, and how it moves. Open it with the main window's **Animations** button
   stretching it. **Repeat part** in the clip menu plays a part again in place.
 - The clip band's end shows whether a loop starts over cleanly. Add **Close loop** to smooth one that jumps. Its **Smooth seam** rebuilds the frames at the seam.
 - Sounds that play across a cut can be cut with it, so music stays in step.
+- Actors whose clips have the same length and cuts stay in step: a cut, length, speed or blend on one happens on all of
+  them, and so does its undo. A chain after **Clip** on the clip band shows the link; **Unlink timing** in the clip menu ends it.
 
 ## Sounds
 

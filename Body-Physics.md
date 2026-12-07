@@ -24,5 +24,5 @@ The **Physics** window (Beta) builds physics for your chest and the areas your s
 - Click any point, link or collision shape on your character to select it in the outline and inspector. With **Other areas** ticked under **Overlay**, click another area to switch to it.
 - Drag the spring's dot on your character to move where it pulls.
 - To use your other physics mods again, turn the ones you saved off in Penumbra.
-- **Add an area** also offers IVCS groin bones, earring bones and hair skeletons made with Instant Edit, starting from
+- **+ Add** also offers IVCS groin bones, earring bones and hair skeletons made with Instant Edit, starting from
   values common physics presets use.

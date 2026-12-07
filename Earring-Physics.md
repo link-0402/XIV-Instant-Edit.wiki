@@ -6,7 +6,7 @@ from the earlobe down. Needs [Magic Fit](https://github.com/link-0402/MagicFit).
 ## Setup
 
 1. Install the **Earring Bones** mod for your race and face from the mod's page. It replaces your face skeleton.
-2. Open the [Body Physics](Body-Physics) builder. Under **Add an area**, pick the earring bones.
+2. Open the [Body Physics](Body-Physics) builder. Under **+ Add**, pick the earring bones.
 3. Tune the sliders, then **Preview** to see them swing.
 4. **Save** as a physics mod.
 

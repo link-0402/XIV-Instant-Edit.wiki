@@ -5,11 +5,11 @@ The main window's **Animations** button opens the Timeline. Every animation tool
 
 ## Open an animation
 
-Play it in game, then click it under **Playing now** on the Timeline's start page.
+Play it in game, then click it at the top of the Timeline's **Animations** tab.
 
 In GPose, the Timeline window can also load any animation onto your GPose character (**Load an animation**): emotes, dances, idles, sits, bed poses by number, running, sprinting, jumping, side steps, turning, expressions, or anything else the game has.
 
-**Partners** on the Timeline's start page spawns a second character in GPose from a preset: its collection, Glamourer design and Customize+ profile.
+The **+** next to **Actor** in the Timeline's dock spawns a second character in GPose from a preset: its collection, Glamourer design and Customize+ profile.
 
 Target a partner in GPose and the Timeline shows its own clip; both clips play on one playhead.
 
@@ -22,7 +22,7 @@ All of these happen in the Timeline window and are written when you press **Save
 | Use a saved LivePose pose | **+ > Offset layer from a .livepose file** |
 | Let physics move hair, skirts or tails | Untick those bones under **Bones kept** > **Edit** in the side panel |
 | Make it play right for other players | Pick a standard skeleton in **Repair onto** next to Save |
-| Ease into a loop smoothly | **Make wind-up** in the loop's row menu under **Playing now** |
+| Ease into a loop smoothly | **Make wind-up** in the loop's row menu at the top of the **Animations** tab |
 | Fix joints that bend, twist or stretch too far | **+ > Fix layer > Natural joints** |
 | Move hands out of the body and out of each other | **+ > Fix layer > Fix clipping** |
 

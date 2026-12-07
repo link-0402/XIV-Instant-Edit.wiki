@@ -15,7 +15,7 @@ restores the entry too.
 
 ## Physics
 
-Open the [Body Physics](Body-Physics) builder and **Add an area** for the hair skeleton's chains. The builder
+Open the [Body Physics](Body-Physics) builder and use **+ Add** to add an area for the hair skeleton's chains. The builder
 offers areas your skeleton has bones for, starting from values common physics presets use.
 
 ## Good to know

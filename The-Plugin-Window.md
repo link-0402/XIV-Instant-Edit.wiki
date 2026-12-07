@@ -10,8 +10,9 @@
 | **Mod Browser** | Every mod in your library: [The Mod Browser](The-Mod-Browser) |
 | **Game Files** | The game's own models: [Game Files](Game-Files) |
 | **History** | Your open texture edits and Painter projects, then every save with **Undo**: [Backups and undo](Backups-and-Undo) |
-| **Animations** | The animation tools: [Editing animations](Editing-Animations) |
 | **Quick Actions** | Tasks for your whole character: [Quick Actions](Quick-Actions) |
+
+The **Animations** button next to the tabs opens the Timeline: [Editing animations](Editing-Animations).
 
 ## Toolbar
 

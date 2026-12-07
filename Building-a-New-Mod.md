@@ -15,7 +15,7 @@ Building again updates the same mod. **Edit built mod** opens it in a mod window
 
 - A minion or mount changes every colour of its model; the **shared model** badge names them. Chocobo and magitek
   mounts are one item per part.
-- **Import package** (top right) opens a Sims 4 `.package`, a Unity `.unitypackage` or a folder of loose files. Drag
+- **File Stash** (top right) opens a Sims 4 `.package`, a Unity `.unitypackage` or a folder of loose files. Drag
   models and textures from its list onto your tiles.
 - Drop a model from the stash on an item with no materials and it gets one material per material in the model.
   **+ Material > Fit to model** does it again.
