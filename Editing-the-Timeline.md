@@ -3,6 +3,18 @@ it plays, and how it moves. Open it with the main window's **Animations** button
 
 <!-- SCREENSHOT: images/plugin/timeline-window.png | The Timeline window with an emote open: lanes with events, a bone layer row, the side panel and the save footer -->
 
+## Your first edit
+
+1. Enter GPose and open the Timeline. In its **Animations** tab, pick an emote, such as a dance.
+2. Press **C** to cut the motion at the playhead, select a part and press **Remove part**. The parts blend into each
+   other ([Cut and loop](#cut-and-loop)).
+3. **Add** > **Sound**, pick one and drag it to where it should play ([Sounds](#sounds)).
+4. **Add** > **Offset layer** > **Offset layer**, then press **Pose in Bones window** and turn a bone. Each change keys it at the playhead
+   ([Bone layers](#bone-layers)).
+5. Press **Preview** to play it on your character. Nothing is saved yet.
+6. Press **Save**, pick **New mod** under **Save to**, and press **Save** again. **Undo last save** puts it back
+   ([Save](#save)).
+
 ## Basics
 
 - Drag events to move them, and drag their edges to resize them. Double-click a lane to add an event, or right-click
