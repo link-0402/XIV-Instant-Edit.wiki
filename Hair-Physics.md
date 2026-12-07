@@ -22,3 +22,8 @@ offers areas your skeleton has bones for, starting from values common physics pr
 
 - The EST entry is per race. If the hair is tagged for one race and you export it on another, no entry is set.
 - Hair Weights removes the tags when it re-weights, so the skeleton always matches the latest weighting.
+- A hair with its own skeleton shows **Builds a custom hair skeleton** and **Builds custom physics** under Quick
+  Export. Untick physics to edit the mesh and keep physics you tuned by hand. Untick the skeleton to keep both;
+  the export stops if the mesh uses a bone the skeleton doesn't have.
+- Side locks and ponytail strands next to each other are tied together. In the builder the ties show in purple; click a
+  strand's point to change, add or remove its ties.

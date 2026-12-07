@@ -17,5 +17,5 @@ then enable it in Painter under **Python > xiv_instant_edit**.
 ## Good to know
 
 - Save the project with Painter's **File > Save**. Reopening it links it again.
-- Painter projects are listed in **Sessions**.
+- Painter projects are listed in **History**, under **Open sessions**.
 - To paint your whole body across the seams, use **Paint my skin** in [Quick Actions](Quick-Actions).

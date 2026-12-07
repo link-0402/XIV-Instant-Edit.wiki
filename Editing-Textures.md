@@ -4,6 +4,10 @@
 
 <!-- SCREENSHOT: images/plugin/texture-row.png | On Screen filtered to Textures, with a hover preview and the brush button -->
 
+In **On Screen**, **Edit here** in a texture's menu opens the Texture Editor in game instead: adjust its channels, see your character update a second later, then **Save**.
+
+It also paints: brush, eraser, colour picker and fill, limited under **Only paint on** to the colorset rows or the model UVs you pick. **Ctrl+Z** undoes paint and adjustments.
+
 Every save makes a backup first. If other models use the same texture file, they will be affected too.
 
 ## Save scripts
@@ -27,7 +31,7 @@ A variant becomes an option in a `<texture> variants` group of the mod.
 
 ## Sessions
 
-Each opened texture is a session in the **Sessions** tab. It watches the TGA until you stop it.
+Each opened texture is a session under **Open sessions** in the **History** tab. It watches the TGA until you stop it.
 
 <!-- SCREENSHOT: images/plugin/sessions.png | The Sessions tab with a texture session card and its buttons -->
 
@@ -41,3 +45,5 @@ Each opened texture is a session in the **Sessions** tab. It watches the TGA unt
 | Trash | Discard the working files. The mod and backups stay. |
 
 A session with no saves for a day pauses. Press the pencil or play to resume.
+
+Every save is also a row under **History**. Open it to restore any saved version, even after the session is discarded.

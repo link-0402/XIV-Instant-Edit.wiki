@@ -14,8 +14,8 @@
    ```
 
 2. Type `/xlplugins` and install **XIV Instant Edit**.
-3. Type `/ie`. The setup window picks a cache folder and installs the Blender add-on, the TGA save scripts and the
-   Painter plugin for you. Close Blender while the add-on installs. Anything you skip can be done later in
+3. Type `/ie`. The setup window picks a cache folder and installs the Blender add-on, Magic Fit (optional, needs
+   Blender 5.2 or newer), the TGA save scripts and the Painter plugin for you. Close Blender while an add-on installs. Anything you skip can be done later in
    [Settings](Settings).
 
 <!-- SCREENSHOT: images/plugin/setup-blender.png | Setup window, Blender step with a found Blender and Install add-on -->

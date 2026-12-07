@@ -28,5 +28,7 @@ save. Open it with the palette button or **Edit material** in a material's menu 
 - Hover a pair to see where it is on your character. **Show where** marks it on the index texture.
 - Pick preview dyes on **Colour rows**; **Bake** writes them into the rows.
 - The eyedropper in the toolbar copies the colour row of a spot you click on your character. Paste it like a copied row.
+- Drop an image on a texture to use it there. Save adds it to the mod.
+- **Make dyeable** on the Diffuse texture turns a material with a diffuse into a dyeable one. Each colour part of the diffuse gets its own pair.
 - **Undo last save** in the window's menu puts back the file from before your last save.
 - Closing the window puts your character's own look back. Your unsaved changes stay until you open another material.

@@ -21,7 +21,7 @@ The status strip at the bottom of the plugin window usually says what went wrong
 
 - **Not listed**: play it outside combat.
 - **Skeleton not found**: turn on **Read my installed mods** in **Settings > Cache**, then **Rebuild skeleton library**.
-- **An edit was interrupted**: undo it in **Saved edits** on the Timeline's start page.
+- **An edit was interrupted**: undo it in the plugin window's **History** tab.
 
 ## Reporting a bug
 

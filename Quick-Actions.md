@@ -18,6 +18,7 @@ brings it back.
 
 - **Optimise textures**, **Heels offset** and **Make face asymmetric** can run automatically. **Restore originals** and **Undo** reverse the first two.
 - **Make face asymmetric** doubles the face textures' width: the right half is the original, the left half a mirrored copy you can paint over.
+- Tick **Brows and lashes** on the card to give them their own sides too.
 - **Head tracking** previews on your character before you save. It changes every animation, and other players see it.
 - Optimized files change for every mod option and outfit that uses them.
 - Shoes straight from the game aren't changed; the card gives you the offset to enter in SimpleHeels.

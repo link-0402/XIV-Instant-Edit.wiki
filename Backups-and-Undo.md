@@ -1,10 +1,12 @@
+The **History** tab in the plugin window lists every save over a mod's files. Open a row and press **Undo**.
+
 | Edit | How to go back |
 |---|---|
 | Models | Blender's **Backups** panel: **Import** or **Restore**. Off until you tick it. |
-| Textures and Painter | **Sessions** tab: the clock restores the previous version |
-| Animations and timelines | **Undo last save**, or **Saved edits** on the Timeline's start page |
-| Mod Browser fixes | **Restore** in the mod window's **Check** |
-| Skin seams | **Discard preview**, or **Restore backups** after applying |
+| Textures and Painter | **History** tab: the clock restores the previous version, **Restore this version** any older one |
+| Animations and timelines | **Undo last save**, or **Undo** in the **History** tab |
+| Mod Browser fixes | **Undo** in the **History** tab |
+| Skin seams | **Discard preview**, or **Undo** in the **History** tab after applying |
 | Optimize textures | **Restore originals** on its card |
 | Heels offset | **Undo** on its card |
 | Body physics | Turn the saved mod off in Penumbra, or **Stop preview** while previewing |

@@ -23,6 +23,8 @@ All of these happen in the Timeline window and are written when you press **Save
 | Let physics move hair, skirts or tails | Untick those bones under **Bones kept** > **Edit** in the side panel |
 | Make it play right for other players | Pick a standard skeleton in **Repair onto** next to Save |
 | Ease into a loop smoothly | **Make wind-up** in the loop's row menu under **Playing now** |
+| Fix joints that bend, twist or stretch too far | **+ > Fix layer > Natural joints** |
+| Move hands out of the body and out of each other | **+ > Fix layer > Fix clipping** |
 
 The side panel's **Source** must show the skeleton the animation was made for. If it can't find one, press
 **Rebuild skeleton library** in [Settings](Settings) after installing or changing skeleton mods
@@ -32,4 +34,4 @@ On expressions such as /smile, **Bones kept** lists the face bones: untick them 
 
 ## Undo
 
-**Undo last save** in the Timeline window, or **Saved edits** on its start page for older edits ([how long](Backups-and-Undo)).
+**Undo last save** in the Timeline window, or **Undo** in the plugin window's **History** tab for older edits ([how long](Backups-and-Undo)).

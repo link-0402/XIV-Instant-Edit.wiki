@@ -24,8 +24,13 @@ and send them to your editors, whether you're wearing it or not.
 To change the mod:
 
 - Drop a file on a tile to replace it. It is copied into the mod, and the original goes to the mod's backups.
-- Drop files on an option, or use **Add files**, to add them.
-- Make, rename and remove groups and options.
+- Drop files on an option, or use **Add files**, to add them. Their game paths are filled in from the group's other
+  options, and the arrow beside a path lists them.
+- Make, rename and remove groups and options. Right-click one to move it up or down.
+- Drag an option, or a file with what it uses, onto another option, the default files or a group's option of the
+  same name to move it there. An option or group left empty is removed.
+- Drag a group onto another group to merge them: options of the same name become one.
+- Drag an item onto an option to put it there. Gear from **Add from game** can be dropped on an option too.
 - Right-click a file, option or group to **Copy** it, then paste it into any open mod. A pasted group can
   **Move to** that mod's item.
 - **Pencil** and **brush** send files to Blender or your image editor, like On Screen. An item's tiles in

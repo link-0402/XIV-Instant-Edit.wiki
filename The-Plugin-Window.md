@@ -9,7 +9,7 @@
 | **On Screen** | What you, your minion, mount and summon load right now, and which mod it comes from |
 | **Mod Browser** | Every mod in your library: [The Mod Browser](The-Mod-Browser) |
 | **Game Files** | The game's own models: [Game Files](Game-Files) |
-| **Sessions** | Your texture edits and Painter projects: [Editing textures](Editing-Textures#sessions) |
+| **History** | Your open texture edits and Painter projects, then every save with **Undo**: [Backups and undo](Backups-and-Undo) |
 | **Animations** | The animation tools: [Editing animations](Editing-Animations) |
 | **Quick Actions** | Tasks for your whole character: [Quick Actions](Quick-Actions) |
 
@@ -25,6 +25,7 @@
   **Dots**: copy paths, open the folder, open in Penumbra.
 - Drop an image on a texture row and hold it there for a second to replace the texture. **Undo replace** is in the
   dots menu.
+- **Wand** on a gear model: add, swap, move or remove the item's effect, and change a body item's movement sound. It shows on your character as you go; **Save** puts it into the item's mod or a new one. A mod window's gear models have it too.
 - Hover a row for a preview. Hold **Shift** to see a texture's alpha.
 - Hover a material to light up the parts of your character it covers.
 - Your character's modded VRAM and triangle count show next to the filters.
