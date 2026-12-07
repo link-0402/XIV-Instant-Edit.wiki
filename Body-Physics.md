@@ -18,6 +18,7 @@ The **Physics** window (Beta) builds physics for your chest and the areas your s
 - **Fit to my body** puts each breast tip in the middle of the breast, and fits left and right the same where your body is shaped the same.
 - On a hair file, **Fit to my body** fits the chest and butt shapes your hair bumps into, without a list.
 - Saving into the mod changes every option that uses the file. Exporting the hair again resets its springs and shapes.
+- A save into a mod is listed in the History tab, where **Undo** puts its old file back later too.
 - Hair saves only into the mod your hair comes from. A hair mod without its own physics file gets one in every option with that hair.
 - In GPose, the walk and run buttons make your character move in place so you can watch it.
 - The **Overlay** button shows your current selection on your character: the active area or chain, a ring on the selected point (and its mirror when **Mirror L/R** is on), or the selected collision shape lit green.
