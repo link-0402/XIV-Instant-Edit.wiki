@@ -1,7 +1,7 @@
 The main window's **Animations** button opens the Timeline. Every animation tool is in the
 [Timeline window](Editing-the-Timeline).
 
-<!-- SCREENSHOT: images/plugin/animations-list.png | The Timeline's start page with an emote under Playing now -->
+<img src="images/plugin/animations-list.png" alt="The Timeline dock: the playing animation at the top, then the search and the Emotes list with loop marks" width="244">
 
 ## Open an animation
 
