@@ -1,7 +1,7 @@
 Cuts split the clip's motion into parts you can remove, repeat, move or play at another speed. The cut tools are in the
 right-click menu of the **Clip** band, the top row of the [Timeline](Editing-the-Timeline).
 
-<!-- SCREENSHOT: images/plugin/timeline-cuts.png | The clip band cut into three parts with a blend between two of them, and the cut's side panel -->
+<img src="images/plugin/timeline-cuts.png" alt="The Clip band cut into three parts with blends between them, the middle part selected and its panel on the right" width="900">
 
 ## Cut a part out
 
@@ -16,8 +16,8 @@ right-click menu of the **Clip** band, the top row of the [Timeline](Editing-the
 - Drag a part to the right to leave a gap before it. A blend fills the gap. Drag it back to close the gap.
 - Shift+drag a part's right edge, or set **Plays over** in its panel, to play only that part slower or faster.
   **Normal speed** sets it back.
-- **Repeat part** in the clip menu plays a part again in place. **Repeat frames** in a part's panel repeats a stretch
-  of it.
+- **Repeat part** in the clip menu plays a part again in place. In a part's panel, **Repeat frames** repeats a stretch
+  of it and **Remove frames** removes one. Tick **Copy events and keys** to repeat the events and layer keys too.
 - **Replace with blend** turns a part into a smooth blend between its neighbours, and **Play its motion** brings it back.
   **B** does the same.
 - Sounds that play across a cut can be cut with it, so music stays in step.
