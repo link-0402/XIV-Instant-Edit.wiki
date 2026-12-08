@@ -22,6 +22,8 @@ flowchart LR
 3. Keep the **Output** folder, which is in the cache folder, or pick another.
 4. Press **Extract**. The stash opens with the files.
 
+<img src="images/plugin/package-import.png" alt="A Sims package scanned in the File Stash, its meshes listed to tick before Extract" width="750">
+
 **Add packages** scans more packages of the same kind into one folder. Sims and Unity packages can't be mixed.
 
 ## Use the stash
