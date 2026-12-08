@@ -1,7 +1,7 @@
 Bone layers change the motion without Blender. Click the **Add layer** row under the layers in the
 [Timeline](Editing-the-Timeline), or right-click the layer rows, and pick one.
 
-<!-- SCREENSHOT: images/plugin/bone-layers.png | The Timeline with three bone layers under the clip band, one selected with its keys, and its settings in the side panel -->
+<img src="images/plugin/bone-layers.png" alt="The Timeline with three bone layers under the lanes: Motion keys, an Offset layer selected with its keys, and a Pin, with the Offset settings in the side panel" width="900">
 
 Layers apply from top to bottom, each on the motion the layers above it made. Drag a layer up or down to change the order.
 
@@ -87,4 +87,4 @@ key like any other key. Drag a key pose, or one bone's key, to retime the motion
 through the gap. **Add key at the playhead** in the layer menu adds a key pose. **Detail** sets how closely the keys
 follow the motion. Mute the layer to see the original motion.
 
-<!-- SCREENSHOT: Motion keys layer with markers -->
+<img src="images/plugin/motion-keys.png" alt="The Motion keys layer: its key poses line up with the ticks on the clip band, and each bone row shows that bone's keys" width="700">
