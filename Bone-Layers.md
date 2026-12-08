@@ -30,6 +30,7 @@ flowchart LR
 | **Smooth motion** | Evens out sudden movements |
 | **Swing** | Swings bones back and forth, with a direction, tilt and twist |
 | **Noise** | Adds a random wobble to bones, like a tail or a trembling hand |
+| **Jiggle** | Makes breasts, butt and belly bounce as the body moves. Tick each part and set its strength; **Settle** sets how soon the bounce dies down |
 | **Repeat** | Repeats a section of the motion: **From**, **To** and how many times it **Plays** |
 | **Idle motion** | Adds breathing and weight shift from another animation, such as an idle |
 | **Copy motion** | Plays chosen bones as another animation moves them. Copied bones ride on the clip's own body, so a hand may land elsewhere. **Frames** picks the stretch to copy; **Fit to clip** speeds it up or slows it down to play once over the clip. |
