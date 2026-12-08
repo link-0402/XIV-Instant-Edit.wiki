@@ -1,6 +1,6 @@
 `/ie` opens the window, `/iesettings` opens [Settings](Settings) and `/ie refresh` reloads On Screen.
 
-<!-- SCREENSHOT: images/plugin/window-overview.png | The whole plugin window: tabs, status dots, refresh, options button, list and status strip -->
+<img src="images/plugin/window-overview.png" alt="The whole plugin window: tabs, status dots, refresh, options button, list and status strip" width="650">
 
 ## Tabs
 
