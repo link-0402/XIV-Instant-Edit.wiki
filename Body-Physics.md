@@ -1,6 +1,6 @@
 The **Physics** window (Beta) builds physics for your chest and the areas your skeleton mod adds bones for, and edits the other physics files your character loads, such as hair. Open it with **Open physics editor** on its [Quick Actions](Quick-Actions) card.
 
-<!-- SCREENSHOT: images/plugin/body-physics.png | The Body physics window with an area selected and its sliders -->
+<img src="images/plugin/body-physics.png" alt="The Physics window on the Body file, with the Chest area selected and its Motion sliders" width="750">
 
 1. Pick a file from the top strip: **Body**, **Face**, **Hair**, **Headgear** or **Top**. Hovering a tab names the mod it comes from. The body file opens first.
 2. Pick an **Area**, **Chain**, **Point** or **Collision shape** in the left outline. Use **+ Add** to add areas your skeleton has bones for, or **+ New** to create a collision shape. The pinned header at the top of the right pane shows what is selected, what edits affect, and the **Mirror L/R** toggle, followed by focused tabs (**Motion**, **Collisions**, **Points**, **Area settings**).
