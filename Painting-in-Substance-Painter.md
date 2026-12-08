@@ -14,8 +14,22 @@ then enable it in Painter under **Python > xiv_instant_edit**.
 
 <!-- SCREENSHOT: images/painter/project.png | Painter with the project open, the XIV original layer and the XIV Instant Edit panel -->
 
+## Paint my skin
+
+Paints your bare skin as one project, so a stroke can cross from one body part to the next.
+
+1. Open **Quick Actions** and press **Open in Substance Painter** on the **Paint my skin** card.
+2. Under **Parts**, tick the body parts to include. The torso is always in. Tick the head to paint across the neck.
+3. Check which textures to send back, then press **Send to Painter**.
+4. Paint, then press **Send to game** in Painter.
+
+<!-- SCREENSHOT: images/plugin/paint-my-skin.png | The Paint my skin window with the Parts list and the head ticked -->
+
+The parts are your smallclothes and face, whatever you wear now. Vanilla textures go into a new mod that you name in
+the same window.
+
 ## Good to know
 
 - Save the project with Painter's **File > Save**. Reopening it links it again.
 - Painter projects are listed in **History**, under **Open sessions**.
-- To paint your whole body across the seams, use **Paint my skin** in [Quick Actions](Quick-Actions).
+- Painter starts on its own when you send, if Instant Edit finds it. Set its path in **Settings > Editors** if not.

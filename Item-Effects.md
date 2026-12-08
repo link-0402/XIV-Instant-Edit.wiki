@@ -1,0 +1,24 @@
+The **Item effects** window adds, swaps, moves or removes the effect a piece of gear plays, such as a glow or
+sparkles, and changes the sounds it makes. Open it with the **wand** on a gear model in [On Screen](On-Screen), or with
+**Edit the item's effect and sound** in a [mod window](Mod-Windows).
+
+<!-- SCREENSHOT: images/plugin/item-effects.png | The Item effects window on a body item: Effect, Attach to, Move, Sound and Preview -->
+
+1. Pick an **Effect**: the item's own, one from your effect libraries, another item's or one of the game's. Tick
+   **Has sound** to list only effects with a sound. The folder button takes your own `.avfx` file.
+2. Pick where it sits under **Attach to**. Move it with **Move (cm)**, or tick **Show gizmo** and drag it on your
+   character.
+3. Change the effect's **Sound**, or pick **Sound only (no visual)** as the effect to play a sound by itself.
+4. Tick **Preview** to see it on your character while you wear the item.
+5. Press **Save**. Pick **Into** the item's mod and one of its options, or **As its own mod**.
+
+## Good to know
+
+- Works on head, body, hands, legs, feet, ears, neck, wrist and ring gear. Weapons aren't offered.
+- On body gear, **Movement sound** sets the sound the item makes as you move. The play button lets you listen.
+- **Remove effect** takes the effect off the item.
+- A sound can come from a file, a link or your sound libraries, as in the [Timeline](Timeline-Sounds).
+- Effect libraries are the mods ticked under **Effects** in [Settings](Settings) > **Cache** > **Libraries**.
+- A save into a mod is listed in the **History** tab, where **Undo** puts it back ([Backups and undo](Backups-and-Undo)).
+- A new mod is turned on above your other mods in your collection.
+- **Revert** drops the changes you haven't saved. Closing the window stops the preview.

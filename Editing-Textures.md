@@ -1,15 +1,21 @@
-1. Press the **brush** on a texture in **On Screen** or a [mod window](The-Mod-Browser).
+1. Press the **brush** on a texture in [On Screen](On-Screen) or a [mod window](Mod-Windows).
 2. Edit the TGA that opens in your image editor.
 3. Save it over the same file as a flattened 32-bit TGA. The game updates a moment later.
 
 <!-- SCREENSHOT: images/plugin/texture-row.png | On Screen filtered to Textures, with a hover preview and the brush button -->
 
-In **On Screen**, **Edit here** in a texture's menu opens the Texture Editor in game instead: adjust its channels, see your character update a second later, then **Save**.
-
-You can also paint inside it with a brush, eraser, colour picker and fill, using **Only paint on** to limit painting
-to the colorset rows or model UVs you pick. **Ctrl+Z** undoes paint and adjustments.
+In **On Screen**, **Edit here** in a texture's menu opens the [Texture Editor](The-Texture-Editor) in game instead:
+adjust its channels or paint on it, see your character update a second later, then **Save**.
 
 Every save makes a backup first. If other models use the same texture file, they will be affected too.
+
+```mermaid
+flowchart LR
+    B[Brush on a texture] --> T[TGA opens in your editor]
+    T -->|Save over the TGA| S[Backup, then saved into the mod]
+    S --> G[Character redraws]
+    T -->|Save as a variant| V[New option in the mod]
+```
 
 ## Save scripts
 
@@ -39,11 +45,14 @@ Each opened texture is a session under **Open sessions** in the **History** tab.
 | Button | Does |
 |---|---|
 | Pencil | Open the TGA again |
+| Folder | Open the session's working folder |
 | Pause / Play | Stop or start reacting to saves |
 | Circular arrow | Retry the last save |
 | Link | **Reconnect** after a **Conflict**: take the mod's file as it is now |
-| Clock | Restore the previous texture |
+| Clock | Restore the original or an earlier save, then pause |
 | Trash | Discard the working files. The mod and backups stay. |
+
+**Clean up all sessions** discards every session and Painter project at once. Mods and backups are kept.
 
 A session with no saves for a day pauses. Press the pencil or play to resume.
 

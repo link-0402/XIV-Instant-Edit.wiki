@@ -11,23 +11,51 @@ The **build window** (Beta) makes a new mod from another game's gear, weapons or
 Building again updates the same mod. **Edit built mod** opens it in a mod window, which has the same panes.
 **Start over** empties the build window.
 
+```mermaid
+flowchart LR
+    G[Add from game] --> S[Set-up: models, materials, textures]
+    ST[File Stash] -.->|drag files| S
+    S --> O[Groups and options]
+    O --> B[Build mod]
+    B --> P[Penumbra mod]
+    P -.->|Edit built mod| W[Mod window]
+```
+
+## Add from game
+
+- Pick a kind: **Gear**, **Weapons**, **Minions**, **Mounts**, **Hair**, **Face**, **Tail**, **Ears** or **Animations**,
+  then search by name or model ID.
+- Press **+** on a tile, or drag it onto the list on the left.
+- **modded** marks items your mods already change. **set up before** brings back a set-up you made earlier.
+- For gear, the layers button finds item sets with free slots.
+- The star shows only what you have set up.
+
+## Set-up
+
+- Each race gets a model tile. Drop a `.mdl` on it, or several to make variants, each its own option.
+- Materials and texture slots sit below the models: [Materials and textures in a new mod](Materials-and-Textures-in-a-New-Mod).
+- Models and textures come from your folders or the [File Stash](The-File-Stash).
+
+## Animations
+
+1. In **Add from game**, pick **Animations**, then **Emotes** or **Other animations**.
+2. Drop a `.pap` on an animation's row. Add a `.tmb` to change its timing, sounds or effects.
+3. Under **Races**, keep **Every race** or pick **Custom races**.
+
+## Build
+
+- **Build mod** writes the mod into Penumbra's mod folder. Turn it on in your collection and redraw.
+- The report lists what was written. **Problems only** narrows it, and **Copy report** copies it.
+- The **Checklist** checks your set-up against the files on disk. Click a line to go to it.
+- **Overview** holds the mod's name, description, author, version, website and tags. Author, version and website are
+  shared by every mod you build; set a default **Author** in [Settings](Settings) > **General**.
+
 ## Good to know
 
 - A minion or mount changes every colour of its model; the **shared model** badge names them. Chocobo and magitek
   mounts are one item per part.
-- **File Stash** (top right) opens a Sims 4 `.package`, a Unity `.unitypackage` or a folder of loose files. Drag
-  models and textures from its list onto your tiles.
-- Drop a model from the stash onto an item with no materials, and it gets one material per material in the model. Use
-  **+ Material > Fit to model** to do this again.
-- A material with only a diffuse texture can become dyeable; Fit to model asks first. Pressing **Dyeable** on the
-  Diffuse texture does it by hand, and **Edit parts** shows its colour parts.
 - Drag an option onto another option, the default files or a group's option of the same name to move it there. Drag
   a group onto another group to merge them: options of the same name become one.
 - Right-click a group or option to rename it, **Copy** it or **Cut** an option, then paste. A copy is pasted empty
   with the same names. A cut option moves with what is in it.
-- If your textures are in another folder than the model, click the link button beside a stash folder and pick the other
-  folder. The two read as one, and no file is moved.
-- New textures pick their compression on their own. They stay uncompressed if compressing would change how they look.
-- On a material you made, **Load** fills in a preset's shader and texture slots. You can type in each texture slot's path.
-- The **Metal** preset gives a material gold colour rows and placeholder textures, so it shines with no textures of your own.
-- Textures from other games are made to fit: a normal's blue becomes its opacity, and a mask is made from the roughness, metallic and occlusion maps.
+- **Start over** also clears the name and description. Set-ups can't be brought back, but a built mod stays in Penumbra.

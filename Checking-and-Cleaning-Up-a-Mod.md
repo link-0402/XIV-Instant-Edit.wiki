@@ -1,0 +1,40 @@
+**Check** in a [mod window](Mod-Windows) finds out why items don't show up, such as missing files, variants or
+races, and offers fixes. Its **Clean up** tab shrinks textures, tidies file locations and removes duplicate files.
+
+<!-- SCREENSHOT: images/plugin/mod-check.png | The Check view: problems grouped by category with fixes ticked, and the inspector -->
+
+1. Press **Check mod**. Tick **Use my collection** to also check whether the mod is on and which other mods change it.
+2. Read the **Problems** tab. Select a problem to see where it is and what to do. The sitemap button shows it in the mod.
+3. Tick the fixes you want. Shift-click ticks a range.
+4. Press **Apply N fixes**. Affected files are backed up first, then the mod is checked again.
+
+## What it checks
+
+| Category | What it finds |
+|---|---|
+| **Models, materials and textures** | Missing files, bad texture paths and shaders that don't exist |
+| **Item variants** | Material sets that are missing, or that hide the whole model |
+| **Races** | Race models the game never loads, and races that keep their own model |
+| **Other mods** | Whether the mod is on, and other mods that replace its files or use the same hair skeleton |
+| **Mod files and meta.json** | Broken redirections, option groups and manipulations |
+| **Leftovers** | Unused files, and redirections for items the mod doesn't change |
+
+The **Items** tab lists each model's variants and the materials they use. The **Races** tab shows which model each race
+wears with this mod.
+
+## Clean up
+
+| Section | What it does |
+|---|---|
+| **Textures** | **Find textures** lists them with a size cap and format each. **Change N textures** converts them, checks the results and keeps only those that pass. |
+| **File locations** | **Preview moves** lists them, then **Move files** puts the mod's files where Penumbra keeps them |
+| **Duplicate files** | **Find duplicates**, then **Remove duplicates** points every redirection at one copy and deletes the others |
+
+## Good to know
+
+- Fixes only change `meta.json` and delete unused files. Models and materials are never rewritten.
+- Tick **Also delete files left unused by fixes** to remove those files too. They are backed up first.
+- A guess for a missing file shows how sure it is: high, medium or low confidence.
+- Every fix and clean-up is backed up ([how long](Backups-and-Undo)), and **Undo** in the main window's **History** tab
+  puts it back.
+- Changing textures and moving files need Penumbra.

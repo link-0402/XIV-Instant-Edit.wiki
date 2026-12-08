@@ -24,6 +24,15 @@ The status strip at the bottom of the plugin window usually says what went wrong
 - **Skeleton not found**: turn on **Read my installed mods** in **Settings > Cache**, then press
   **Rebuild skeleton library**.
 - **An edit was interrupted**: undo it in the plugin window's **History** tab.
+- **A sound link or .mp3 won't load**: press **Download** under **Sound tools** in **Settings > Editors**.
+
+## Mods
+
+- **A mod looks wrong or breaks something**: open it in the Mod Browser and press **Check mod**:
+  [Checking and cleaning up a mod](Checking-and-Cleaning-Up-a-Mod).
+- **A package's model isn't in the stash as .mdl**: models from other games come in as .glb. Send them to Blender and
+  save them back to the stash: [The File Stash](The-File-Stash#models).
+- **A mod window says it changed elsewhere**: pick **Use setup here** or **Keep external**: [Mod windows](Mod-Windows).
 
 ## Reporting a bug
 
