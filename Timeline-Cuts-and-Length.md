@@ -1,5 +1,5 @@
 Cuts split the clip's motion into parts you can remove, repeat, move or play at another speed. The cut tools are in the
-clip band's right-click menu, in the [Timeline](Editing-the-Timeline)'s **Motion** lane.
+right-click menu of the **Clip** band, the top row of the [Timeline](Editing-the-Timeline).
 
 <!-- SCREENSHOT: images/plugin/timeline-cuts.png | The clip band cut into three parts with a blend between two of them, and the cut's side panel -->
 

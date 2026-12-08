@@ -1,7 +1,7 @@
 The **Timeline** window edits one animation like a video editor: its length, the sounds, faces, effects and props
 it plays, and how it moves. Open it with the main window's **Animations** button, or in GPose with the small Instant Edit icon at the top left.
 
-<!-- SCREENSHOT: images/plugin/timeline-window.png | The Timeline window with an emote open: lanes with events, a bone layer row, the side panel and the save footer -->
+<img src="images/plugin/timeline-window.png" alt="The Timeline window with an emote open and the dock hidden: the lanes with events, an offset layer, an effect's settings in the side panel and the save footer" width="900">
 
 ## Your first edit
 
@@ -36,8 +36,8 @@ it plays, and how it moves. Open it with the main window's **Animations** button
 |---|---|
 | **Dock** (left) | The **Animations** tab: what plays now and **Load an animation**. The **Blender** tab. Under **Actor**: your character, partners, **+**, **Save state** and **Load state**. |
 | **Header** | The **Live** and **Preview** switches, the clip's name, and the frame and length. Click the length to change it. |
-| **Toolbar** | Undo, redo, play, **Speed**, **Curves**, **Free camera** and **Bones** |
-| **Lanes** | **Motion** (the clip band), **Expressions**, **Lip sync**, **Sounds**, **Effects** and **Props**, then the bone layers |
+| **Toolbar** | Undo, redo, play, **Speed**, **Scale events**, **Curves**, **Free camera** and **Bones** |
+| **Lanes** | The **Clip** band, then **Motion**, **Expressions**, **Lip sync**, **Sounds**, **Effects** and **Props**, then the bone layers |
 | **Side panel** | The settings of the selected layer, event or cut |
 | **Footer** | **Skeleton**, **Save** and **Undo last save** |
 
