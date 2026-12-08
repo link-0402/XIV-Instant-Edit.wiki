@@ -43,9 +43,9 @@ To keep imports in a sound or effect library instead, add the mod under **Librar
 
 To add, change or remove a library's sounds without an animation, click **Edit** on its row in **Libraries**. The Sound library window has the same sound controls and one **Save** for all of it, which you can undo from the **History** tab.
 
-<!-- SCREENSHOT: images/plugin/sound-library.png | The Sound library window: a library picked, its sounds listed and one selected -->
+<img src="images/plugin/sound-library.png" alt="The Sound library window with a library picked, its sounds listed and one selected" width="700">
 
-- **Add sounds** imports files into the library. Right-click a sound to **Remove** it.
+- **Add sounds** imports files into the library, or drop audio files on the list. Right-click a sound to **Remove** it.
 - **Revert** drops the changes you haven't saved.
 
 ## Good to know
