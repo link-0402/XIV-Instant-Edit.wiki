@@ -1,7 +1,7 @@
 Sounds play from the **Sounds** lane of the [Timeline](Editing-the-Timeline). They can come from any mod, the game,
 your own files or a YouTube link.
 
-<!-- SCREENSHOT: images/plugin/timeline-sound.png | A sound selected on the Timeline: its panel with Plays, the Sound file section with Volume and the alternatives table -->
+<img src="images/plugin/timeline-sound.png" alt="A game sound selected on the Sounds lane, with its panel: Plays, the Sound file section with Volume, and two alternatives" width="800">
 
 ## Add a sound
 
@@ -25,6 +25,9 @@ To cut a sound short, drag its bar's right end, or drag right of its start to tr
 | Setting | What it does |
 |---|---|
 | **Plays** | **Once** or **Keep looping** |
+| **Fades with distance** | Off plays the sound at the same volume everywhere |
+| **Stops with the animation** | Off lets the sound play to its end |
+| **Bind point** | Plays the sound from a point on the character, such as a hand |
 | **Which sound** | For a random set: any of them, or only one |
 | **Across a cut** | **Cut with the motion**, or **Leave whole** |
 | **Sound file** > **Volume** | Louder or quieter, from -24 to +24 dB |
