@@ -4,7 +4,7 @@ A Dalamud plugin and Blender extension for editing your character's models, text
 physics in FFXIV. Browse and build mods, edit them in Blender or Substance Painter, and save straight back into
 Penumbra.
 
-<!-- SCREENSHOT: images/plugin/main-window.png | The plugin window, On Screen tab with a character's gear listed -->
+<img src="images/plugin/main-window.png" alt="The plugin window, On Screen tab with a character's gear listed" width="750">
 
 **New here?** [Install it](Installation-and-Setup), then try [your first model edit](Editing-a-Model-in-Blender).
 
