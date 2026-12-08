@@ -1,7 +1,7 @@
 The **Texture Editor** edits a texture inside the game. Adjust its channels or paint on it, and your character updates
 a second later. Open it with **Edit here** in a texture's menu in [On Screen](On-Screen).
 
-<img src="images/plugin/texture-editor.png" alt="The Texture Editor on a gear normal map, with the brush picked and its settings on the right" width="750">
+<img src="images/plugin/texture-editor.png" alt="The Texture Editor on a gear normal map, with the brush picked and a Levels adjustment on the right" width="750">
 
 1. Press **Add** for an adjustment: **Levels**, **Threshold**, **Invert**, **Copy channel**, **Fill** or **Hue**. Each
    can be turned off or deleted.
