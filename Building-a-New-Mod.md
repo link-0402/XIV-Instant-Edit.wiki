@@ -4,7 +4,7 @@ The **build window** (Beta) makes a new mod from another game's gear, weapons or
 <!-- SCREENSHOT: images/plugin/build-window.png | The build window with an item's set-up tree and the material inspector -->
 
 1. **Add from game**: pick the FFXIV gear, weapon, minion, mount, feature or animation to replace.
-2. **Set-up**: drop your models and textures on its tiles.
+2. **Set-up**: drop your models and textures on its nodes.
 3. Optional: make groups of options and choose what goes into each (**Goes into**).
 4. **Build**: writes the mod into Penumbra.
 
@@ -32,8 +32,12 @@ flowchart LR
 
 ## Set-up
 
-- Each race gets a model tile. Drop a `.mdl` on it, or several to make variants, each its own option.
-- Materials and texture slots sit below the models: [Materials and textures in a new mod](Materials-and-Textures-in-a-New-Mod).
+- Each race gets a model node. Drop a `.mdl` on it, or several to make variants, each its own option.
+- Materials and textures sit to the right of their model, joined by wires: [Materials and textures in a new mod](Materials-and-Textures-in-a-New-Mod).
+- Drag a wire from a model's material slot onto a material, or from a material's texture slot onto a texture, to use
+  that one.
+- **+ Effect** gives gear a glow or particles from the game, your effect libraries or an `.avfx` file ([Item effects](Item-Effects)).
+- Select **Metadata** to set which parts of other gear the item hides, or a hair's skeleton, in the inspector.
 - Models and textures come from your folders or the [File Stash](The-File-Stash).
 
 ## Animations

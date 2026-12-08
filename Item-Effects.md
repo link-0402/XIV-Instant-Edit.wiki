@@ -17,6 +17,8 @@ sparkles, and changes the sounds it makes. Open it with the **wand** on a gear m
 - Works on head, body, hands, legs, feet, ears, neck, wrist and ring gear. Weapons aren't offered.
 - On body gear, **Movement sound** sets the sound the item makes as you move. The play button lets you listen.
 - **Remove effect** takes the effect off the item.
+- An item's **Set-up** in the [build window](Building-a-New-Mod) or a mod window has an **Effect** node that picks an
+  effect too. Sound stays in this window.
 - A sound can come from a file, a link or your sound libraries, as in the [Timeline](Timeline-Sounds).
 - Effect libraries are the mods ticked under **Effects** in [Settings](Settings) > **Cache** > **Libraries**.
 - A save into a mod is listed in the **History** tab, where **Undo** puts it back ([Backups and undo](Backups-and-Undo)).

@@ -5,19 +5,25 @@ into the mod. Only what you change is touched.
 
 - **Left**: lists the mod's items and files, grouped **By option** or **By item**. Files no item uses appear under
   **Other files**.
-- **Middle**: holds **Overview**, **Set-up** (an item's models, materials and textures), **Add from game** and **Check**.
+- **Middle**: holds **Overview**, **Set-up** (models, materials and textures as nodes joined by wires), **Add from game**
+  and **Check**. **Files** shows every file in the mod, unused files first.
 - **Right**: shows details of what you picked. Select the mod itself to edit its name, author, version, website,
   description and tags.
 
 ## Change files
 
-- Drop a file on a tile to replace it. It is copied into the mod, and the original goes to the mod's backups.
+- Drop a file on a node to replace it. It is copied into the mod, and the original goes to the mod's backups.
+- A node whose file lives in another option names that option. **Make unique** gives this option its own copy, and
+  **Go to** opens the other one.
+- **Whole chain** also shows the files an option only uses. Untick it to see just the option's own files.
+- Drag a wire from a model's material slot onto a material, or from a material's texture slot onto a texture, to use
+  that one.
 - Drop files on an option, or use **Add files**, to add them. Their game paths are filled in from the group's other
   options, and the arrow beside a path lists them.
 - **Add files** puts every file in one place, makes each file an option of its own (**New option each**), or lets you
   **Choose per file**.
 - Select a file to see its game path, what it uses and what uses it. **Used in options** ticks the options that carry it.
-- **Pencil** and **brush** send files to Blender or your image editor, like On Screen. An item's tiles in
+- **Pencil** and **brush** send files to Blender or your image editor, like On Screen. An item's nodes in
   **Set-up** have them too. A file's menu also has **Open in Material editor**, **Send this animation to Blender** and
   **Edit the item's effect and sound** ([Item effects](Item-Effects)).
 
