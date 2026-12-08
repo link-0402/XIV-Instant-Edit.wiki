@@ -2,7 +2,7 @@ The **Material** window edits a material with every setting named, and shows you
 save. Open it with the palette button or **Edit material** in a material's menu in On Screen or Game Files, or
 **Open in Material editor** in a mod window.
 
-<!-- SCREENSHOT: images/plugin/material-window.png | The Material window on a gear material, with the Colour rows tab open -->
+<img src="images/plugin/material-window.png" alt="The Material window on a gear material, with the Colour rows tab open" width="750">
 
 1. Change the **Shader**, its switches, the **Textures** or the **Values**. Value and colour row changes show at once;
    changing the shader or a texture redraws your character.
@@ -27,6 +27,7 @@ save. Open it with the palette button or **Edit material** in a material's menu 
 
 - Hover a pair to see where it is on your character. **Show where** marks it on the index texture.
 - Pick preview dyes on **Colour rows**; **Bake** writes them into the rows.
+- On an older material, **Convert to Dawntrail** switches it to the current shader and rows while keeping its look.
 - The eyedropper in the toolbar copies the colour row of a spot you click on your character. Paste it like a copied row.
 - Drop an image on a texture to use it there. Save adds it to the mod.
 - Press **Make dyeable** on the Diffuse texture to make a material with a diffuse dyeable. Each colour part of the
