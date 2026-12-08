@@ -1,6 +1,6 @@
 Open Settings with `/iesettings` or the cog in the main window's header. **Run setup again** reopens the setup window.
 
-<!-- SCREENSHOT: images/plugin/settings-editors.png | The Settings window on the Editors tab -->
+<img src="images/plugin/settings-editors.png" alt="The Settings window on the Editors tab" width="650">
 
 | Tab | What's there |
 |---|---|
