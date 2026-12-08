@@ -1,7 +1,7 @@
 **Make face asymmetric** gives each side of your face its own texture space, so you can paint the sides differently. It's
 a card in [Quick Actions](Quick-Actions).
 
-<!-- SCREENSHOT: images/plugin/face-asymmetry.png | The Make face asymmetric card with Skin and Brows and lashes ticked and its preview banner -->
+<img src="images/plugin/face-asymmetry.png" alt="The Make face asymmetric card with Skin and Brows and lashes ticked" width="700">
 
 1. Tick what to split: **Skin**, and **Brows and lashes** to give them their own sides too.
 2. Press **Make asymmetric**. A preview mod goes on in your collection.

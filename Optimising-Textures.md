@@ -1,7 +1,7 @@
 **Optimise textures** makes the mod textures your character wears smaller, without changing how they look. Sync
 plugins then count less texture memory for you. It's a card in [Quick Actions](Quick-Actions).
 
-<!-- SCREENSHOT: images/plugin/optimise-textures.png | The Optimise textures card with automatic optimising on and its totals -->
+<img src="images/plugin/optimise-textures.png" alt="The Optimise textures card with automatic optimising on and its totals" width="700">
 
 1. Press **Optimise now** to optimise every texture of your current look.
 2. Or tick **Optimise textures automatically** to optimise new textures a few seconds after they load.

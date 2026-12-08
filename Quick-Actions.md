@@ -1,7 +1,7 @@
 The **Quick Actions** tab holds one card per task for your own character. The trash button hides a card, and **+**
 brings it back.
 
-<!-- SCREENSHOT: images/plugin/quick-actions.png | The Quick Actions tab with its cards -->
+<img src="images/plugin/quick-actions.png" alt="The Quick Actions tab with its cards" width="600">
 
 | Card | What it does |
 |---|---|

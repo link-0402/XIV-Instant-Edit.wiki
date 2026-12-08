@@ -1,7 +1,7 @@
 **Heels offset** measures how far your shoes sink below the ground or float above it, and writes the right
 [SimpleHeels](https://github.com/Caraxi/SimpleHeels) offset into the model. It's a card in [Quick Actions](Quick-Actions).
 
-<!-- SCREENSHOT: images/plugin/heels-offset.png | The Heels offset card after a fix, with the offset it wrote and Undo -->
+<img src="images/plugin/heels-offset.png" alt="The Heels offset card with the offset it measured" width="700">
 
 1. Wear the shoes and press **Fix offset**.
 2. The card shows the offset and how far the shoes reached below or above the ground.
