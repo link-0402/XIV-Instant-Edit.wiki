@@ -1,7 +1,7 @@
 The **Mod Browser** shows every mod in your Penumbra library. Open one to see what it's made of, change its files
 and send them to your editors, whether you're wearing it or not.
 
-<!-- SCREENSHOT: images/plugin/mod-browser.png | The Mod Browser tab: the Build, Import and Open folder tiles, Recent, and the mod tiles -->
+<img src="images/plugin/mod-browser.png" alt="The Mod Browser tab: the Build, Import and Open folder tiles, Recent, and the mod tiles" width="750">
 
 ## The library
 
