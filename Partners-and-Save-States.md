@@ -1,7 +1,7 @@
 The [Timeline](Editing-the-Timeline) edits paired animations with GPose partners. Each actor plays its own clip on one
 playhead, and you can save them all into one mod.
 
-<img src="images/plugin/timeline-actors.png" alt="The Timeline dock's Actor section with the + popup open: the saved presets and New preset" width="262">
+<img src="images/plugin/timeline-actors.png" alt="The Timeline dock's Actor list with your character and a partner, and the + popup with the saved presets and New preset" width="265">
 
 ## Add a partner
 
