@@ -8,7 +8,7 @@ Fixes visible lines where your skin's models meet: the neck, wrists, waist and a
 4. Press **Create preview mod** and look at your character. **Measure again** checks the result.
 5. Press **Apply to my mods** to keep the fix, or **Discard preview** to cancel.
 
-<!-- SCREENSHOT: images/plugin/neck-seam-report.png | The Skin seams window on the Neck tab with the findings and fixes -->
+<img src="images/plugin/neck-seam-report.png" alt="The Skin seams window on the Neck tab with the findings and fixes" width="650">
 
 ## Good to know
 
