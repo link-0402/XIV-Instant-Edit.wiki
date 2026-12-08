@@ -20,7 +20,7 @@ Options you change often are under the **sliders** in the plugin window.
 
 | Section | What it does |
 |---|---|
-| **Blender** | Installs or updates the add-on. Quick Export needs it |
+| **Blender** | Installs or updates the add-on in each Blender it finds. Quick Export needs it. **Add Blender manually** adds one unpacked from a ZIP |
 | **Magic Fit** | Installs the optional add-on for weight transfer, body fit and resizing |
 | **Texture editor** | Picks the editor a texture opens in, and installs its save scripts |
 | **Substance Painter** | **Paint textures in Substance Painter** turns on the roller, **Paint my skin** and the Painter dot. Also installs the Painter plugin |
