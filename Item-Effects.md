@@ -2,7 +2,7 @@ The **Item effects** window adds, swaps, moves or removes the effect a piece of 
 sparkles, and changes the sounds it makes. Open it with the **wand** on a gear model in [On Screen](On-Screen), or with
 **Edit the item's effect and sound** in a [mod window](Mod-Windows).
 
-<!-- SCREENSHOT: images/plugin/item-effects.png | The Item effects window on a body item: Effect, Attach to, Move, Sound and Preview -->
+<img src="images/plugin/item-effects.png" alt="The Item effects window on a body item: Effect, Attach to, Move, Sound and Preview" width="520">
 
 1. Pick an **Effect**: the item's own, one from your effect libraries, another item's or one of the game's. Tick
    **Has sound** to list only effects with a sound. The folder button takes your own `.avfx` file.
