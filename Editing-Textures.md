@@ -40,7 +40,7 @@ A variant becomes an option in a `<texture> variants` group of the mod.
 
 Each opened texture is a session under **Open sessions** in the **History** tab. It watches the TGA until you stop it.
 
-<!-- SCREENSHOT: images/plugin/sessions.png | The Sessions tab with a texture session card and its buttons -->
+<img src="images/plugin/sessions.png" alt="Open sessions at the top of the History tab: two texture session cards with their buttons" width="750">
 
 | Button | Does |
 |---|---|
