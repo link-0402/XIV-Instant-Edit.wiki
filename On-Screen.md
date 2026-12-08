@@ -1,7 +1,7 @@
 **On Screen** lists what you, your minion, mount and summon load right now, and which mod each file comes from. Every
 row can be sent to an editor from here.
 
-<!-- SCREENSHOT: images/plugin/on-screen.png | On Screen with a character's gear expanded, a texture row hovered and its preview -->
+<img src="images/plugin/on-screen.png" alt="On Screen with the face and a jacket expanded, and a material hovered showing its textures" width="750">
 
 ## Find a file
 
@@ -53,7 +53,7 @@ Drag one texture row onto another to copy it there. A texture no mod replaces as
 ## Hover
 
 - Hover a texture for a preview. Hold **Shift** to see it larger, with its alpha.
-- Hover a material to light up the parts of your character it covers.
+- Hover a material to see its textures and light up the parts of your character it covers.
 - Hover a model for its details and a small 3D preview. Turn this on with **Show model thumbnails on hover** in
   [Settings](Settings) > **Interface**.
 
