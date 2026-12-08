@@ -38,6 +38,6 @@ Backups and edits are kept for 7 days. You can change this up to 90 days with **
 
 - If a later save changed the same file, Undo asks to undo both, newest first.
 - If a file changed outside Instant Edit, Undo asks before overwriting it. A copy of the current file is kept.
-- Edits that didn't finish are listed first, above **Today**.
+- Edits that didn't finish are listed first in their day.
 - Open texture edits and Painter projects sit above the list, under **Open sessions**. **Clean up all sessions**
   discards every one: [Editing textures](Editing-Textures).
