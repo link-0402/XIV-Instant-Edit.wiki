@@ -1,7 +1,7 @@
 **Head tracking** changes how your character turns toward what it looks at. It's a card in
 [Quick Actions](Quick-Actions), and it's saved as a mod, so others see it too.
 
-<!-- SCREENSHOT: images/plugin/head-tracking.png | The Head tracking card with its three sliders and Back turns from -->
+<img src="images/plugin/head-tracking.png" alt="The Head tracking card with its three sliders and Back turns from" width="700">
 
 1. Pick where the turn starts under **Back turns from**: **Upper back**, or **Lower back** so the chest, shoulders and
    arms turn together.
