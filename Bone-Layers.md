@@ -42,6 +42,7 @@ flowchart LR
 |---|---|
 | **Link** | Joins a bone to a partner's bone, such as two held hands or the hips. Moving one moves the other. Can carry a sound |
 | **Penetration** | For two actors with IVCS bones. **Giving** bends the Penis into a partner's Vagina or Anus and along it; **Follow** also moves the hips to stay in reach. **Receiving** opens it while the Penis is in. **Link back** adds the other side on the partner. It follows the partner's clip and own edits, not their links, pins or looks on a partner. **Sound** plays a sound at the deepest point of each stroke, on this clip; **Timing** moves those hits earlier or later |
+| **Impact** | Jiggles breasts and butt when your own hands or a partner's hands, hips, thighs or genitals hit them. Tick the areas and what hits them; **Tilt**, **Push**, **Wobble** and **Settle** shape the bounce. A tick on the bar marks each hit; **Sound** plays a sound at each one |
 
 Faces have layers of their own: [Faces and lip sync](Timeline-Faces-and-Lip-Sync#build-a-face).
 

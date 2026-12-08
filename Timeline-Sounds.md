@@ -52,5 +52,5 @@ To add, change or remove a library's sounds without an animation, click **Edit**
 
 - **Add lip sync** on a sound makes lips that follow it: [Faces and lip sync](Timeline-Faces-and-Lip-Sync).
 - A link layer can carry a sound. The sound starts at the link's **Start** frame, or at the link's position when **End** is empty.
-- A Penetration layer can play a sound at each stroke: [Bone layers](Bone-Layers).
+- A Penetration layer can play a sound at each stroke, an Impact layer at each hit: [Bone layers](Bone-Layers).
 - **Sounds to** in the Save window picks where new sounds go: [Saving animations](Saving-Animations).
