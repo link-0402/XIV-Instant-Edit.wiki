@@ -7,9 +7,9 @@ lane. Both can come from any mod or the game.
 2. Pick an effect, or press **Import file** for your own `.avfx`. Textures and sounds next to it come along.
 3. Select it to change where it sits and how it looks.
 
-Select an effect and use **Look** to change its tint, colours and glow, or press **Reset look** to undo it.
+Select an effect and use **Look** to change its tint, colours and glow, or press **Reset look** to undo it. The changes go into a copy of the effect.
 
-<!-- SCREENSHOT: images/plugin/timeline-effect-look.png | An effect selected in the Timeline window, its Look section with a tint and a changed colour swatch -->
+<img src="images/plugin/timeline-effect-look.png" alt="An effect selected in the Timeline, its Look section with a tint and a changed colour swatch" width="900">
 
 | Section | Settings |
 |---|---|
