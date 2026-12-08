@@ -2,7 +2,7 @@ The **File Stash** opens Sims 4 `.package` files, Unity `.unitypackage` files an
 drag their models and textures into a mod. Open it with **File Stash** at the top right of the
 [build window](Building-a-New-Mod) or a [mod window](Mod-Windows).
 
-<!-- SCREENSHOT: images/plugin/file-stash.png | The File Stash on its Textures tab, an extraction selected and its textures grouped by item -->
+<img src="images/plugin/file-stash.png" alt="The File Stash on its Textures tab, an opened folder selected and its textures grouped by item" width="750">
 
 ```mermaid
 flowchart LR
@@ -16,7 +16,7 @@ flowchart LR
 
 ## Import a package
 
-1. Drop a `.package` or `.unitypackage` on the window, or pick it under **Package**, and press **Scan**.
+1. Press **Import a package** at the top of the stash. Drop a `.package` or `.unitypackage` on the window, or pick it under **Package**, and press **Scan**.
 2. Tick the files to extract. On a Sims package, check each texture's **Role** against its preview. On a Unity package,
    **Tick** picks textures, models or both.
 3. Keep the **Output** folder, which is in the cache folder, or pick another.
