@@ -2,7 +2,7 @@ The **Bones** window poses the bones of the selected [bone layer](Bone-Layers). 
 **Pose in Bones window** in its settings (or **Bones** at the right of the controls). Pick
 bones and turn or move them; each change keys them at the playhead.
 
-<!-- SCREENSHOT: images/plugin/bones-window.png | The Bones window with the body map, an arm selected and the rotation ball -->
+<img src="images/plugin/bones-window.png" alt="The Bones window with the body map, the left arm selected and the rotation ball" width="800">
 
 1. Pick bones on the **Map**, in **All bones**, or with **Select** (spine, arms, fingers, legs, tail, hair and more).
    Ctrl+click adds or removes a bone, and Shift+click takes a bone and everything below it.
