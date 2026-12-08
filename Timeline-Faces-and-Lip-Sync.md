@@ -1,7 +1,7 @@
 The [Timeline](Editing-the-Timeline) plays faces from the **Expressions** lane and mouth movements from the **Lip sync**
 lane. Lips can also follow a sound.
 
-<!-- SCREENSHOT: images/plugin/timeline-faces.png | The Expressions and Lip sync lanes with a face and lips that follow a sound, the lips' Mouth open setting in the side panel -->
+<img src="images/plugin/timeline-faces.png" alt="An expression on the Expressions lane and lips that follow a sound on the Lip sync lane, with the lips' Mouth open in the side panel" width="900">
 
 ## Faces
 
