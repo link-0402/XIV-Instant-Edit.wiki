@@ -19,7 +19,7 @@ Backups and edits are kept for 7 days. You can change this up to 90 days with **
 
 ## The History tab
 
-<!-- SCREENSHOT: images/plugin/history.png | The History tab with a few saves under Today and one row opened -->
+<img src="images/plugin/history.png" alt="The History tab with saves under Today and one row opened" width="750">
 
 1. Type in **Search mods or files**, or pick a kind: **All changes**, **Textures**, **Materials**, **Animations**,
    **Models** or **Fixes**.
