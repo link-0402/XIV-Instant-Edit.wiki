@@ -1,7 +1,7 @@
 Earring physics lets earrings swing on custom faces. The earring bones mod adds five face bones per side (ten total), chained
 from the earlobe down. Needs [Magic Fit](https://github.com/link-0402/MagicFit).
 
-<!-- SCREENSHOT: images/plugin/earring-physics.png | The Body Physics window with an earring bone area selected -->
+<img src="images/plugin/earring-physics.png" alt="The Physics window with the Earrings area selected and its Motion sliders" width="750">
 
 ## Setup
 
