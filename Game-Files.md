@@ -1,10 +1,10 @@
 **Game Files** lists the game's own models: every hairstyle, face, tail, ear, gear piece and weapon.
 
-<!-- SCREENSHOT: images/plugin/game-files.png | The Game Files tab with Hair selected, the race filter and a few hairstyles -->
+<img src="images/plugin/game-files.png" alt="The Game Files tab with Hair selected, the race filter and a few hairstyles" width="750">
 
 ## Edit one
 
-1. Pick a category, then filter by race, slot or search.
+1. Pick a category, then filter by race, slot or search. On **Hair**, **Player-selectable only** hides NPC-only hairstyles.
 2. Press the **pencil** (model) or **brush** (texture).
 
 Your first change goes into a new mod. The game files are never changed.
