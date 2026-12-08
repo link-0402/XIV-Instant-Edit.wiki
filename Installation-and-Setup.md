@@ -18,7 +18,7 @@
    Blender 5.2 or newer), the TGA save scripts and the Painter plugin for you. Close Blender while an add-on installs.
    You can set up anything you skip later in [Settings](Settings).
 
-<!-- SCREENSHOT: images/plugin/setup-blender.png | Setup window, Blender step with a found Blender and Install add-on -->
+<img src="images/plugin/setup-blender.png" alt="The setup window's Blender step with two Blenders found, one with Install add-on" width="600">
 
 ## Check it works
 
@@ -26,6 +26,7 @@
 2. The plugin's toolbar should show **Penumbra: OK** and **Blender: Online**.
 
 - **Mismatch** means the plugin and add-on versions differ. Press **Update add-on** in **Settings > Editors**.
+- An add-on installed from a file doesn't update by itself. **Switch add-on to GitHub** replaces it with the one that does.
 - In Painter, enable the plugin once under **Python > xiv_instant_edit**.
 - Give the TGA save scripts a hotkey in your image editor.
 
