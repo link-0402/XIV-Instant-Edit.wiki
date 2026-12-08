@@ -2,7 +2,7 @@
 2. Edit the TGA that opens in your image editor.
 3. Save it over the same file as a flattened 32-bit TGA. The game updates a moment later.
 
-<!-- SCREENSHOT: images/plugin/texture-row.png | On Screen filtered to Textures, with a hover preview and the brush button -->
+<img src="images/plugin/texture-row.png" alt="On Screen filtered to Textures, with a hover preview and the brush button on each row" width="750">
 
 In **On Screen**, **Edit here** in a texture's menu opens the [Texture Editor](The-Texture-Editor) in game instead:
 adjust its channels or paint on it, see your character update a second later, then **Save**.
