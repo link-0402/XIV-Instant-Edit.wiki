@@ -18,7 +18,7 @@
    Blender 5.2 or newer), the TGA save scripts and the Painter plugin for you. Close Blender while an add-on installs.
    You can set up anything you skip later in [Settings](Settings).
 
-<img src="images/plugin/setup-blender.png" alt="The setup window's Blender step with two Blenders found, one with Install add-on" width="600">
+<img src="images/plugin/setup-blender.png" alt="The setup window's Blender step with two Blenders found, one with Install add-on" width="620">
 
 ## Check it works
 
@@ -33,7 +33,7 @@
 ## Installing the add-on by hand
 
 In Blender, open **Edit > Preferences > Get Extensions > Repositories > + > Add Remote Repository**, enter this URL, tick
-**Check for Updates on Startup**, and install **XIV Instant Edit**.
+**Check for Updates on Startup**, and install **XIV Instant Edit**. The setup window's **Copy repository URL** copies the URL for you.
 
 ```
 https://raw.githubusercontent.com/link-0402/XIV-Instant-Edit/main/Blender-Addon/blender_repo/index.json
