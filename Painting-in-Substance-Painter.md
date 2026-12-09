@@ -23,7 +23,7 @@ Paints your bare skin as one project, so a stroke can cross from one body part t
 3. Check which textures to send back, then press **Send to Painter**.
 4. Paint, then press **Send to game** in Painter.
 
-<!-- SCREENSHOT: images/plugin/paint-my-skin.png | The Paint my skin window with the Parts list and the head ticked -->
+<img src="images/plugin/paint-my-skin.png" alt="The Paint my skin window: the face textures to send back, the Parts list with the head ticked, and its notes" width="620">
 
 The parts are your smallclothes and face, whatever you wear now. Vanilla textures go into a new mod that you name in
 the same window.
