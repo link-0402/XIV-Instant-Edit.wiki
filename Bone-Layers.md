@@ -56,7 +56,7 @@ Faces have layers of their own: [Faces and lip sync](Timeline-Faces-and-Lip-Sync
 | **Close loop** | Blends the end of a loop into its start. **Smooth seam** rebuilds the frames at the seam. |
 | **Smooth jitter** | Reduces small shakes and brief twists, keeping sharp movements |
 | **Reset to root** | Returns the character to its root position and facing |
-| **Natural joints** | Brings joints that bend, twist or stretch too far back into a natural range |
+| **Natural joints** | Brings joints that bend, twist or stretch too far back into a natural range. **Helpers** puts the shoulder and elbow helper bones back on their joints. |
 | **Fix clipping** | Moves hands and forearms out of the body and away from each other. **Measure again** after changing outfit or body. |
 
 **Natural joints** and **Fix clipping** mark the frames they changed on their row. Hover a mark to see what it fixed.
