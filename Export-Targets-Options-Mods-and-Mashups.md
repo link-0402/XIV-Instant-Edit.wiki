@@ -21,7 +21,7 @@ If the menu shows **Load Mod Options**, click it to load the mod's groups.
 3. Choose **New Group** or **New Mod** and a name. **Bundle Dependencies** also copies materials and textures from
    mods outside the mashup.
 
-<!-- SCREENSHOT: images/blender/mashup-dialog.png | The Create Mashup dialog with Destination, Mod Name and Bundle Dependencies -->
+<img src="images/blender/mashup-dialog.png" alt="The Create Mashup dialog: Destination New Group or New Mod, the group name and Bundle Dependencies" width="476">
 
 ## Attribute toggles
 
