@@ -35,8 +35,11 @@ Pick a texture's **Source** in the inspector:
 ## Dyeable materials
 
 1. Pick **Dyeable** as the diffuse's **Source**. **Fit to model** offers it for every material with only a diffuse.
+   For colour variants, pick the one it is made from.
 2. Press **Edit parts** to see the colour parts it found. **Grouping** joins or splits them.
-3. Each part gets its own colour row pair, which takes a dye.
+3. **Part masks** makes each black and white mask a part of its own, with the dye it takes. **Find masks** looks for
+   them in the stash.
+4. Each part gets its own colour row pair, which takes a dye.
 
 ## Good to know
 
