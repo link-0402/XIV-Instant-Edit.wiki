@@ -34,6 +34,7 @@ Right-click a row, or press its dots, for more:
 |---|---|
 | **Edit here** | Opens the texture in the [Texture Editor](The-Texture-Editor) |
 | **Edit as a separate copy** | Edits a copy only its material uses. Other materials keep the original. |
+| **Make unique** | Gives its material its own copy of the texture. Other materials keep the original. |
 | **Copy into material's mod** | Copies a texture from another mod, such as a MatCap library's, into the material's mod |
 | **Resize texture** | Makes it smaller, from 4096 down to 128, keeping its shape |
 | **Replace with dummy texture** | Puts a plain texture in its place, such as a flat normal map |
