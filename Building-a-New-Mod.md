@@ -1,7 +1,7 @@
 The **build window** (Beta) makes a new mod from another game's gear, weapons or animations. Open it from the
 [Mod Browser](The-Mod-Browser) with **Build a new mod**.
 
-<!-- SCREENSHOT: images/plugin/build-window.png | The build window with an item's set-up tree and the material inspector -->
+<img src="images/plugin/build-window.png" alt="The build window's Set-up: the mod's options on the left, an item's model, material and texture nodes in the middle, and the item's settings on the right" width="1000">
 
 1. **Add from game**: pick the FFXIV gear, weapon, minion, mount, feature or animation to replace.
 2. **Set-up**: drop your models and textures on its nodes.
