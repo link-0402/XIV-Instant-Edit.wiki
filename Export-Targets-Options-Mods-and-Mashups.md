@@ -35,6 +35,6 @@ Needs [Magic Fit](https://github.com/link-0402/MagicFit) and Blender 5.2.
 
 1. Pick sizes in Magic Fit's **Resize** panel.
 2. Tick **Export Magic Fit Sizes** in the Quick Export options.
-3. Pick **New Group...** or an option of the group, and press **Quick Export**. Each size becomes an option.
+3. Pick **New Group...** or an option of the group, and press **Export N Sizes**. Each size becomes an option.
 
-<!-- SCREENSHOT: images/blender/magic-fit-sizes.png | The Quick Export options with Export Magic Fit Sizes ticked and the sizes listed -->
+<img src="images/blender/magic-fit-sizes.png" alt="The Instant Edit panel with Magic Fit sizes on: a new Sizes group, the Export 12 Sizes button and the sizes it exports" width="362">

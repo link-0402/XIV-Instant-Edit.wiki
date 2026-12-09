@@ -1,12 +1,12 @@
 Export a model at every size from [Magic Fit's](https://github.com/link-0402/MagicFit) **Resize** panel. Each
 size becomes an option of one group, so the wearer picks their size in Penumbra. Needs Blender 5.2.
 
-<!-- SCREENSHOT: images/plugin/multi-size-export.png | The Quick Export options with Export Magic Fit Sizes ticked and the sizes listed -->
+<img src="images/blender/magic-fit-sizes.png" alt="The Instant Edit panel with Magic Fit sizes on: a new Sizes group, the Export 12 Sizes button and the sizes it exports" width="362">
 
 1. Pick sizes in Magic Fit's **Resize** panel.
 2. Tick **Export Magic Fit Sizes** in the Quick Export options (the gear next to Quick Export).
-3. Pick **New Group...** or an option of the group, and press **Quick Export**. Each size is exported and saved
-   as its own option.
+3. Pick **New Group...** or an option of the group, and press **Export N Sizes** (Quick Export counts the sizes).
+   Each size is exported and saved as its own option.
 
 ## Good to know
 
