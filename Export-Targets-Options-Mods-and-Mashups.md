@@ -29,6 +29,12 @@ Give parts attributes with **+** in Mesh Groups, then tick **Create Penumbra Att
 options under the gear icon. The mod gets a group that turns those parts on and off, such as `atr_tv_a` for part a of
 a top.
 
+## Hair wind
+
+Tick **Hair Wind** in the Quick Export options to make exported hair sway in the wind. Hair near the scalp stays
+still and the ends move, following the hair's bone weights. Raise **Sway** and **Sway limit** on the hair's material
+to make the movement bigger. Hair that already has a wind colour (`vc1`) keeps it.
+
 ## Magic Fit sizes
 
 Needs [Magic Fit](https://github.com/link-0402/MagicFit) and Blender 5.2.
