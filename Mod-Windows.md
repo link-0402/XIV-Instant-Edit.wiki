@@ -6,7 +6,8 @@ into the mod. Only what you change is touched.
 - **Left**: lists the mod's items and files, grouped **By option** or **By item**. Files no item uses appear under
   **Other files**.
 - **Middle**: holds **Overview**, **Set-up** (models, materials and textures as nodes joined by wires), **Add from game**
-  and **Check**. **Files** shows every file in the mod, unused files first.
+  and **Check**. **Files** shows every file in the mod, unused files first. Hold **Ctrl** and turn the mouse wheel to zoom
+  the nodes, or set **Node size** in Settings.
 - **Right**: shows details of what you picked. Select the mod itself to edit its name, author, version, website,
   description and tags.
 

@@ -36,6 +36,7 @@ flowchart LR
 - Materials and textures sit to the right of their model, joined by wires: [Materials and textures in a new mod](Materials-and-Textures-in-a-New-Mod).
 - Drag a wire from a model's material slot onto a material, or from a material's texture slot onto a texture, to use
   that one.
+- Hold **Ctrl** and turn the mouse wheel to zoom the nodes, or set **Node size** in Settings.
 - **+ Effect** gives gear a glow or particles from the game, your effect libraries or an `.avfx` file ([Item effects](Item-Effects)).
 - Select **Metadata** to set which parts of other gear the item hides, or a hair's skeleton, in the inspector.
 - Models and textures come from your folders or the [File Stash](The-File-Stash).
