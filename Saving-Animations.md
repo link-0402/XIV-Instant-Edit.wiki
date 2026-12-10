@@ -14,7 +14,7 @@ Press **Save** at the bottom of the [Timeline](Editing-the-Timeline), choose whe
 
 ## Sounds, effects and faces
 
-**Expressions to** picks where copied expressions and lip sync go: **This mod** adds them to the mod with an **Expressions and lip sync** group (On, Off) in Penumbra, or pick your expression library. Untick it to keep them as last saved, which makes a save with lip sync much quicker; it stays on if you changed them since. **Sounds to** and **Effects to** do the same for new sounds and effects, and sounds and effects from your libraries are copied into the mod too.
+**Expressions to** picks where copied expressions and lip sync go: **This mod** adds them to the mod with an **Expressions and lip sync** group (On, Off) in Penumbra, a face from your own library included, or pick your expression library. Untick it to keep them as last saved, which makes a save with lip sync much quicker; it stays on if you changed them since. **Sounds to** and **Effects to** do the same for new sounds and effects, and sounds and effects from your libraries are copied into the mod too.
 
 An animation saved with sounds or effects gets a choice to play it without them: a **Sounds and effects** group (On, Off) in Penumbra, or an option ending in **(no sounds)** next to its own. Turn sounds back on to save it again.
 
