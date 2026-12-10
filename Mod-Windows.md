@@ -20,7 +20,7 @@ into the mod. Only what you change is touched.
 - Drag a wire from a model's material slot onto a material, or from a material's texture slot onto a texture, to use
   that one.
 - Drop files on an option, or use **Add files**, to add them. Their game paths are filled in from the group's other
-  options, and the arrow beside a path lists them.
+  options, or else from the mod's other files, and the arrow beside a path lists them.
 - **Add files** puts every file in one place, makes each file an option of its own (**New option each**), or lets you
   **Choose per file**.
 - Select a file to see its game path, what it uses and what uses it. **Used in options** ticks the options that carry it.
@@ -31,6 +31,7 @@ into the mod. Only what you change is touched.
 ## Groups and options
 
 - **New group** makes a group. With **single**, players pick one option; with **multiple**, any number, up to 32.
+  Select a group to change this under **Selection type**.
 - Create, rename and remove groups and options. Right-click one to move it up or down.
 - Drag an option, or a file with what it uses, onto another option, the default files or a group's option of the
   same name to move it there. An option or group left empty is removed.
