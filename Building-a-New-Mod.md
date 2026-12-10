@@ -9,7 +9,7 @@ The **build window** (Beta) makes a new mod from another game's gear, weapons or
 4. **Build**: writes the mod into Penumbra.
 
 Building again updates the same mod. **Edit built mod** opens it in a mod window, which has the same panes.
-**Start over** empties the build window.
+**Start over** empties the build window. **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) step through your changes.
 
 ```mermaid
 flowchart LR
@@ -63,4 +63,6 @@ flowchart LR
   a group onto another group to merge them: options of the same name become one.
 - Right-click a group or option to rename it, **Copy** it or **Cut** an option, then paste. A copy is pasted empty
   with the same names. A cut option moves with what is in it.
-- **Start over** also clears the name and description. Set-ups can't be brought back, but a built mod stays in Penumbra.
+- **Start over** also clears the name and description. **Undo** brings them back, with the set-ups, and a built mod
+  stays in Penumbra.
+- Undo steps last until the plugin unloads. Mod windows save as you go; undo their changes in the **History** tab.
