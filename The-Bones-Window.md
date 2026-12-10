@@ -16,6 +16,8 @@ bones and turn or move them; each change keys them at the playhead.
 - The ball turns bones around their own **Bone axes** or the **Character axes**. Hold **Shift** for finer steps.
 - **IK** under **Gizmo** is on by default: turning a hand, foot or the head keeps the joints that follow in a natural
   range, and a move bends the bones above it to follow.
+- With **IK** on the hips, the bones ticked under **Hold** stay put while you move or turn the hips. A turn takes the
+  whole body with it.
 - Knees and elbows bend only forward. **Bend** turns one, on a pin or while dragging.
 - **Tween**, **Push / pull** and **Relax** (offset and pose layers) key the selected bones from the layer's keys before
   and after the playhead.
