@@ -6,6 +6,7 @@ The **History** tab in the plugin window lists every save over a mod's files. Op
 | Textures and Painter | **History** tab: the clock restores the previous version, and **Restore this version** restores any older one |
 | Animations and timelines | **Undo last save**, or **Undo** in the **History** tab |
 | Mod Browser fixes and clean-ups | **Undo** in the **History** tab |
+| Build window set-ups | **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) in its toolbar, until the plugin unloads |
 | Item effects, face asymmetry, physics saves | **Undo** in the **History** tab |
 | Skin seams | **Discard preview**, or **Undo** in the **History** tab after applying |
 | Optimise textures | **Restore originals** on its card |
