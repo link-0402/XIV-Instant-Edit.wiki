@@ -40,6 +40,8 @@ flowchart LR
 - **Files** shows every file **Build mod** will write, with what you picked on the left marked. A red file's source is
   missing, so Build skips it. **Go to** opens the part that makes a file.
 - **+ Effect** gives gear a glow or particles from the game, your effect libraries or an `.avfx` file ([Item effects](Item-Effects)).
+- A gear model with part tags (`atr_tv_a` to `atr_tv_j`) gets a **Parts** group in the list. Select it to name it and
+  its parts, choose which start on, or leave it out.
 - Select **Metadata** to set which parts of other gear the item hides, or a hair's skeleton, in the inspector.
 - Models and textures come from your folders or the [File Stash](The-File-Stash).
 

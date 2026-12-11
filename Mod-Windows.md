@@ -33,6 +33,8 @@ into the mod. Only what you change is touched.
 - **New group** makes a group. With **single**, players pick one option; with **multiple**, any number, up to 32.
   Select a group to change this under **Selection type**.
 - Create, rename and remove groups and options. Right-click one to move it up or down.
+- A **Parts** group comes from a model's part tags. Select it to name it and its parts, choose which start on, or
+  add or remove it.
 - Drag an option, or a file with what it uses, onto another option, the default files or a group's option of the
   same name to move it there. An option or group left empty is removed.
 - Drag a group onto another group to merge them: options of the same name become one.
