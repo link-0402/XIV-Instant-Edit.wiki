@@ -32,8 +32,8 @@ a top.
 ## Hair wind
 
 Tick **Hair Wind** in the Quick Export options to make exported hair sway in the wind. Hair near the scalp stays
-still and the ends move, following the hair's bone weights. Raise **Sway** and **Sway limit** on the hair's material
-to make the movement bigger. Hair that already has a wind colour (`vc1`) keeps it.
+still and the ends move, following the hair's bone weights. **Wind Strength** sets how much the ends sway. Hair that
+already has a wind colour (`vc1`) keeps it.
 
 ## Magic Fit sizes
 
