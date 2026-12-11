@@ -65,8 +65,11 @@ flowchart LR
   mounts are one item per part.
 - Drag an option onto another option, the default files or a group's option of the same name to move it there. Drag
   a group onto another group to merge them: options of the same name become one.
-- Right-click a group or option to rename it, **Copy** it or **Cut** an option, then paste. A copy is pasted empty
-  with the same names. A cut option moves with what is in it.
+- Select an option to see what it changes. Parts it leaves alone are dimmed: drop a file on one, or right-click it and
+  pick **Change in this option**, to give the option its own. **Use the one underneath** takes it away again.
+- When a later group changes the same part, the part names that group, and its menu lets this option win instead.
+- Right-click a group or option to rename it, **Copy** it or **Cut** an option, then paste. A copy is pasted with the
+  same names and what its options change. A cut option moves with what is in it.
 - **Start over** also clears the name and description. **Undo** brings them back, with the set-ups, and a built mod
   stays in Penumbra.
 - Undo steps last until the plugin unloads. Mod windows save as you go; undo their changes in the **History** tab.

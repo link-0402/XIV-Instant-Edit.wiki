@@ -16,6 +16,8 @@ into the mod. Only what you change is touched.
 - Drop a file on a node to replace it. It is copied into the mod, and the original goes to the mod's backups.
 - A node whose file lives in another option names that option. **Make unique** gives this option its own copy, and
   **Go to** opens the other one.
+- Select an option to see what it changes in the items. Parts it leaves alone are dimmed: drop a file on one, or
+  right-click it and pick **Change in this option**, to give the option its own. **Files** marks the option's files.
 - **Whole chain** also shows the files an option only uses. Untick it to see just the option's own files.
 - Drag a wire from a model's material slot onto a material, or from a material's texture slot onto a texture, to use
   that one.
