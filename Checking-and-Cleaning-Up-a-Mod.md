@@ -40,4 +40,4 @@ wears with this mod.
 - Every fix and clean-up is backed up ([how long](Backups-and-Undo)), and **Undo** in the main window's **History** tab
   puts it back.
 - Changing textures and moving files need Penumbra.
-- A file another program has open stays where it is. Run the clean-up again later.
+- A file another program has open stays where it is. Later, **Find shared entries** again and click **Move files**.
