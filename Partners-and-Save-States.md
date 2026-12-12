@@ -20,6 +20,7 @@ delete it.
   them, and so does its undo. A chain after **Clip** on the clip band shows the link; **Unlink timing** in the clip menu ends it.
 - **Link**, **Pin**, **Look at** and **Penetration** layers can reach a partner's bones ([Bone layers](Bone-Layers#with-a-partner)).
 - You can paste copied events into a partner's timeline.
+- With Slappy & Grabby loaded, **Slappy** on the toolbar pairs actors for its DPS: pick a **Giver**, a **Receiver** and a **Spot**, then **Add**.
 - With a partner's clip open too, **Save** saves every actor into one mod ([Saving animations](Saving-Animations)).
 
 ## Save states

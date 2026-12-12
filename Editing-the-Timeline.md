@@ -36,7 +36,7 @@ it plays, and how it moves. Open it with the main window's **Animations** button
 |---|---|
 | **Dock** (left) | The **Animations** tab: what plays now and **Load an animation**. The **Blender** tab. Under **Actor**: your character, partners, **+**, **Save state** and **Load state**. |
 | **Header** | The **Live** and **Preview** switches, the clip's name, and the frame and length. Click the length to change it. |
-| **Toolbar** | Undo, redo, play, **Speed**, **Scale events**, **Curves**, **Free camera** and **Bones** |
+| **Toolbar** | Undo, redo, play, **Speed**, **Scale events**, **Curves**, **Free camera**, **Slappy** ([with Slappy & Grabby](Partners-and-Save-States#work-on-both)) and **Bones** |
 | **Lanes** | The **Clip** band, then **Motion**, **Expressions**, **Lip sync**, **Sounds**, **Effects** and **Props**, then the bone layers |
 | **Side panel** | The settings of the selected layer, event or cut |
 | **Footer** | **Skeleton**, **Save** and **Undo last save** |
