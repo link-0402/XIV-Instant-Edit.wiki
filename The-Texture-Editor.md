@@ -3,8 +3,8 @@ a second later. Open it with **Edit here** in a texture's menu in [On Screen](On
 
 <img src="images/plugin/texture-editor.png" alt="The Texture Editor on a gear normal map, with the brush picked and a Levels adjustment on the right" width="750">
 
-1. Press **Add** for an adjustment: **Levels**, **Threshold**, **Invert**, **Copy channel**, **Fill** or **Hue**. Each
-   can be turned off or deleted.
+1. Press **Add** for an adjustment: **Levels**, **Threshold**, **Invert**, **Copy channel**, **Fill**, **Hue** or an
+   **Overlay**. Each can be turned off or deleted.
 2. Or paint with the **Brush**, **Eraser**, **Colour picker** and **Fill**.
 3. Press **Save**. **Revert** drops every change since the last save.
 
@@ -21,6 +21,17 @@ a second later. Open it with **Edit here** in a texture's menu in [On Screen](On
 
 - **Colorset rows**: the rows you pick, on gear with an index map.
 - **This model's UVs**: the parts of the models on screen that use this material.
+
+## Overlays
+
+**Add** > **Overlay** puts an image (PNG, JPEG, TGA, DDS or TEX) over the texture, stretched to fit.
+
+- **Opacity**, **Blend** (Normal, Multiply, Screen) and **Paints** set how it mixes in.
+- **Mirror** copies it to the other side of the body or face (**Both sides**) or moves it there (**Other side**). It's
+  greyed out where both sides share the texture, as on vanilla bodies and faces.
+- Pick the overlay in **Paint on** to paint, erase or fill on it. With **Mirror** on, your strokes show on both sides.
+- On a face made with **Make face asymmetric**, a face overlay fits the right side.
+- **Save** bakes the overlays into the texture.
 
 ## Viewing
 
