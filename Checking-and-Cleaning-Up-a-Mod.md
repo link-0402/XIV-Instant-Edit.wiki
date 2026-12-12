@@ -1,5 +1,6 @@
 **Check** in a [mod window](Mod-Windows) finds out why items don't show up, such as missing files, variants or
-races, and offers fixes. Its **Clean up** tab shrinks textures, tidies file locations and removes duplicate files.
+races, and offers fixes. Its **Clean up** tab shrinks textures, moves what every option shares into the default files,
+tidies file locations and removes duplicate files.
 
 <!-- SCREENSHOT: images/plugin/mod-check.png | The Check view: problems grouped by category with fixes ticked, and the inspector -->
 
@@ -27,6 +28,7 @@ wears with this mod.
 | Section | What it does |
 |---|---|
 | **Textures** | **Find textures** lists them with a size cap and format each. **Change N textures** converts them, checks the results and keeps only those that pass. |
+| **Shared entries** | **Find shared entries** lists what every option of a group shares. **Move to default** moves it into the default files, then keeps one copy of each file where Penumbra keeps it |
 | **File locations** | **Preview moves** lists them, then **Move files** puts the mod's files where Penumbra keeps them |
 | **Duplicate files** | **Find duplicates**, then **Remove duplicates** points every redirection at one copy and deletes the others |
 
@@ -38,3 +40,4 @@ wears with this mod.
 - Every fix and clean-up is backed up ([how long](Backups-and-Undo)), and **Undo** in the main window's **History** tab
   puts it back.
 - Changing textures and moving files need Penumbra.
+- A file another program has open stays where it is. Run the clean-up again later.
