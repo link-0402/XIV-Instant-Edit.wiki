@@ -10,7 +10,7 @@ The **Physics** window (Beta) builds physics for your chest and the areas your s
    changed, and **Stop preview** puts your saved physics back.
 5. Press **Save** and type a **Mod name**. Each name is its own mod, so you can keep several and switch in Penumbra.
    Saving turns off your other saved physics mods for that file. Or pick **Into** to save into the mod the file came
-   from; **Undo** puts its old file back.
+   from; **Undo** puts its old file back. On **Hair**, **Save** always saves into the mod your hair comes from.
 
 ## Good to know
 

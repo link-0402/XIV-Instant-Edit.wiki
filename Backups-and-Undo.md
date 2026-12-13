@@ -2,7 +2,7 @@ The **History** tab in the plugin window lists every save over a mod's files. Op
 
 | Edit | How to go back |
 |---|---|
-| Models | Blender's **Backups** panel: **Import** or **Restore**. Off until you tick it. |
+| Models | Blender's **Backups** panel: **Import** or **Restore** |
 | Textures and Painter | **History** tab: the clock restores the previous version, and **Restore this version** restores any older one |
 | Animations and timelines | **Undo last save**, or **Undo** in the **History** tab |
 | Mod Browser fixes and clean-ups | **Undo** in the **History** tab |
