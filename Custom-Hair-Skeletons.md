@@ -4,7 +4,7 @@ physics into the mod, and the Physics window tunes the swing in game.
 
 Needs Blender 5.2 and Magic Fit (installed from the setup window or **Settings**).
 
-<!-- SCREENSHOT: images/blender/hair-skeleton-overview.png | Blender with a hair and its own bone chains shown In Front, the Magic Fit Hair sub-tab open on the right -->
+<img src="images/blender/hair-skeleton-overview.png" alt="A ponytail hair in Blender with its own bone chains, the Magic Fit Hair sub-tab on Own Skeleton with the chain list" width="750">
 
 ## 1. Get the hair into Blender
 
@@ -15,7 +15,7 @@ Needs Blender 5.2 and Magic Fit (installed from the setup window or **Settings**
    - [Game Files](Game-Files): **Hair**, then a hairstyle. Your first change goes into a new mod.
 3. The hair arrives in an `Instant Edit [...]` collection on an armature with the game's skeleton.
 
-<!-- SCREENSHOT: images/blender/hair-skeleton-import.png | The hair sent to Blender: the Instant Edit [...] collection in the Outliner, the hair meshes on the armature -->
+<img src="images/blender/hair-skeleton-import.png" alt="A hair sent from the game to Blender, with the Instant Edit panel showing its meshes and materials" width="750">
 
 ### Your own hair mesh
 
@@ -26,22 +26,21 @@ To replace the hair with a mesh from somewhere else:
    new ones their names (group and part, like `0.0 Hair`).
 3. Give it the old hair's material.
 4. Line it up on the head with Magic Fit's **Line Up** (Hair mode).
-5. Select the mesh, then the armature, press **Ctrl+P** and pick **With Empty Groups**. Hair Weights then adds its
-   bones to that armature.
 
 ## 2. Build the chains with Magic Fit
 
-1. Open the **Magic Fit** tab, then **Weights** → **Hair**.
-2. Pick the hair's **Race**.
-3. Set **Skeleton** to **Own Skeleton**.
-4. Set **Hair Type**: **Ponytail** for hair tied into one tail, else **Loose**.
-5. Select the hair and click **Detect** to set the chain counts, or set them yourself.
-6. Click **Hair Weights**. When the hair is split over several meshes, select them all and turn on the arrow next to it.
+1. Delete the armature that came with the hair. Otherwise the new chains won't show properly.
+2. Open the **Magic Fit** tab, then **Weights** → **Hair**.
+3. Pick the hair's **Race**.
+4. Set **Skeleton** to **Own Skeleton**.
+5. Set **Hair Type**: **Ponytail** for hair tied into one tail, else **Loose**.
+6. Select the hair and click **Detect** to set the chain counts, or set them yourself.
+7. Click **Hair Weights**. When the hair is split over several meshes, select them all and turn on the arrow next to it.
 
-<!-- SCREENSHOT: images/blender/hair-skeleton-magic-fit.png | Magic Fit's Hair sub-tab with Skeleton on Own Skeleton, the chain counts, Detect and the Hair Weights button -->
+<img src="images/blender/hair-skeleton-magic-fit.png" alt="Magic Fit's Hair sub-tab with Skeleton on Own Skeleton, Hair Type Ponytail, the chain counts, Detect and the Hair Weights button" width="354">
 
-The chains are built on the armature (`j_ex_hair_01_a`, `j_ex_hair_01_b` and so on) and the panel lists them with their
-kinds.
+Hair Weights makes a new **Hair Skeleton** armature with the chains (`j_ex_hair_01_a`, `j_ex_hair_01_b` and so on), and
+the panel lists them with their kinds.
 
 | Setting | Chains |
 | --- | --- |
@@ -53,9 +52,22 @@ kinds.
 
 All settings: [Hair Weights in the Magic Fit wiki](https://github.com/link-0402/MagicFit/wiki/Hair-Weights#own-skeleton).
 
+### Fix the chains
+
+The chains Hair Weights builds rarely fit right away. Check that each chain runs through its own strand:
+
+1. Select the **Hair Skeleton** armature and press **Tab** for Edit Mode.
+2. Move each chain's bones into its hair: the first bone where the strand leaves the head (for a ponytail, where it's
+   tied), the joints down the middle of the strand to its tip.
+3. Add a chain for a lock that has none (see **Add Chain** below).
+4. Set **Neck Weight** to 0.
+5. Back in Object Mode, select the hair meshes and click **Hair Weights** again.
+
+<img src="images/blender/hair-skeleton-fix.png" alt="Left: the chains as built, the ponytail chains starting at the neck and the side chains bunched low. Right: fixed, the ponytail chains start where the tail is tied and each side lock has its own chain" width="750">
+
 ### Change the chains
 
-<!-- SCREENSHOT: images/blender/hair-skeleton-chains.png | The chain list under Hair Weights (Chain 01 with its Kind, the eye, − and Rebuild Chains) and the chains drawn on the hair -->
+<img src="images/blender/hair-skeleton-chains.png" alt="The chain list under Hair Weights: five chains with their bone counts and kinds, the eye, the minus button and Rebuild Chains" width="354">
 
 - **Kind** in the chain list sets how the game swings that chain: **Bangs**, **Side**, **Back**, **Ponytail** or **Bun**.
 - The eye shows only the chains.
@@ -72,10 +84,11 @@ the **Hair Brush** panel.
 
 1. Under **Quick Export**, the panel shows **Builds a custom hair skeleton** and **Builds custom physics**, both
    ticked.
-2. Optional: tick **Hair Wind** in the gear next to Quick Export and set **Wind Strength**, so the hair ends sway.
+2. Optional: tick **Hair Wind** (in the gear next to Quick Export, or under **Options** → **Export**) and set
+   **Wind Strength**, so the hair ends sway.
 3. Press **Quick Export**.
 
-<!-- SCREENSHOT: images/blender/hair-skeleton-export.png | The Instant Edit panel under Quick Export with Builds a custom hair skeleton and Builds custom physics ticked -->
+<img src="images/blender/hair-skeleton-export.png" alt="The Instant Edit panel: Quick Export with Builds a custom hair skeleton and Builds custom physics ticked, and Hair Wind with Wind Strength under Options, Export" width="372">
 
 The skeleton and its physics go into the hair's mod, one for each race the mod uses the hair for. The hair's EST entry is
 set in every option with that hair, and your character is redrawn.
@@ -92,18 +105,19 @@ When you export again:
 
 1. Open **Open physics editor** on its [Quick Actions](Quick-Actions) card.
 2. Pick **Hair** in the top strip.
-3. Pick the hair's area, a strand (**Hair strand 1**, ...) or a point in the left outline.
+3. Pick a **Hair (Custom)** area, a strand (**Hair strand 1**, ...) or a point in the left outline. Each kind of chain,
+   and each side's side hair, is its own area.
 4. Change the sliders on **Motion**, **Collisions** and **Points**. Wind direction is under **Area settings**.
 5. Press **Fit to my body**, with your gear off, to fit the chest and butt shapes the hair bumps into.
 6. Press **Preview**, or tick **Auto**. In GPose, the walk and run buttons make your character move in place.
 7. Press **Save**. It saves into the hair's mod, for every option with that hair. **Undo** puts the old file back.
 
-<!-- SCREENSHOT: images/plugin/hair-skeleton-physics.png | The Physics window on the Hair file, a hair strand selected and its Motion sliders -->
+<img src="images/plugin/hair-skeleton-physics.png" alt="The Physics window on the Hair file: three Hair (Custom) areas, the first selected with its Motion sliders" width="750">
 
-Side locks and ponytail strands next to each other are tied together. The ties show in purple; click a strand's point
-to change, add or remove its ties.
+Side locks and ponytail strands next to each other are tied together. Turn on **Overlay** and tick **Ties and links**
+to see the ties in purple on your character. Click a strand's point to change, add or remove its ties.
 
-<!-- SCREENSHOT: images/plugin/hair-skeleton-ties.png | The Physics window overlay on the character with the purple ties between side locks, one point selected -->
+<img src="images/plugin/hair-skeleton-ties.png" alt="The Physics overlay on a ponytail from behind: two chains with their points, purple ties between them and the shoulder collision shapes in green" width="400">
 
 More on the window: [Body physics](Body-Physics).
 
@@ -121,8 +135,8 @@ More on the window: [Body physics](Body-Physics).
 
 ## If it doesn't work
 
-- **"... none of their armatures have a hair rig"** → the hair isn't on the armature Hair Weights built. Parent it
-  (step 1) and click **Hair Weights** again.
+- **"... none of their armatures have a hair rig"** → some of the hair isn't on the armature Hair Weights built. Select
+  all hair meshes, turn on the arrow and click **Hair Weights** again.
 - **"... is weighted to the hair skeleton's own bones"** → click **Hair Weights** again with **Own Skeleton**.
 - **"The hair rig is built for c0801, but ... is used for ..."** → pick that race in Magic Fit and click **Hair Weights**
   again.
