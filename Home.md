@@ -46,6 +46,7 @@ flowchart LR
 | Build body physics | [Body physics](Body-Physics) |
 | Add earring physics to a custom face | [Earring physics](Earring-Physics) |
 | Give hair its own skeleton and physics | [Hair physics](Hair-Physics) |
+| Build a hair skeleton from the hair's own shape | [Custom hair skeletons](Custom-Hair-Skeletons) |
 | Export a model at every Magic Fit size | [Multi-size export](Multi-Size-Export) |
 | Undo something | [Backups and undo](Backups-and-Undo) |
 | Fix a problem | [Troubleshooting](Troubleshooting-and-FAQ) |

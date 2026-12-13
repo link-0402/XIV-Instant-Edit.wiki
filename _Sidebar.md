@@ -54,6 +54,7 @@
 **Magic Fit**
 - [Earring physics](Earring-Physics)
 - [Hair physics](Hair-Physics)
+- [Custom hair skeletons](Custom-Hair-Skeletons)
 - [Multi-size export](Multi-Size-Export)
 
 **Help**

@@ -18,6 +18,8 @@ entry too.
 Open the [Body Physics](Body-Physics) builder and use **+ Add** to add an area for the hair skeleton's chains. The builder
 offers areas your skeleton has bones for, starting from values common physics presets use.
 
+For chains built from the hair's own shape, step by step: [Custom hair skeletons](Custom-Hair-Skeletons).
+
 ## Good to know
 
 - The EST entry is per race. If the hair is tagged for one race and you export it on another, no entry is set.
