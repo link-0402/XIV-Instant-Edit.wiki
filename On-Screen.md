@@ -12,7 +12,8 @@ row can be sent to an editor from here.
 - **Include vanilla** also lists files no mod replaces. Editing one makes a new mod.
 - The list refreshes when you change mods in Penumbra or your look in Glamourer. The refresh button in the toolbar, or
   `/ie refresh`, reads it again.
-- Your character's modded VRAM and triangle count show next to the filters, hidden gear included.
+- Your character's modded VRAM and triangle count show next to the filters, hidden gear included. Hover either one
+  to see what each item costs, largest first.
 
 ## Row buttons
 
