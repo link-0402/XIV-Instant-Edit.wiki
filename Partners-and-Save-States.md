@@ -13,6 +13,9 @@ playhead, and you can save them all into one mod.
 Right-click a partner to **Move to you** or **Despawn** it. The eye hides or shows it. Right-click a preset to edit or
 delete it.
 
+Right-click any actor, you included, and pick a race under **Load as different race**: its emotes then load from that
+race's files, fitted to the actor's body. **Own race** goes back.
+
 ## Work on both
 
 - Right-click a layer and pick **Duplicate to** to copy it to another actor's clip, or **Sync with** to keep both copies the same. A synced layer has a green-tinted outline. **Stop syncing** ends it.
