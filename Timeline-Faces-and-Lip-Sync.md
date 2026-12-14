@@ -44,7 +44,7 @@ hold the mouth still, as with the game's own lips.
 - **Expressions to** in the Save window picks where faces and lip sync go: [Saving animations](Saving-Animations).
 - A face can be saved on its own into an expression library: pick **Library** under **Save to**.
   **Use on this event** then plays it on the face you opened it from, and **Use for** makes an emote such as /smile
-  play it, from a new mod.
+  play it on every race and face, from a new mod.
 - On a looping animation, a face from the first frame to the end shows on the first loop only when a later face takes over.
   **Start on frame 1** in its panel plays it on every loop.
 - Expression libraries are the mods ticked under **Expressions** in [Settings](Settings) > **Cache** > **Libraries**.
