@@ -19,5 +19,5 @@ flowchart LR
 - The face textures become twice as wide: the right half is the original, the left half a mirrored copy you can paint over.
 - Only the files your character uses change. They are backed up first, and **Undo** in the **History** tab puts them back.
 - Faces from the game go into a new **IE - Face Asymmetry** mod.
-- Tick **Automatically** to split every new face you wear. It writes straight into your mods, with no preview. A discarded or undone face is skipped until you press the button again.
+- Tick **Automatically** to fit new face textures, such as makeup, to a face you already split with the button. It never changes the face model. It writes straight into your mods, with no preview. A discarded or undone face is skipped until you press the button again.
 - A face that already has separate sides, or whose UVs aren't mirrored at the centre, can't be split.
