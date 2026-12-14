@@ -40,3 +40,4 @@ Saved cuts, lengths and bone layers stay editable for 7 days (see **Keep for** i
 - A sound file other animations also use asks whether to change it **Everywhere** or **Only here**.
 - Warnings above the footer name what a save would leave out, such as a bone the skeleton doesn't have.
 - **Edit again** is also on the save's row in the **History** tab.
+- Some emotes, such as Dote, play another file without a target. Saving one also saves the other, unless you changed its timing. Load **Dote (no target)** to edit it on its own.
