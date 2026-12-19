@@ -7,6 +7,7 @@ Penumbra.
 <img src="images/plugin/main-window.png" alt="The plugin window, On Screen tab with a character's gear listed" width="750">
 
 **New here?** [Install it](Installation-and-Setup), then try [your first model edit](Editing-a-Model-in-Blender).
+In game, the **Tours** button in the plugin window walks you through each part: [Tours](The-Plugin-Window#tours).
 
 ```mermaid
 flowchart LR

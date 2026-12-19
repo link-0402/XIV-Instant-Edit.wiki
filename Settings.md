@@ -52,6 +52,7 @@ on a sound library opens the Sound library window: [Timeline sounds](Timeline-So
 | **Show notifications** | Also shows warnings, errors and results as Dalamud notifications |
 | **Show mod images and texture previews** | Images on library tiles and texture previews in mod windows |
 | **Tile size** | How large the Mod Browser's tiles are. **Reset pane sizes** puts the panes back |
+| **Tours** | **Show tour hints on new windows** points out a window's tour the first time you open it. **Reset tours** marks every tour as not taken |
 
 ## Advanced
 

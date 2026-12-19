@@ -25,6 +25,13 @@ The **Animations** button next to the tabs opens the Timeline: [Editing animatio
 
 The title bar has buttons for the Discord, the changelog and Settings.
 
+## Tours
+
+The **Tours** button in the title bar lists short guided tours, one per job: finding a file, editing a texture, a model,
+a material or an animation, posing, building a mod, Quick Actions and undoing a save. A tour dims the window and points
+at one control at a time. Steps marked **Your turn** wait for you to do it. Saves in a tour always go into a new mod.
+Close a window the tour needs and it pauses: **Go on** in the Tours window picks it up again.
+
 ## Commands
 
 | Command | Does |
@@ -32,5 +39,6 @@ The title bar has buttons for the Discord, the changelog and Settings.
 | `/ie` | Opens or closes the window. The first time, it runs setup. |
 | `/iesettings` | Opens [Settings](Settings) |
 | `/ie refresh` | Reloads On Screen |
+| `/ie tour` | Opens the [Tours](#tours) |
 | `/ie physics` | Opens the [Physics window](Body-Physics) |
 | `/ie cam` | Turns the [free camera](Editing-the-Timeline#free-camera) on or off |
