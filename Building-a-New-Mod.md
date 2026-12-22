@@ -8,8 +8,10 @@ The **build window** (Beta) makes a new mod from another game's gear, weapons or
 3. Optional: make groups of options and choose what goes into each (**Goes into**).
 4. **Build**: writes the mod into Penumbra.
 
-Building again updates the same mod. **Edit built mod** opens it in a mod window, which has the same panes.
-**Start over** empties the build window. **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) step through your changes.
+**Build again** replaces the mod you just built, as long as you have not changed it since. **Edit built mod** opens it in a
+mod window, which has the same panes. To start with an empty mod, type a name in **Overview** and press **Build mod**.
+**Start over** empties the build window. **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) step through your changes. **Modpacks** saves
+the modpack under a name, and opens or deletes saved ones.
 
 ```mermaid
 flowchart LR
@@ -45,6 +47,15 @@ flowchart LR
 - Select **Metadata** to set which parts of other gear the item hides, or a hair's skeleton, in the inspector.
 - Models and textures come from your folders or the [File Stash](The-File-Stash).
 
+## Files, swaps and metadata
+
+Select an option or **Default files** to add things that belong to no item:
+
+- Drop files or folders on the box in the inspector. Files in game folders get their game path from them; for others you type it.
+- **Add file swap** loads another game file in place of one.
+- **Add metadata** covers what a piece hides, race models, variants, extra skeletons, visors, body sizes and more. Pick the
+  item by name, and the entry starts with the game's own values.
+
 ## Animations
 
 1. In **Add from game**, pick **Animations**, then **Emotes** or **Other animations**.
@@ -53,7 +64,8 @@ flowchart LR
 
 ## Build
 
-- **Build mod** writes the mod into Penumbra's mod folder. Turn it on in your collection and redraw.
+- **Build mod** writes the mod into Penumbra's mod folder. Press **Turn on** in the report and redraw to see it.
+- **Export as .pmp** saves the built mod as one file to share.
 - The report lists what was written. **Problems only** narrows it, and **Copy report** copies it.
 - The **Checklist** checks your set-up against the files on disk. Click a line to go to it.
 - **Overview** holds the mod's name, description, author, version, website and tags. Author, version and website are
@@ -70,6 +82,9 @@ flowchart LR
 - When a later group changes the same part, the part names that group, and its menu lets this option win instead.
 - Right-click a group or option to rename it, **Copy** it or **Cut** an option, then paste. A copy is pasted with the
   same names and what its options change. A cut option moves with what is in it.
+- A file, option or group copied in a [mod window](Mod-Windows) can be pasted here too. Combining groups and groups that
+  show or hide parts can't.
+- A saved modpack keeps the set-up, not your files, so leave those where they are.
 - **Start over** also clears the name and description. **Undo** brings them back, with the set-ups, and a built mod
   stays in Penumbra.
 - Undo steps last until the plugin unloads. Mod windows save as you go; undo their changes in the **History** tab.

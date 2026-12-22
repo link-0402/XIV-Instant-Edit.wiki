@@ -33,10 +33,15 @@ into the mod. Only what you change is touched.
 ## Groups and options
 
 - **New group** makes a group. With **single**, players pick one option; with **multiple**, any number, up to 32.
-  Select a group to change this under **Selection type**.
-- Create, rename and remove groups and options. Right-click one to move it up or down.
+  Select a group to change this under **Selection type**. Two more kinds have options without files of their own:
+  - **combining**: every combination of its options, up to 8, has its own files. Select a combination to add them.
+  - **IMC attributes**: each option shows or hides parts (A to J) of one item. A part belongs to one option.
+- Create, rename and remove groups and options. Select one to set its description, priority and default picks.
 - A **Parts** group comes from a model's part tags. Select it to name it and its parts, choose which start on, or
   add or remove it.
+- Select an option or **Default files** to add, change or remove its file swaps and metadata entries.
+- Drag an option between others to change the order. Ctrl or Shift click picks several.
+- **F2** renames, **Del** removes, and **Ctrl+C**, **Ctrl+X**, **Ctrl+V** and **Ctrl+D** copy, cut, paste and duplicate.
 - Drag an option, or a file with what it uses, onto another option, the default files or a group's option of the
   same name to move it there. An option or group left empty is removed.
 - Drag a group onto another group to merge them: options of the same name become one.
@@ -53,14 +58,15 @@ The bar at the bottom says whether the mod is up to date.
 |---|---|
 | **Changes waiting** | Your changes are saved shortly after you stop editing |
 | **Mod up to date** | Everything is in the mod |
-| **N changed elsewhere** | Files were also changed elsewhere, such as in Penumbra. Click it to pick **Use setup here** or **Keep external** for each. |
+| **N changed elsewhere** | Files were also changed elsewhere, such as in Penumbra. Click it to pick **Use setup here** or **Keep external change** for each. |
 | **Update failed** | Click it for details and **Try again** |
 
 **Redraw your character** redraws you, your mount, minion and summons. **Reload in Penumbra** reloads the mod there.
 
 ## Good to know
 
-- The **⋮** menu at the top right has **Open mod folder**, **Reload in Penumbra**, **Duplicate mod** and **Close window**.
+- **Undo** (Ctrl+Z) takes back your last change in this window. Older ones are in the **History** tab.
+- The **⋮** menu at the top right has **Enabled**, **Duplicate mod**, **Export as .pmp**, **Open mod folder** and more.
   **Duplicate mod** copies the mod to "Name (copy)" and opens the copy.
 - **Check** finds and fixes problems: [Checking and cleaning up a mod](Checking-and-Cleaning-Up-a-Mod).
 - **File Stash** at the top right opens the [File Stash](The-File-Stash).
