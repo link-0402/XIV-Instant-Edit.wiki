@@ -5,7 +5,8 @@ The **build window** (Beta) makes a new mod from another game's gear, weapons or
 
 1. **Add from game**: pick the FFXIV gear, weapon, minion, mount, feature or animation to replace.
 2. **Set-up**: drop your models and textures on its nodes.
-3. Optional: make groups of options and choose what goes into each (**Goes into**).
+3. Optional: make groups of options and choose what goes into each (**Goes into**). A **combining** group has its own files
+   for every combination of its options.
 4. **Build**: writes the mod into Penumbra.
 
 **Build again** replaces the mod you just built, as long as you have not changed it since. **Edit built mod** opens it in a
@@ -62,6 +63,8 @@ Select an option or **Default files** to add things that belong to no item:
 2. Drop a `.pap` on an animation's row. Add a `.tmb` to change its timing, sounds or effects.
 3. Under **Races**, keep **Every race** or pick **Custom races**.
 
+Drop several `.pap` files on a row to make an option of each. **Files for an option** gives one option its own animation.
+
 ## Build
 
 - **Build mod** writes the mod into Penumbra's mod folder. Press **Turn on** in the report and redraw to see it.
@@ -82,8 +85,7 @@ Select an option or **Default files** to add things that belong to no item:
 - When a later group changes the same part, the part names that group, and its menu lets this option win instead.
 - Right-click a group or option to rename it, **Copy** it or **Cut** an option, then paste. A copy is pasted with the
   same names and what its options change. A cut option moves with what is in it.
-- A file, option or group copied in a [mod window](Mod-Windows) can be pasted here too. Combining groups and groups that
-  show or hide parts can't.
+- A file, option or group copied in a [mod window](Mod-Windows) can be pasted here too. Groups that show or hide parts can't.
 - A saved modpack keeps the set-up, not your files, so leave those where they are.
 - **Start over** also clears the name and description. **Undo** brings them back, with the set-ups, and a built mod
   stays in Penumbra.

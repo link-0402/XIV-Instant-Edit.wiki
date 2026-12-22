@@ -65,9 +65,10 @@ The bar at the bottom says whether the mod is up to date.
 
 ## Good to know
 
-- **Undo** (Ctrl+Z) takes back your last change in this window. Older ones are in the **History** tab.
-- The **⋮** menu at the top right has **Enabled**, **Duplicate mod**, **Export as .pmp**, **Open mod folder** and more.
-  **Duplicate mod** copies the mod to "Name (copy)" and opens the copy.
+- **Undo** (Ctrl+Z) takes back your last change in this window, and **Redo** (Ctrl+Y) brings it back while the window is
+  open. Older ones are in the **History** tab.
+- The **⋮** menu at the top right has **Enabled**, **Duplicate mod**, **Export as .pmp**, **Delete mod** and more.
+  **Duplicate mod** copies the mod to "Name (copy)" and opens the copy. **Delete mod** moves it to the Recycle Bin.
 - **Check** finds and fixes problems: [Checking and cleaning up a mod](Checking-and-Cleaning-Up-a-Mod).
 - **File Stash** at the top right opens the [File Stash](The-File-Stash).
 - Renaming a group can reset its picks in your collections.
