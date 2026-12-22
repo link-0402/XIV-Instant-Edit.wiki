@@ -17,16 +17,6 @@ Needs Blender 5.2 and Magic Fit (installed from the setup window or **Settings**
 
 <img src="images/blender/hair-skeleton-import.png" alt="A hair sent from the game to Blender, with the Instant Edit panel showing its meshes and materials" width="750">
 
-### Your own hair mesh
-
-To replace the hair with a mesh from somewhere else:
-
-1. Send the hairstyle it replaces, as above.
-2. Import your mesh and move it into the same `Instant Edit [...]` collection. Delete the old hair meshes and give the
-   new ones their names (group and part, like `0.0 Hair`).
-3. Give it the old hair's material.
-4. Line it up on the head with Magic Fit's **Line Up** (Hair mode).
-
 ## 2. Build the chains with Magic Fit
 
 1. Delete the armature that came with the hair. Otherwise the new chains won't show properly.
@@ -102,6 +92,8 @@ When you export again:
 | Neither | The mod's skeleton and physics stay. The export stops if the mesh uses a bone the skeleton doesn't have. |
 
 ## 4. Tune it in game
+
+This is done automatically at export time already, so this section is merely relevant for manual changes, if you want to make any.
 
 1. Press the main window's **Physics** button.
 2. Pick **Hair** in the top strip.

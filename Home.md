@@ -9,18 +9,6 @@ Penumbra.
 **New here?** [Install it](Installation-and-Setup), then try [your first model edit](Editing-a-Model-in-Blender).
 In game, the **Tours** button in the plugin window walks you through each part: [Tours](The-Plugin-Window#tours).
 
-```mermaid
-flowchart LR
-    A[Your character in game] --> B[On Screen]
-    B --> C[Blender]
-    B --> D[Texture editor or Painter]
-    B --> E[Timeline]
-    C --> F[Your Penumbra mod]
-    D --> F
-    E --> F
-    F --> A
-```
-
 | I want to | Page |
 |---|---|
 | Find a file my character wears | [On Screen](On-Screen) |
