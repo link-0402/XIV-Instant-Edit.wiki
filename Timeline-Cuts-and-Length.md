@@ -20,6 +20,8 @@ right-click menu of the **Clip** band, the top row of the [Timeline](Editing-the
   of it and **Remove frames** removes one. Tick **Copy events and keys** to repeat the events and layer keys too.
 - **Replace with blend** turns a part into a smooth blend between its neighbours, and **Play its motion** brings it back.
   **B** does the same.
+- A blend's **Transition** is **Natural**: feet step, and sitting down or getting up follows the game. **Direct** glides from
+  pose to pose. **First step** picks the foot that moves first.
 - Sounds that play across a cut can be cut with it, so music stays in step.
 
 ## Length
@@ -30,6 +32,7 @@ pick **Set length here**.
 - Under **Longer**, **Stretch the motion** slows it to fill the new length, and **Play it again** repeats it instead.
 - **Scale events with length** moves the events on the lanes along with the stretch.
 - To play another animation after this one, tick **Append** in the dock's **Animations** tab and click it.
+  **Add transition** puts a natural blend between the two.
 
 ## Loops
 
