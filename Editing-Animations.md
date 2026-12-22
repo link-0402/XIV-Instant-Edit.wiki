@@ -12,6 +12,7 @@ In GPose, the Timeline window can also load any animation onto your GPose charac
 - Pick a group (**Emotes**, **Dances**, **Idles**, **Ground sits**, **Chair sits**, **Lying**, **Movement**,
   **Expressions** or **Other**), or search them all.
 - A loop mark shows which animations loop.
+- Tick **Append** to add the animation you click to the end of the open one instead. Expressions and movement can't be added.
 - Some animations need a weapon, a mount or another race; the Timeline says so when one doesn't start.
 
 The **+** next to **Actor** in the Timeline's dock spawns a second character in GPose from a preset: its collection, Glamourer design and Customize+ profile.

@@ -29,6 +29,7 @@ pick **Set length here**.
 
 - Under **Longer**, **Stretch the motion** slows it to fill the new length, and **Play it again** repeats it instead.
 - **Scale events with length** moves the events on the lanes along with the stretch.
+- To play another animation after this one, tick **Append** in the dock's **Animations** tab and click it.
 
 ## Loops
 
