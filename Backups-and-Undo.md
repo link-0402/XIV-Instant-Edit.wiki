@@ -12,6 +12,7 @@ The **History** tab in the plugin window lists every save over a mod's files. Op
 | Skin seams | **Discard preview**, or **Undo** in the **History** tab after applying |
 | Optimise textures | **Restore originals** on its card |
 | Heels offset | **Undo** on its card |
+| Add body parts | **Undo** on its card, or in the **History** tab |
 | Body physics | Turn the saved mod off in Penumbra, or **Stop preview** while previewing |
 
 Backups and edits are kept for 7 days. You can change this up to 90 days with **Keep for** in
