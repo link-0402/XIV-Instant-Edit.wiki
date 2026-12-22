@@ -32,8 +32,8 @@ right for other players.
 
 ## Edit again
 
-Saved cuts, lengths and bone layers stay editable for 7 days (see **Keep for** in [Settings](Settings)): press
-**Edit again** when you reopen the animation.
+Saved cuts, lengths and bone layers stay editable as long as the saved file is unchanged: press **Edit again** when you
+reopen the animation.
 
 ## Good to know
 

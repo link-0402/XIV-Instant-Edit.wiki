@@ -81,7 +81,7 @@ Faces have layers of their own: [Faces and lip sync](Timeline-Faces-and-Lip-Sync
 - With keys selected, **S** scales their timing around the playhead, **Ctrl+D** copies them to the playhead, and
   right-click offers **Reverse timing**.
 - **Alt+Left** and **Alt+Right** nudge keys or a layer.
-- **Between keys** in a layer's panel sets how keys ease into each other.
+- **Between keys** in a layer's panel sets how keys ease into each other. **Flow** moves through them without stopping.
 
 **Curves** in the toolbar shows the selected bone's values under the timeline. **Motion** compares before and after the
 layers; **Layer** shows the selected layer's keys, and dragging a dot changes that key.

@@ -20,7 +20,7 @@ In GPose, **Space** works on the character even when the Bones window is closed.
 | **Ctrl+Y** or **Ctrl+Shift+Z** | Redo | Everywhere |
 | **Ctrl+C** / **Ctrl+V** | Copy or paste | Timeline |
 | **Ctrl+D** | Duplicate | Timeline |
-| **Ctrl+A** | Select all | Timeline |
+| **Ctrl+A** | Select the layer's keys, then all events | Timeline |
 | **Delete** | Delete the selection | Timeline |
 | **Alt+Left** / **Right** | Nudge keys or a layer | Timeline |
 | **S** | Scale the timing of the selected keys | Timeline |

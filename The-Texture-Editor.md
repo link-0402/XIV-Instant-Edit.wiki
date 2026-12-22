@@ -31,7 +31,7 @@ a second later. Open it with **Edit here** in a texture's menu in [On Screen](On
   greyed out where both sides share the texture, as on vanilla bodies and faces.
 - Pick the overlay in **Paint on** to paint, erase or fill on it. With **Mirror** on, your strokes show on both sides.
 - On a face made with **Make face asymmetric**, a face overlay fits the right side.
-- **Save** bakes the overlays into the texture.
+- **Save** puts the overlays into the texture. You can still move, change or delete them later.
 
 ## Viewing
 
@@ -41,6 +41,8 @@ a second later. Open it with **Edit here** in a texture's menu in [On Screen](On
 
 ## Good to know
 
+- Adjustments, paint and overlays stay editable after **Save**, also when you open the texture again later, as long as
+  its file is unchanged.
 - Every save makes a backup first and is listed in the **History** tab ([Backups and undo](Backups-and-Undo)).
 - **Edit as a separate copy** in the same menu opens a copy only this material uses.
 - Closing with unsaved changes asks to **Save**, **Discard** or **Keep editing**.

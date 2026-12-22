@@ -32,7 +32,7 @@ Options you change often are under the **sliders** in the plugin window.
 |---|---|
 | **Change** | Picks another cache folder. It can't be a temp folder. Your backups move with it when Instant Edit reloads |
 | **Automatic cache cleanup** | Removes old cache files. Open sessions and unsaved edits stay |
-| **Keep for** | How many days backups, Game Files exports and Timeline edits are kept, from 7 to 90 |
+| **Keep for** | How many days backups, Game Files exports and undo for Timeline edits are kept, from 7 to 90 |
 | **Read my installed mods** | Off by default. Lets the Timeline find skeletons and expression sets in your mods |
 | **Rebuild skeleton library** | Use after installing, updating or removing skeleton mods |
 | **Rebuild expression sets** | Use after installing, updating or removing expression mods |
