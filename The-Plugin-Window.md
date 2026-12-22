@@ -12,7 +12,8 @@
 | **History** | Your open texture edits and Painter projects, then every save with **Undo**: [Backups and undo](Backups-and-Undo) |
 | **Quick Actions** | Tasks for your whole character: [Quick Actions](Quick-Actions) |
 
-The **Animations** button next to the tabs opens the Timeline: [Editing animations](Editing-Animations).
+The **Animations** button next to the tabs opens the Timeline: [Editing animations](Editing-Animations). The **Physics**
+button opens the Physics window: [Body physics](Body-Physics).
 
 ## Toolbar
 

@@ -12,7 +12,6 @@ brings it back.
 | **Heels offset** | Writes the SimpleHeels offset into your shoes, so they stand on the ground: [Heels offset](Heels-Offset) |
 | **Send my character to Blender** | Sends everything your character shows, in its rest pose, current pose or animation. Asks before replacing edits you haven't saved in Blender: [Sending your character to Blender](Sending-Your-Character-to-Blender) |
 | **Head tracking** | Changes how your character turns toward what it looks at. Weaken the back, head or eye turn, or turn the back from lower down. Save as a mod for your race: [Head tracking](Head-Tracking) |
-| **Physics editor** | Builds body physics for your skeleton and edits your other physics files: [Body physics](Body-Physics) |
 
 ## Good to know
 

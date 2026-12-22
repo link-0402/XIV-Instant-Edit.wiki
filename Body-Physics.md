@@ -1,4 +1,4 @@
-The **Physics** window (Beta) builds physics for your chest and the areas your skeleton mod adds bones for, and edits the other physics files your character loads, such as hair. Open it with **Open physics editor** on its [Quick Actions](Quick-Actions) card.
+The **Physics** window (Beta) builds physics for your chest and the areas your skeleton mod adds bones for, and edits the other physics files your character loads, such as hair. Open it with the main window's **Physics** button.
 
 <img src="images/plugin/body-physics.png" alt="The Physics window on the Body file, with the Chest area selected and its Motion sliders" width="750">
 

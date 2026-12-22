@@ -103,7 +103,7 @@ When you export again:
 
 ## 4. Tune it in game
 
-1. Open **Open physics editor** on its [Quick Actions](Quick-Actions) card.
+1. Press the main window's **Physics** button.
 2. Pick **Hair** in the top strip.
 3. Pick a **Hair (Custom)** area, a strand (**Hair strand 1**, ...) or a point in the left outline. Each kind of chain,
    and each side's side hair, is its own area.
