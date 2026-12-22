@@ -33,6 +33,7 @@ Right-click a row, or press its dots, for more:
 
 | Item | What it does |
 |---|---|
+| **Edit model parts** | Removes a model's parts or gives them toggles: [Model parts](Model-Parts) |
 | **Edit here** | Opens the texture in the [Texture Editor](The-Texture-Editor) |
 | **Edit as a separate copy** | Edits a copy only its material uses. Other materials keep the original. |
 | **Make unique** | Gives its material its own copy of the texture. Other materials keep the original. |

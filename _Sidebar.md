@@ -15,6 +15,7 @@
 - [Item effects](Item-Effects)
 
 **Models**
+- [Model parts](Model-Parts)
 - [Editing a model in Blender](Editing-a-Model-in-Blender)
 - [Export targets, mods and mashups](Export-Targets-Options-Mods-and-Mashups)
 - [The Blender add-on](The-Blender-Add-on)
