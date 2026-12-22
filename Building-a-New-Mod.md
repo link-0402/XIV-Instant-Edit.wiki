@@ -6,7 +6,7 @@ The **build window** (Beta) makes a new mod from another game's gear, weapons or
 1. **Add from game**: pick the FFXIV gear, weapon, minion, mount, feature or animation to replace.
 2. **Set-up**: drop your models and textures on its nodes.
 3. Optional: make groups of options and choose what goes into each (**Goes into**). A **combining** group has its own files
-   for every combination of its options.
+   for every combination of its options. An **IMC attributes** group shows or hides parts (A to J) of one item.
 4. **Build**: writes the mod into Penumbra.
 
 **Build again** replaces the mod you just built, as long as you have not changed it since. **Edit built mod** opens it in a
