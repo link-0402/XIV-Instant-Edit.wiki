@@ -31,6 +31,6 @@ save. Open it with the palette button or **Edit material** in a material's menu 
 - The eyedropper in the toolbar copies the colour row of a spot you click on your character. Paste it like a copied row.
 - Drop an image on a texture to use it there. Save adds it to the mod.
 - Press **Make dyeable** on the Diffuse texture to make a material with a diffuse dyeable. Each colour part of the
-  diffuse gets its own pair.
+  diffuse gets its own pair. Click areas in the picture to move them to another part or split them.
 - **Undo last save** in the window's menu puts back the file from before your last save.
 - Closing the window puts your character's own look back. Your unsaved changes stay until you open another material.

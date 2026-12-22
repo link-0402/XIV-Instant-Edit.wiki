@@ -3,7 +3,17 @@ The **Physics** window (Beta) builds physics for your chest and the areas your s
 <img src="images/plugin/body-physics.png" alt="The Physics window on the Body file, with the Chest area selected and its Motion sliders" width="750">
 
 1. Pick a file from the top strip: **Body**, **Face**, **Hair**, **Headgear** or **Top**. Hovering a tab names the mod it comes from. The body file opens first.
-2. Pick an **Area**, **Chain**, **Point** or **Collision shape** in the left outline. Use **+ Add** to add areas your skeleton has bones for, or **+ New** to create a collision shape. The pinned header at the top of the right pane shows what is selected, what edits affect, and the **Mirror L/R** toggle, followed by focused tabs (**Motion**, **Collisions**, **Points**, **Area settings**).
+2. In **Simple**, pick a part such as **Chest** or **Butt** and move its sliders. The ball beside them shows how it
+   will move, with an outline of how you opened it.
+
+   | Slider | Sets |
+   | --- | --- |
+   | **Sag** | How far it hangs while you stand still |
+   | **Bounce** | How much it swings while you walk and run |
+   | **Wobble** | How long it swings on after you stop |
+   | **Range** | How far it can swing at all |
+
+   For every setting, switch to **Advanced**: pick an **Area**, **Chain**, **Point** or **Collision shape** in the left outline. Use **+ Add** to add areas your skeleton has bones for, or **+ New** to create a collision shape. The pinned header at the top of the right pane shows what is selected, what edits affect, and the **Mirror L/R** toggle, followed by focused tabs (**Motion**, **Collisions**, **Points**, **Area settings**).
 3. Press **Fit to my body**. It measures your body, with your gear off, and lists the collision sizes and breast tips it
    would change; untick any you don't want, then apply.
 4. Press **Preview** to see it on your character, or tick **Auto** to preview after every change. Your mods aren't
@@ -15,6 +25,9 @@ The **Physics** window (Beta) builds physics for your chest and the areas your s
 ## Good to know
 
 - Fix any red problems before you preview or save.
+- **Simple** is for chest, pecs, butt, belly and thighs. Hair and other files open in **Advanced**.
+- A slider can't go into its red stretch. Hover it to see why.
+- More **Bounce** also moves **Wobble** and **Range**, which would hold it back.
 - **Fit to my body** puts each breast tip in the middle of the breast, and fits left and right the same where your body is shaped the same.
 - On a hair file, **Fit to my body** fits the chest and butt shapes your hair bumps into, without a list.
 - Saving into the mod changes every option that uses the file. Exporting the hair again resets its springs and shapes.

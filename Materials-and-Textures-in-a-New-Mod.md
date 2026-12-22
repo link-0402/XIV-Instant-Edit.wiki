@@ -26,17 +26,18 @@ Pick a texture's **Source** in the inspector:
 |---|---|
 | **File** | A png, jpeg, tga or dds image, converted, or a `.tex` used as it is |
 | **Variants** | Several images, each an option in one Penumbra option group |
-| **Dummy** | A plain placeholder, so no image is needed |
+| **Dummy** | A plain placeholder, so no image is needed. **Cloth** and **Metal** suit a mask |
 | **Dyeable** | The index and colour rows from this diffuse, so the item takes dyes |
 | **Add alpha** | A normal map with an opacity map added |
-| **From diffuse** | A normal map from the diffuse's shading, for ports without a usable normal. On a hair mask it's called **Generated**. |
-| **From maps** | A mask from another game's maps: roughness in green, ambient occlusion in red and blue |
+| **From diffuse** | A normal map from the diffuse's shading, for ports without a usable normal. **Strength** 0 is flat, and **Alpha** adds an opacity map. On a hair mask it's called **Generated**. |
+| **From maps** | A mask from another game's maps: roughness in green, ambient occlusion in red and blue. A packed map (`_ORM`) can go in every box |
 
 ## Dyeable materials
 
 1. Pick **Dyeable** as the diffuse's **Source**. **Fit to model** offers it for every material with only a diffuse.
    For colour variants, pick the one it is made from.
 2. Press **Edit parts** to see the colour parts it found. **Grouping** joins or splits them.
+   To correct them by hand, click areas in the picture, then **Move to**, **Split** or **Change pair**.
 3. **Part masks** makes each black and white mask a part of its own, with the dye it takes. **Find masks** looks for
    them in the stash.
 4. Each part gets its own colour row pair, which takes a dye.
