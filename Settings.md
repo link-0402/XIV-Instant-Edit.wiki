@@ -4,7 +4,7 @@ Open Settings with `/iesettings` or the cog in the main window's header. **Run s
 
 | Tab | What's there |
 |---|---|
-| **General** | The author name for new mods |
+| **General** | The author name for new mods, and **Copy report** for [bug reports](Troubleshooting-and-FAQ#reporting-a-bug) |
 | **Editors** | Blender, Magic Fit, your texture editor, Substance Painter and the sound tools |
 | **Cache** | The cache folder, cleanup, and what the Timeline reads from your mods |
 | **Interface** | Lists, GPose, notifications and the Mod Browser |

@@ -48,4 +48,5 @@ Close a window the tour needs and it pauses: **Go on** in the Tours window picks
 | `/ie refresh` | Reloads On Screen |
 | `/ie tour` | Opens the [Tours](#tours) |
 | `/ie physics` | Opens the [Physics window](Body-Physics) |
+| `/ie screen`, `/ie mods`, `/ie build`, `/ie textures`, `/ie game`, `/ie quick`, `/ie timeline`, `/ie changes`, `/ie settings` | Opens that window or tab |
 | `/ie cam` | Turns the [free camera](Editing-the-Timeline#free-camera) on or off |

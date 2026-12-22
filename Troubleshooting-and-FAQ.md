@@ -36,6 +36,6 @@ The status strip at the bottom of the plugin window usually says what went wrong
 
 ## Reporting a bug
 
-[Open an issue](https://github.com/link-0402/XIV-Instant-Edit/issues) with the plugin and add-on versions, what
-you did, and the status strip message. For Blender problems, add the files from the diagnostics folder
+Press **Copy report** in **Settings > General**. [Open an issue](https://github.com/link-0402/XIV-Instant-Edit/issues), paste
+it, and say what you did. The report has versions, settings and recent errors, not your folders or name. For Blender problems, add the files from the diagnostics folder
 (**Tools** panel).
