@@ -36,6 +36,7 @@ into the mod. Only what you change is touched.
   Select a group to change this under **Selection type**. Two more kinds have options without files of their own:
   - **combining**: every combination of its options, up to 8, has its own files. Select a combination to add them.
   - **IMC attributes**: each option shows or hides parts (A to J) of one item. A part belongs to one option.
+     **Use the item's look** brings back the item's materials and effect when the group hides them.
 - Create, rename and remove groups and options. Select one to set its description, priority and default picks.
 - A **Parts** group comes from a model's part tags. Select it to name it and its parts, choose which start on, or
   add or remove it.
