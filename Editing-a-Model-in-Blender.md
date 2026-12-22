@@ -26,6 +26,7 @@ errors and says what to fix.
 
 - Import options are under the **sliders** in the plugin: preview materials, using your own armature, and
   [racial scaling](Racial-Scaling).
+- The plugin window's status says **Imported** once Blender has the model, and names parts Blender couldn't read.
 - You can send several models into one scene. The radio button picks which one Quick Export writes.
 - The gear next to Quick Export lets you pick which **Parts** to export, set a **Shortcut** and use
   **Create Penumbra Attribute Group**.

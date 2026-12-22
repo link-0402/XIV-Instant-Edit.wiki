@@ -7,6 +7,7 @@ The status strip at the bottom of the plugin window usually says what went wrong
 - **Mismatch**: close Blender and use **Settings > Editors > Update add-on**.
 - **Quick Export refuses**: the panel names the meshes to fix. Usually you need to triangulate, add bone weights, or
   pick **Save as c0801 Model** for reshaped gear.
+- **Waiting**: Blender asks whether to replace your last character send. Answer it in Blender's window.
 - **Nothing changed in game**: check in **On Screen** that your character wears that model in that option.
 - **Deleted an `Instant Edit [...]` collection**: send the model again and copy your meshes into the new one.
 
