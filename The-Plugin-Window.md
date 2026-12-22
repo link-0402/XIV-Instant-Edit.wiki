@@ -33,7 +33,7 @@ The **Tours** button in the title bar lists short guided tours in three groups:
 |---|---|
 | **General** | Finding a file, editing a texture, a model or a material, building a mod, Quick Actions, undoing a save |
 | **Animation** | A first edit, cuts and speed, bones and keys, layers, sounds and faces, loops and fixes, partners and saving |
-| **Physics** | A first edit, fitting to your body and collisions, chains and points |
+| **Physics** | Simple mode, Advanced mode, fitting to your body and collisions, chains and points |
 
 A tour dims the window and points at one control at a time. Steps marked **Your turn** wait for you to do it. Saves in a tour always go into a new mod.
 Close a window the tour needs and it pauses: **Go on** in the Tours window picks it up again.
