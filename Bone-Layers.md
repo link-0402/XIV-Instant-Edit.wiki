@@ -72,6 +72,8 @@ Faces have layers of their own: [Faces and lip sync](Timeline-Faces-and-Lip-Sync
   **Duplicate to** and **Sync with** copy it to a partner ([Partners](Partners-and-Save-States)).
 - Right-click the layer rows and pick **Save layers as preset** to keep them, or **Save layer as preset** on one layer.
   **Load preset** adds them to any animation, each over the same part of it.
+- **Apply preset to a mod** in the same menu saves a preset into several of a mod's animations at once: tick them and press
+  **Apply**. **Undo all** puts the files back.
 - To pose a layer's bones, press **Pose in Bones window**: [The Bones window](The-Bones-Window).
 
 ## Keys

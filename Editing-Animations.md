@@ -29,6 +29,7 @@ All of these happen in the Timeline window and are written when you press **Save
 | Let physics move hair, skirts or tails | Untick those bones on the **Kept** page of the [Bones window](The-Bones-Window) |
 | Make it play right for other players | Pick **Repair onto** a standard skeleton under **Skeleton** next to Save |
 | Ease into a loop smoothly | **Make wind-up** in the loop's row menu at the top of the **Animations** tab |
+| Swap left and right | Right-click the **Clip** band > **Mirror animation**, or **Mirror with partners** for everyone |
 | Close a loop that jumps | **Add layer** > **Fix layer** > **Close loop** |
 | Keep an effect or sound looping | **Keep it looping** in the note that offers it |
 | Fix joints that bend, twist or stretch too far | **Add layer** > **Fix layer** > **Natural joints** |

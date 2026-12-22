@@ -32,6 +32,8 @@ pick **Set length here**.
 
 ## Loops
 
+- To play one part again and again, Shift+drag over it on the ruler, or press **I** and **O** at its start and end. **Loop section** in the
+  play bar turns it on and off. Nothing is saved.
 - The clip band's end shows whether a loop starts over cleanly. Add **Close loop** to smooth one that jumps. Its **Smooth seam** rebuilds the frames at the seam.
 - **Match startup to loop** blends the end of a startup into the loop that plays after it.
 - Both are under **Add layer** > **Fix layer** ([Bone layers](Bone-Layers#fix-layers)).
