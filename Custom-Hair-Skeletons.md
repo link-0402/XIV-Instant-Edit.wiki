@@ -82,7 +82,8 @@ the **Hair Brush** panel.
 <img src="images/blender/hair-skeleton-export.png" alt="The Instant Edit panel: Quick Export with Builds a custom hair skeleton and Builds custom physics ticked, and Hair Wind with Wind Strength under Options, Export" width="372">
 
 The skeleton and its physics go into the hair's mod, one for each race the mod uses the hair for. The hair's EST entry is
-set in every option with that hair, and your character is redrawn.
+set in every option with that hair, and your character is redrawn. Each bone's collision is as big as the hair
+around it, up to 3 cm, so thick hair stays off your body too.
 
 When you export again:
 
