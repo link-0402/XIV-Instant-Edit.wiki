@@ -11,7 +11,7 @@ card in [Quick Actions](Quick-Actions).
 
 - Models made for another race are reshaped for yours, and Quick Export saves them for your race only
   ([Racial scaling](Racial-Scaling)).
-- **Send my character** keeps each model's link to its mod, so Quick Export still works on each one.
+- It keeps each model's link to its mod, so Quick Export still works on each one.
 - Hidden parts come along hidden. Gear your other gear hides is left out.
 - Sending again replaces the armature and models from your last send. Blender asks first when you've edited them.
 - **Playing animation** needs an emote, idle or walk playing outside combat.

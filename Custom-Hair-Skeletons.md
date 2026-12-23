@@ -13,13 +13,14 @@ Needs Blender 5.2 and Magic Fit (installed from the setup window or **Settings**
    - [On Screen](On-Screen): the hair you wear, under **Character features**.
    - A [mod window](Mod-Windows): a hair from one of your mods.
    - [Game Files](Game-Files): **Hair**, then a hairstyle. Your first change goes into a new mod.
-3. The hair arrives in an `Instant Edit [...]` collection on an armature with the game's skeleton.
+3. The hair arrives in its own collection, on an armature with the game's skeleton.
 
 <img src="images/blender/hair-skeleton-import.png" alt="A hair sent from the game to Blender, with the Instant Edit panel showing its meshes and materials" width="750">
 
 ## 2. Build the chains with Magic Fit
 
-1. Delete the armature that came with the hair. Otherwise the new chains won't show properly.
+1. Delete the armature that came with the hair. Otherwise the new chains won't show properly. If the hair already has a
+   custom skeleton, keep the armature: it holds the chains.
 2. Open the **Magic Fit** tab, then **Weights** → **Hair**.
 3. Pick the hair's **Race**.
 4. Set **Skeleton** to **Own Skeleton**.
@@ -64,7 +65,7 @@ The chains Hair Weights builds rarely fit right away. Check that each chain runs
 - To add a chain: in the hair's Edit Mode, select the hair it should run along (one row of vertices is enough) and
   click **Add Chain**. **Bones** in the Adjust Last Operation panel sets how many bones it gets.
 - To delete a chain: click it in the list and click **−**.
-- Move, add or delete bones in the armature's Edit Mode.
+- Move, add or delete bones in the armature's Edit Mode. **Even Bones** spaces a chain's joints evenly.
 - **Rebuild Chains** builds new chains from the counts. Your edits are lost.
 
 Click **Hair Weights** again after any change: it keeps your chains and bones. Touch up with **Paint Hair Weights** in
@@ -97,12 +98,12 @@ This is done automatically at export time already, so this section is merely rel
 
 1. Press the main window's **Physics** button.
 2. Pick **Hair** in the top strip.
-3. Pick a **Hair (Custom)** area, a strand (**Hair strand 1**, ...) or a point in the left outline. Each kind of chain,
+3. Pick a **Hair (Custom)** area, a strand (such as **Hair strand 1**) or a point in the left outline. Each kind of chain,
    and each side's side hair, is its own area.
 4. Change the sliders on **Motion**, **Collisions** and **Points**. Wind direction is under **Area settings**.
 5. Press **Fit to my body**, with your gear off, to fit the chest and butt shapes the hair bumps into.
 6. Press **Preview**, or tick **Auto**. In GPose, the walk and run buttons make your character move in place.
-7. Press **Save**. It saves into the hair's mod, for every option with that hair. **Undo** puts the old file back.
+7. Press **Save**. It saves into the hair's mod, for every option with that hair. **Undo save** puts the old file back.
 
 <img src="images/plugin/hair-skeleton-physics.png" alt="The Physics window on the Hair file: three Hair (Custom) areas, the first selected with its Motion sliders" width="750">
 
@@ -111,7 +112,7 @@ to see the ties in purple on your character. Click a strand's point to change, a
 
 <img src="images/plugin/hair-skeleton-ties.png" alt="The Physics overlay on a ponytail from behind: two chains with their points, purple ties between them and the shoulder collision shapes in green" width="400">
 
-More on the window: [Body physics](Body-Physics).
+More on the window: [The Physics window](Body-Physics).
 
 ## Good to know
 

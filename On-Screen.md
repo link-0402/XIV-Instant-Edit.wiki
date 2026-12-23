@@ -10,7 +10,7 @@ row can be sent to an editor from here.
   **Textures** or **Materials** to list only those rows.
 - Rows are coloured by type, and textures by their use: base, normal, mask or index map.
 - **Include vanilla** also lists files no mod replaces. Editing one makes a new mod.
-- The list refreshes when you change mods in Penumbra or your look in Glamourer. The refresh button in the toolbar, or
+- The list refreshes when your character's files change. The refresh button in the toolbar, or
   `/ie refresh`, reads it again.
 - Your character's modded VRAM and triangle count show next to the filters, hidden gear included. Hover either one
   to see what each item costs, largest first.
@@ -20,7 +20,7 @@ row can be sent to an editor from here.
 | Button | On | What it does |
 |---|---|---|
 | **Pencil** | Model | Edits it in Blender: [Editing a model in Blender](Editing-a-Model-in-Blender) |
-| **Roller** | Model | Paints its textures in Substance Painter: [Painting in Substance Painter](Painting-in-Substance-Painter) |
+| **Roller** | Model | Paints its textures in Substance Painter, once Painter is on in [Settings](Settings): [Painting in Substance Painter](Painting-in-Substance-Painter) |
 | **Wand** | Gear model | Adds, swaps or moves the item's effect and sound: [Item effects](Item-Effects) |
 | **Brush** | Texture | Edits it in your image editor: [Editing textures](Editing-Textures) |
 | **Palette** | Material | Opens the Material window: [Editing materials](Editing-Materials) |
@@ -57,8 +57,8 @@ Drag one texture row onto another to copy it there. A texture no mod replaces as
 
 - Hover a texture for a preview. Hold **Shift** to see it larger, with its alpha.
 - Hover a material to see its textures and light up the parts of your character it covers.
-- Hover a model for its details and a small 3D preview. Turn this on with **Show model thumbnails on hover** in
-  [Settings](Settings) > **Interface**.
+- Hover a model for its details and a small 3D preview. **Show model thumbnails on hover** in
+  [Settings](Settings) > **Interface** turns the preview on or off.
 
 ## Good to know
 

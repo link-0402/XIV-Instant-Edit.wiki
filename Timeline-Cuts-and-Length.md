@@ -36,13 +36,16 @@ pick **Set length here**.
 
 ## Loops
 
-- To play one part again and again, Shift+drag over it on the ruler, or press **I** and **O** at its start and end. **Loop section** in the
-  play bar turns it on and off. Nothing is saved.
 - The clip band's end shows whether a loop starts over cleanly. Add **Close loop** to smooth one that jumps. Its **Smooth seam** rebuilds the frames at the seam.
 - **Match startup to loop** blends the end of a startup into the loop that plays after it.
 - Both are under **Add layer** > **Fix layer** ([Bone layers](Bone-Layers#fix-layers)).
 - When an effect or sound stops before its loop ends, a note offers **Keep it looping**.
 - **Make wind-up** in a loop's row menu in the **Animations** tab replaces its startup with a smooth lead-in.
+- To trim a motion to a clean loop, pause where the loop should start: the clip band marks the frames with the same pose as
+  the playhead. Right-click a mark and pick **Keep only this loop**.
+
+To play one part again and again while you work, Shift+drag over it on the ruler, or press **I** and **O** at its start and
+end. **Loop section** in the toolbar turns it on and off, and right-clicking the ruler has more. Nothing is saved.
 
 ## Start from scratch
 
@@ -52,6 +55,5 @@ badge in the header.
 
 ## Good to know
 
-- Actors whose clips have the same length and cuts stay in step: a cut, length, speed or blend on one happens on all of
-  them, and so does its undo. A chain after **Clip** on the clip band shows the link; **Unlink timing** in the clip menu ends it.
+- Cuts and lengths can be shared with a partner's clip: [Partners](Partners-and-Save-States#work-on-both).
 - Saved cuts and lengths stay editable: see **Edit again** in [Saving animations](Saving-Animations).

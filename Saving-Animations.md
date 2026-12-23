@@ -14,15 +14,24 @@ Press **Save** at the bottom of the [Timeline](Editing-the-Timeline), choose whe
 
 ## Sounds, effects and faces
 
-**Expressions to** picks where copied expressions and lip sync go: **This mod** adds them to the mod with an **Expressions and lip sync** group (On, Off) in Penumbra, a face from your own library included, or pick your expression library. Untick it to keep them as last saved, which makes a save with lip sync much quicker; it stays on if you changed them since. **Sounds to** and **Effects to** do the same for new sounds and effects, and sounds and effects from your libraries are copied into the mod too.
-
-An animation saved with sounds or effects gets a choice to play it without them: a **Sounds and effects** group (On, Off) in Penumbra, or an option ending in **(no sounds)** next to its own. Turn sounds back on to save it again.
+- **Expressions to** picks where copied expressions and lip sync go. **This mod** adds them to the mod, faces from your own
+  library included, with an **Expressions and lip sync** group (On, Off) in Penumbra. Or pick your expression library.
+- Untick **Expressions to** to keep them as last saved, which makes a save with lip sync much quicker. It stays on if you
+  changed them since.
+- **Sounds to** and **Effects to** pick where new sounds and effects go. Ones from your libraries are copied into the mod
+  too.
+- An animation with sounds or effects gets a **No sounds option** tick, on by default. It lets players turn them off, with a
+  **Sounds and effects** group (On, Off) in Penumbra, or an option ending in **(no sounds)** next to its own. To save the
+  animation again, first turn its sounds back on in Penumbra.
 
 ## Every actor and every race
 
-With a partner's clip open too, **Save** saves every actor into one mod, each into an option of its own that's turned on in that actor's collection. Untick the ones to leave out.
+With a partner's clip open too, **Save** saves every actor. Untick the ones to leave out. **New mod** and **New option** put
+them in one mod, each in an option of its own that's turned on in that actor's collection. **In place** saves each into
+the mod its clip comes from.
 
-Tick **All races** in the same window to save a copy for every race's file, built for that race. It works on unarmed emotes and idles.
+Tick **All races** in the same window to save a copy for every race's file, built for that race. It works on unarmed
+emotes and idles, and leaves out Lalafell.
 
 ## Skeleton
 

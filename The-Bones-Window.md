@@ -28,17 +28,22 @@ bones and turn or move them; each change keys them at the playhead.
 ## View
 
 - **View** > **Bone overlay** picks which bones show on your character: **Off**, **Selected** or **All**. **View** also
-  has **Every bone**, **Mirror view** and **Onion skins**.
+  has **Onion skins** and, on the **Map**, **Every bone** and **Mirror view**.
 - **View** > **Paths** draws the selected bones' paths over the frames around the playhead.
-- **Save pose** keeps the pose at the playhead as a .pose file in the pose browser.
 
 ## Poses
 
 **Key a pose** on a Pose layer keys a whole pose at the playhead, from a **Pose file**, your **Character pose**, a
 **Frame of an animation**, or the **Loop's first frame, at the end**. Pick **Whole body** or **Selected bones**.
+**Move bones** also keys where the bones are, and **Feet on the ground** keeps the feet on the floor.
 
-The **Pose browser** shows your .pose files, including folders from Anamnesis, Ktisis or Brio. Search them, sort them by
-newest or by name, and right-click a pose to take it off the list or move it to the Recycle Bin.
+**Pose browser**, next to **Key a pose**, shows your .pose files, including folders from Anamnesis, Ktisis or Brio:
+
+- Click a pose to key it at the playhead. Click another to replace it.
+- Search them, or sort them by newest or by name. **Add folder** adds a folder of your own.
+- Right-click a pose to move it to the Recycle Bin, or an added folder to take it off the list.
+- **Save pose** opens it to keep the pose at the playhead: open a folder, type a name next to **Save pose here** and press
+  **Save**.
 
 ## Bones kept
 

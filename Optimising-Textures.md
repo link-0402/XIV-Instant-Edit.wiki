@@ -20,5 +20,7 @@ plugins then count less texture memory for you. It's a card in [Quick Actions](Q
 - Only your own modded textures are changed. Optimised files change for every mod option and outfit that uses them.
 - It waits until combat, cutscenes, GPose and loading screens are over.
 - The originals are backed up first, and each run is listed in the **History** tab ([Backups and undo](Backups-and-Undo)).
-- After **Restore originals**, those textures are skipped until you press **Optimise now** again.
+- The originals can be restored for as long as backups are kept ([how long](Backups-and-Undo#good-to-know)). Restored
+  textures are skipped until you press **Optimise now** again.
+- Textures with an open session are skipped.
 - A notification says what each run compressed, resized or cropped. The card shows the totals so far.

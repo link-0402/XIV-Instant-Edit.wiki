@@ -2,6 +2,7 @@ Most gear is made once, often for Hyur Midlanders (`c0201`), and reshaped by the
 scaling sends it to Blender and Painter already reshaped for your character's race.
 
 Turn it on under the plugin's **sliders > Model import > Apply racial scaling for model import**.
+[Send my character to Blender](Sending-Your-Character-to-Blender) always uses it.
 
 <!-- SCREENSHOT: images/blender/racial-scaling-compare.png | The same c0201 top imported without and with racial scaling, next to the character's face -->
 

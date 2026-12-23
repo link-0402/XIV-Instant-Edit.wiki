@@ -6,7 +6,7 @@ tidies file locations and removes duplicate files.
 
 1. Press **Check mod**. Tick **Use my collection** to also check whether the mod is on and which other mods change it.
 2. Read the **Problems** tab. Select a problem to see where it is and what to do. The sitemap button shows it in the mod.
-3. Tick the fixes you want. Shift-click ticks a range.
+3. Tick the fixes you want, or press **Tick all**. Shift-click ticks a range.
 4. Press **Apply N fixes**. Affected files are backed up first, then the mod is checked again.
 
 ## What it checks
@@ -14,9 +14,9 @@ tidies file locations and removes duplicate files.
 | Category | What it finds |
 |---|---|
 | **Models, materials and textures** | Missing files, bad texture paths and shaders that don't exist |
-| **Item variants** | Material sets that are missing, or that hide the whole model |
-| **Races** | Race models the game never loads, and races that keep their own model |
-| **Other mods** | Whether the mod is on, and other mods that replace its files or use the same hair skeleton |
+| **Item variants** | Material sets that are missing, hide the whole model or have placeholder textures |
+| **Races** | Whether your character uses the mod's model, race models the game never loads, and races that keep their own model |
+| **Other mods** | Whether the mod is on, other mods that replace its files or use the same hair skeleton, and body mods it needs |
 | **Mod files and meta.json** | Broken redirections, option groups and manipulations |
 | **Leftovers** | Unused files, and redirections for items the mod doesn't change |
 
@@ -37,7 +37,8 @@ wears with this mod.
 - Fixes only change `meta.json` and delete unused files. Models and materials are never rewritten.
 - Tick **Also delete files left unused by fixes** to remove those files too. They are backed up first.
 - A guess for a missing file shows how sure it is: high, medium or low confidence.
-- Every fix and clean-up is backed up ([how long](Backups-and-Undo)), and **Undo** in the main window's **History** tab
+- Every fix and clean-up is backed up ([how long](Backups-and-Undo)), and **Undo** in the plugin window's **History** tab
   puts it back.
-- Changing textures and moving files need Penumbra.
+- Fixes and clean-ups need Penumbra running.
+- In **Textures**, only large uncompressed colour textures start ticked.
 - A file another program has open stays where it is. Later, **Find shared entries** again and click **Move files**.

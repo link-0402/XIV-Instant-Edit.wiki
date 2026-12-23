@@ -5,14 +5,9 @@ a card in [Quick Actions](Quick-Actions).
 
 1. Tick what to split: **Skin**, and **Brows and lashes** to give them their own sides too.
 2. Press **Make asymmetric**. A preview mod goes on in your collection.
-3. Look at your face, then press **Apply to my mods** to keep it, or **Discard preview**.
-4. Paint each side, for example with the **roller** in [Substance Painter](Painting-in-Substance-Painter).
-
-```mermaid
-flowchart LR
-    A["Both sides of the face use the same texture"] -->|Make asymmetric| B["Twice as wide: the original on the right, a mirrored copy on the left"]
-    B --> C[Paint each side on its own]
-```
+3. Look at your face, then press **Apply to my mods** and **Apply** to keep it, or **Discard preview**.
+4. Paint each side, for example in [Substance Painter](Painting-in-Substance-Painter) or the
+   [Texture Editor](The-Texture-Editor).
 
 ## Good to know
 

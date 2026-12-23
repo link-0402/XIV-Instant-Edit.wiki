@@ -7,14 +7,14 @@ lane. Both can come from any mod or the game.
 2. Pick an effect, or press **Import file** for your own `.avfx`. Textures and sounds next to it come along.
 3. Select it to change where it sits and how it looks.
 
-Select an effect and use **Look** to change its tint, colours and glow, or press **Reset look** to undo it. The changes go into a copy of the effect.
-
 <img src="images/plugin/timeline-effect-look.png" alt="An effect selected in the Timeline, its Look section with a tint and a changed colour swatch" width="900">
 
 | Section | Settings |
 |---|---|
 | **Placement** | **Move**, **Rotation**, **Size** and **Stops at**. **Reset place** puts it back. |
-| **Look** | **Tint**, **Colours**, **Hue**, **Saturation**, **Glow**, **Opacity** and **Light range**, as far as the effect has them |
+| **Look** | **Tint**, **Colours**, **Hue**, **Saturation**, **Glow**, **Opacity** and **Light range**, as far as the effect has them. **Reset look** puts it back. |
+
+Look changes go into a copy of the effect.
 
 In GPose, a selected VFX effect that starts at the character, not on a bone, shows a gizmo: drag it to move the effect. While the preview plays, its moves show without pressing Preview again.
 
@@ -26,7 +26,8 @@ In GPose, a selected VFX effect that starts at the character, not on a bone, sho
    animation.
 
 Select a prop for its **Placement**: **Attach** (drawn, stowed, in use and more), **Bone**, **Move**, **Rotation** and
-**Size**. Tick **Only this animation** so other emotes with the same kind of prop keep their place.
+**Size**. Tick **Only this animation** so other emotes with the same kind of prop keep their place. In GPose you can also drag
+the gizmo on your character: **Gizmo** switches between **Move** and **Rotate**.
 
 ## Props that bend
 
@@ -41,4 +42,5 @@ from its saved motion, with layers on top. Its changes show in **Preview**.
 
 - Props and their motion show in **Preview**, not in **Live**.
 - **Effects to** in the Save window picks where new effects go: [Saving animations](Saving-Animations).
-- Effect libraries work like sound libraries: [Sounds](Timeline-Sounds#sound-libraries).
+- To keep imported effects in a library, tick **Effects** on a mod under **Libraries** in [Settings](Settings), then pick
+  it in the picker's **Save to**.

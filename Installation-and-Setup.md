@@ -14,21 +14,28 @@
    ```
 
 2. Type `/xlplugins` and install **XIV Instant Edit**.
-3. Type `/ie`. The setup window picks a cache folder and installs the Blender add-on, Magic Fit (optional, needs
-   Blender 5.2 or newer), the TGA save scripts and the Painter plugin for you. Close Blender while an add-on installs.
-   You can set up anything you skip later in [Settings](Settings).
+3. Type `/ie`. The setup window opens the first time.
+
+## Set up
+
+Only the cache folder is required. You can set up anything you skip later in [Settings](Settings).
+
+| Step | What to do |
+|---|---|
+| **Cache** | Pick a folder for backups and working files, on a drive with a few GB free |
+| **Blender** | Close Blender and press **Install add-on** next to the version you use |
+| **Magic Fit** | Optional, for weights and resizing. Needs Blender 5.2 or newer |
+| **Textures** | Pick your image editor and press **Install save scripts**, then give the scripts a hotkey in the editor |
+| **Painter** | Tick **Paint textures in Substance Painter**, press **Install Painter plugin**, then enable it once in Painter under **Python > xiv_instant_edit** |
 
 <img src="images/plugin/setup-blender.png" alt="The setup window's Blender step with two Blenders found, one with Install add-on" width="620">
 
-## Check it works
+## Check that everything connects properly
 
 1. Start Blender, press **N** and open the **IE - Instant Edit** tab.
-2. The plugin's toolbar should show **Penumbra: OK** and **Blender: Online**.
+2. The plugin window should show **Penumbra: OK** and **Blender: Online**.
 
-- **Mismatch** means the plugin and add-on versions differ. Press **Update add-on** in **Settings > Editors**.
-- An add-on installed from a file doesn't update by itself. **Switch add-on to GitHub** replaces it with the one that does.
-- In Painter, enable the plugin once under **Python > xiv_instant_edit**.
-- Give the TGA save scripts a hotkey in your image editor.
+If it shows something else, see [Troubleshooting](Troubleshooting-and-FAQ).
 
 ## Installing the add-on by hand
 
@@ -39,5 +46,9 @@ In Blender, open **Edit > Preferences > Get Extensions > Repositories > + > Add 
 https://raw.githubusercontent.com/link-0402/XIV-Instant-Edit/main/Blender-Addon/blender_repo/index.json
 ```
 
-Setup can't find Microsoft Store programs or native Linux programs. Install those by hand; the save scripts are in
-the [Tools folder](https://github.com/link-0402/XIV-Instant-Edit/tree/main/Tools).
+## Good to know
+
+- An add-on installed from a file doesn't update by itself. **Switch add-on to GitHub** replaces it with the one that does.
+- A Blender that isn't listed, for example one unpacked from a ZIP, can be added with **Add Blender manually**.
+- Setup can't find Microsoft Store programs or native Linux programs. Install those by hand; the save scripts are in
+  the [Tools folder](https://github.com/link-0402/XIV-Instant-Edit/tree/main/Tools).

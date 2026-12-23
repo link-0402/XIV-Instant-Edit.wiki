@@ -10,6 +10,8 @@ save. Open it with the palette button or **Edit material** in a material's menu 
 3. **Presets** sets up an effect in one click and says what else it needs.
 4. Press **Save** to write into the mod after making a backup, or into a new mod for a game file.
 
+## Presets
+
 | Preset | What it does |
 |---|---|
 | Metal | Rows reflect like metal; checks the mask |
@@ -21,16 +23,31 @@ save. Open it with the palette button or **Edit material** in a material's menu 
 | Dyeable | Rows take dyes |
 | Detail pattern | A fine pattern over the rows or skin |
 | Velvet | Soft sheen at the edges |
-| Clean up | Removes settings the shader ignores |
+
+**Rows to change** picks the rows the presets under **Looks** change. **Adjust mask** on **Metal** also changes the mask
+to match.
+
+## Dyes
+
+- Press **Make dyeable** on the Diffuse texture to make a material with a diffuse dyeable. Each colour part of the
+  diffuse gets its own pair. Click areas in the picture to move them to another part or split them.
+- Pick preview dyes on **Colour rows**; **Bake** writes them into the rows.
+
+## The dots menu
+
+| Item | What it does |
+|---|---|
+| **Save as variant** | Saves your changes as a new option in the mod. The original stays. |
+| **Save a copy into an option** | On a material from a mod window: gives one option its own version |
+| **Discard changes** | Goes back to the saved file |
+| **Undo last save** | Puts back the file from before your last save |
+| **Clean up ignored settings** | Removes settings the shader ignores, after showing you the list |
 
 ## Good to know
 
 - Hover a pair to see where it is on your character. **Show where** marks it on the index texture.
-- Pick preview dyes on **Colour rows**; **Bake** writes them into the rows.
 - On an older material, **Convert to Dawntrail** switches it to the current shader and rows while keeping its look.
 - The eyedropper in the toolbar copies the colour row of a spot you click on your character. Paste it like a copied row.
 - Drop an image on a texture to use it there. Save adds it to the mod.
-- Press **Make dyeable** on the Diffuse texture to make a material with a diffuse dyeable. Each colour part of the
-  diffuse gets its own pair. Click areas in the picture to move them to another part or split them.
-- **Undo last save** in the window's menu puts back the file from before your last save.
-- Closing the window puts your character's own look back. Your unsaved changes stay until you open another material.
+- **Ctrl+Z** and **Ctrl+Y** undo and redo.
+- Closing the window puts your character's own look back. Your unsaved changes stay.

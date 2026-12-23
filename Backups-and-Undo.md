@@ -1,46 +1,45 @@
-The **History** tab in the plugin window lists every save over a mod's files. Open a row and press **Undo**.
-
-| Edit | How to go back |
-|---|---|
-| Models | Blender's **Backups** panel: **Import** or **Restore** |
-| Textures and Painter | **History** tab: the clock restores the previous version, and **Restore this version** restores any older one |
-| Animations and timelines | **Undo last save**, or **Undo** in the **History** tab |
-| Mod Browser fixes and clean-ups | **Undo** in the **History** tab |
-| Options, groups and files removed in a mod window | **Undo** in the **History** tab |
-| Build window set-ups | **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) in its toolbar, until the plugin unloads |
-| Item effects, face asymmetry, physics saves | **Undo** in the **History** tab |
-| Skin seams | **Discard preview**, or **Undo** in the **History** tab after applying |
-| Optimise textures | **Restore originals** on its card |
-| Heels offset | **Undo** on its card |
-| Add body parts | **Undo** on its card, or in the **History** tab |
-| Body physics | Turn the saved mod off in Penumbra, or **Stop preview** while previewing |
-
-Backups and edits are kept for 7 days. You can change this up to 90 days with **Keep for** in
-[Settings](Settings) > **Cache**. To keep a model backup for good, import it and save the .blend.
-
-<img src="images/blender/panels.png" alt="The Backups panel, among the other panels" width="400">
-
-## The History tab
+Instant Edit backs up what a save replaces. The **History** tab in the plugin window lists every save over a mod's files.
+Open a row and press **Undo**.
 
 <img src="images/plugin/history.png" alt="The History tab with saves under Today and one row opened" width="750">
 
 1. Type in **Search mods or files**, or pick a kind: **All changes**, **Textures**, **Materials**, **Animations**,
    **Models** or **Fixes**.
-2. Saves are grouped under **Today**, **Yesterday** and **Earlier**.
-3. Click a row to see its files.
-4. Press **Undo**. **Open mod folder** shows the files in Explorer.
+2. Click a row to see its files.
+3. Press **Undo**. **Open mod folder** shows the files in Explorer.
 
 | On a row | What it means |
 |---|---|
 | **Undone** | Already undone, with the time |
 | **Backup expired** | Older than **Keep for**, so it can't be undone |
 | **Edit again** | Opens the animation in the Timeline with its layers, cuts and length |
+| **Restore this version** | Puts back one of a texture's earlier saves |
 | Warning badge | An animation edit that didn't finish. **Undo** restores its files |
+
+## Other ways to undo
+
+| Edit | Where |
+|---|---|
+| Models | Blender's **Backups** panel: **Import** or **Restore** |
+| Model parts | **Undo save** in the Model parts window |
+| Textures | The clock on the texture's open session restores the original or an earlier save |
+| Materials | **Undo last save** in the Material window's menu |
+| Animations | **Undo last save** in the Timeline |
+| Physics | **Undo save** in the Physics window. Turn a new physics mod off in Penumbra |
+| Changes in a mod window | **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y) in the window, for changes since you opened it |
+| Build window | **Undo** (Ctrl+Z) and **Redo** (Ctrl+Y), until the plugin unloads |
+| Skin seams, face asymmetry | **Discard preview**, before you apply |
+| Optimise textures | **Restore originals** on its card |
+| Heels offset, Add body parts | **Undo** on the card |
+| Head tracking | **Game default** on its card, then **Save** |
+
+<img src="images/blender/panels.png" alt="The Backups panel, among the other panels" width="400">
 
 ## Good to know
 
+- Backups and edits are kept for 7 days. You can change this up to 90 days with **Keep for** in
+  [Settings](Settings) > **Cache**. To keep a model backup for good, import it and save the .blend.
 - If a later save changed the same file, Undo asks to undo both, newest first.
 - If a file changed outside Instant Edit, Undo asks before overwriting it. A copy of the current file is kept.
 - Edits that didn't finish are listed first in their day.
-- Open texture edits and Painter projects sit above the list, under **Open sessions**. **Clean up all sessions**
-  discards every one: [Editing textures](Editing-Textures).
+- Painter projects and open texture edits sit above the list: [Editing textures](Editing-Textures#sessions).

@@ -8,7 +8,7 @@
 2. Weaken the turn with **Back and arms**, **Neck and head** and **Eyes**. At 0%, that part doesn't turn.
 3. Press **Preview** to see it on your character, then **Save**.
 
-**Game default** goes back to the game's head tracking for your race.
+To go back to the game's head tracking for your race, press **Game default**, then **Save**.
 
 ## Good to know
 

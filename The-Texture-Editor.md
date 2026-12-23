@@ -29,9 +29,10 @@ a second later. Open it with **Edit here** in a texture's menu in [On Screen](On
 - **Opacity**, **Blend** (Normal, Multiply, Screen) and **Paints** set how it mixes in.
 - **Mirror** copies it to the other side of the body or face (**Both sides**) or moves it there (**Other side**). It's
   greyed out where both sides share the texture, as on vanilla bodies and faces.
-- Pick the overlay in **Paint on** to paint, erase or fill on it. With **Mirror** on, your strokes show on both sides.
-- On a face made with **Make face asymmetric**, a face overlay fits the right side.
-- **Save** puts the overlays into the texture. You can still move, change or delete them later.
+- Pick the overlay in **Paint on** to paint, erase or fill on it. With **Both sides**, your strokes show on both sides.
+- On a face made with **Make face asymmetric**, an overlay made for one side of the face fits the right side and is
+  mirrored to the left.
+- **Save** puts the overlays into the texture. You can still change or delete them later.
 
 ## Viewing
 

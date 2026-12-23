@@ -11,6 +11,8 @@ In GPose, **Space** works on the character even when the Bones window is closed.
 | **Left** / **Right** | Step a frame | Everywhere |
 | **Shift+Left** / **Right** | Step 10 frames | Everywhere |
 | **Home** / **End** | First or last frame | Timeline |
+| **I** / **O** | Loop from or to here | Timeline |
+| **Shift+Drag** the ruler | Loop a section | Timeline |
 
 ## Editing
 

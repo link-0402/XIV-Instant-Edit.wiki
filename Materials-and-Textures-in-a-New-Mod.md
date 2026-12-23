@@ -29,13 +29,14 @@ Pick a texture's **Source** in the inspector:
 | **Dummy** | A plain placeholder, so no image is needed. **Cloth** and **Metal** suit a mask |
 | **Dyeable** | The index and colour rows from this diffuse, so the item takes dyes |
 | **Add alpha** | A normal map with an opacity map added |
-| **From diffuse** | A normal map from the diffuse's shading, for ports without a usable normal. **Strength** 0 is flat, and **Alpha** adds an opacity map. On a hair mask it's called **Generated**. |
+| **From diffuse** | A normal map from the diffuse's shading, for ports without a usable normal. **Strength** 0 is flat, and **Alpha** adds an opacity map. |
+| **Generated** | On a hair mask: a mask made from the diffuse |
 | **From maps** | A mask from another game's maps: roughness in green, ambient occlusion in red and blue. A packed map (`_ORM`) can go in every box |
 
 ## Dyeable materials
 
-1. Pick **Dyeable** as the diffuse's **Source**. **Fit to model** offers it for every material with only a diffuse.
-   For colour variants, pick the one it is made from.
+1. Pick **Dyeable** as the diffuse's **Source**. For colour variants, pick the one it is made from. **Fit to model** also
+   asks which materials to make dyeable.
 2. Press **Edit parts** to see the colour parts it found. **Grouping** joins or splits them.
    To correct them by hand, click areas in the picture, then **Move to**, **Split** or **Change pair**.
 3. **Part masks** makes each black and white mask a part of its own, with the dye it takes. **Find masks** looks for
@@ -49,6 +50,9 @@ Pick a texture's **Source** in the inspector:
   **Auto** tells them apart for you.
 - The **Metal** preset gives a material gold colour rows and placeholder textures, so it shines with no textures of your own.
 - New textures pick their compression on their own. They stay uncompressed if compressing would change how they look.
-- New hair materials start from the **Base mask** and **Base normal** set in [Settings](Settings) > **Advanced**.
+- To pick a texture's compression yourself, use **Format** in the inspector.
+- **Translucent** on a material blends its see-through parts, and **Backfaces** draws faces seen from behind.
+- A new hair's mask starts from the **Base mask** in [Settings](Settings) > **Advanced**. The **Base normal** is for hair
+  without a diffuse.
 - **Paste material** on an option pastes a separate copy, used only while that option is on.
-- You can type each texture slot's game path.
+- **Postfix** sets the end of a texture's name. In a [mod window](Mod-Windows) you can type its whole game path.

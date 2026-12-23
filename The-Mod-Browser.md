@@ -11,7 +11,8 @@ and send them to your editors, whether you're wearing it or not.
 - **Show** filters by **Active**, **Disabled**, **Not enabled anywhere** or **Duplicates**. Active and Disabled follow
   your character's collection.
 - **Sort** orders the tiles by name, recent changes, author, size or date added.
-- Right-click a tile to **Open** it, **Open mod folder** or **Select in Penumbra**.
+- Right-click a tile to turn the mod on (**Enabled**), **Duplicate mod**, **Export as .pmp**, **Delete mod**,
+  **Open mod folder** or **Select in Penumbra**.
 - **Recent** holds the mod folders you opened last.
 - The refresh button reads the list again. Ctrl+click it to also re-read every mod's files.
 
@@ -23,11 +24,12 @@ and send them to your editors, whether you're wearing it or not.
 | **Import a mod package** | Installs a `.pmp`, `.ttmp` or `.ttmp2` into Penumbra, then opens it in a window |
 | **Open a mod folder** | Opens any folder with a Penumbra `meta.json`, even one outside your library |
 
-Click a tile to pick the file or folder, or drop it on the tile.
+Click the import or folder tile to pick the file or folder, or drop it on the tile.
 
 ## Good to know
 
-- Tiles are marked **Active**, **Open** (in a window), **Unused** (not enabled in any collection) or **Duplicate**.
+- Tiles are marked **Active** or **Open** (in a window). **Not enabled anywhere** and **Duplicates** under **Show** also
+  mark tiles **Unused** or **Duplicate**.
 - Searching what mods change, **Duplicates** and sorting by size read every mod first. **Cancel** stops it.
 - Without Penumbra, you can still open a mod folder.
 - **Show mod images and texture previews** and **Tile size** are in [Settings](Settings) > **Interface**.

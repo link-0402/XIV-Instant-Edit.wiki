@@ -5,11 +5,11 @@ then enable it in Painter under **Python > xiv_instant_edit**.
 
 ## Steps
 
-1. Press the **roller** on a model in **On Screen**.
+1. Close any other project in Painter, then press the **roller** on a model in [On Screen](On-Screen).
 2. Check which textures to send back. You can add other models that share the material, such as body parts that
    share your skin.
 3. Press **Send to Painter**.
-4. Paint on layers above **XIV original**.
+4. Paint on layers above **XIV original**, and keep that layer. Without it, only your paint is sent.
 5. Press **Send to game** in Painter's **XIV Instant Edit** panel.
 
 <!-- SCREENSHOT: images/painter/project.png | Painter with the project open, the XIV original layer and the XIV Instant Edit panel -->
@@ -31,5 +31,6 @@ the same window.
 ## Good to know
 
 - Save the project with Painter's **File > Save**. Reopening it links it again.
-- Painter projects are listed in **History**, under **Open sessions**.
+- Painter projects are listed in **History**, under **Substance Painter projects**. **Open in Painter** opens one again.
 - Painter starts on its own when you send, if Instant Edit finds it. Set its path in **Settings > Editors** if not.
+- After an update, press **Update Painter plugin** in **Settings > Editors** if it's there, and restart Painter.
