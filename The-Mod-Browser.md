@@ -30,6 +30,7 @@ Click the import or folder tile to pick the file or folder, or drop it on the ti
 
 - Tiles are marked **Active** or **Open** (in a window). **Not enabled anywhere** and **Duplicates** under **Show** also
   mark tiles **Unused** or **Duplicate**.
+- **Duplicates** are mods with identical files and options that share a name or a mod ID, so a renamed copy counts too.
 - Searching what mods change, **Duplicates** and sorting by size read every mod first. **Cancel** stops it.
 - Without Penumbra, you can still open a mod folder.
 - **Show mod images and texture previews** and **Tile size** are in [Settings](Settings) > **Interface**.
