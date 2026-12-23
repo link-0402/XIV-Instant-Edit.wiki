@@ -20,6 +20,7 @@ Everything is in the **IE - Instant Edit** tab of the 3D Viewport's sidebar (pre
 - **Untangle Mesh Groups** fixes parts that share a number or a material.
 - Right-click a part for **Duplicate with Backfaces** and **Remove Hidden Vertices**.
 - If meshes are named like `Collar 2.1` (from TexTools), rename them with **Tools > Move Mesh IDs to Front**.
+- To name meshes `Collar 2.1` yourself, tick **Options > Import > Mesh IDs at End**.
 - Exports set UV2, vertex colours and hair flow the way the game's own models have them.
 
 ## Tools
