@@ -7,12 +7,12 @@ and send them to your editors, whether you're wearing it or not.
 
 - Click a tile to open the mod in [its own window](Mod-Windows). Hover it to see what the mod changes.
 - **Search in** picks what to search: name, author, tag, folder, or what the mod changes (item, emote, face, hair,
-  idle, sits).
+  idle, sits). For all but items, the list button beside the search shows what your mods change to pick from.
 - **Show** filters by **Active**, **Disabled**, **Not enabled anywhere** or **Duplicates**. Active and Disabled follow
   your character's collection.
-- **Sort** orders the tiles by name, recent changes, author, size or date added.
+- **Sort** orders the tiles by name, recent changes, last configured, author, size or date added. The arrow reverses it.
 - Right-click a tile to turn the mod on (**Enabled**), **Duplicate mod**, **Export as .pmp**, **Delete mod**,
-  **Open mod folder** or **Select in Penumbra**.
+  **Open mod folder**, **Copy folder name** or **Select in Penumbra**. With **Duplicates** on, **Identical copies** lists the others.
 - **Recent** holds the mod folders you opened last.
 - The refresh button reads the list again. Ctrl+click it to also re-read every mod's files.
 
